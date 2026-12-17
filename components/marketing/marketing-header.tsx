@@ -43,13 +43,20 @@ export function MarketingHeader() {
   return <><div className={offerLive ? `${styles.spacer} ${styles.spacerWithOffer}` : styles.spacer} aria-hidden="true" /><header className={styles.header} onKeyDown={event => { if (event.key === "Escape") { setOpen(false); document.getElementById("marketing-menu-button")?.focus(); } }}>
     {offerLive && (
       <a className={styles.offerBar} href={SIGNUP_URL} onClick={() => trackEvent("offer_bar_click", { placement: "marketing_header" })}>
-        <span aria-hidden="true">🎁</span>{" "}
-        <strong>{UPGRADE_OFFER.percentOff}% off your first {UPGRADE_OFFER.months} months</strong>
-        <span className={styles.offerLong}> on Starter and up</span>
-        {offerLeft
-          ? <>{" · ends in "}<span className={styles.offerTimer}>{offerLeft}</span></>
-          : <>{" · ends "}{offerEndLabel()}</>}
-        {" · "}<span className={styles.offerCta}>Start free →</span>
+        <span className={styles.offerIcon} aria-hidden="true">🎉</span>
+        <span className={styles.offerText}>
+          <span className={styles.offerLong}>Planning 2027? Start the year with </span>
+          <span className={styles.offerShort}>New Year: </span>
+          <strong>{UPGRADE_OFFER.percentOff}% off<span className={styles.offerLong}> your first {UPGRADE_OFFER.months} months</span></strong>
+          <span className={styles.offerLong}> on Starter and up.</span>
+        </span>
+        <span className={styles.offerEnds}>
+          <span className={styles.offerLong}>Ends {offerEndLabel()}{offerLeft ? " · " : ""}</span>
+          {offerLeft
+            ? <span className={styles.offerTimer}>{offerLeft}</span>
+            : <span className={styles.offerShort}>ends {offerEndLabel()}</span>}
+        </span>
+        <span className={styles.offerCta}>Claim my {UPGRADE_OFFER.percentOff}%</span>
       </a>
     )}
     <div className={styles.inner}>

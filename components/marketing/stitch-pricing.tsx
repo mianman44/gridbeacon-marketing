@@ -36,7 +36,7 @@ function addUpgradeOffer(container: HTMLElement) {
 
     const note = document.createElement("div");
     note.dataset.offer = "monthly";
-    note.textContent = `−${UPGRADE_OFFER.percentOff}% · first ${UPGRADE_OFFER.months} months, then ${regular}/mo`;
+    note.textContent = `New Year −${UPGRADE_OFFER.percentOff}% · first ${UPGRADE_OFFER.months} months, then ${regular}/mo`;
     note.style.cssText = "margin-top:6px;display:inline-block;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600";
     (el.parentElement ?? el).after(note);
   }
@@ -44,8 +44,8 @@ function addUpgradeOffer(container: HTMLElement) {
   const cards = prices[0].closest(".grid") ?? prices[0].parentElement?.parentElement;
   if (cards?.parentElement) {
     const banner = document.createElement("div");
-    banner.style.cssText = "max-width:880px;margin:0 auto 20px;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;border:1px solid #fde68a;background:linear-gradient(90deg,#fff7ed,#fef3c7);color:#78350f;font-size:14px;line-height:1.5;text-align:left";
-    banner.innerHTML = `<span style="font-size:18px">🎁</span><span><strong>${UPGRADE_OFFER.percentOff}% off your first ${UPGRADE_OFFER.months} months</strong> <span data-offer-text>on monthly Starter, Professional and Agency plans. Start free, and it's applied automatically when you upgrade.</span> <span style="color:#b45309;font-weight:600;font-variant-numeric:tabular-nums">Ends in <span data-offer-timer>${offerTimeLeft().text}</span>.</span></span>`;
+    banner.style.cssText = "max-width:880px;margin:0 auto 20px;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:16px;background:#0f172a;color:#e2e8f0;font-size:14px;line-height:1.5;text-align:left";
+    banner.innerHTML = `<span style="font-size:22px">🎉</span><span><strong style="color:#fbbf24">Planning 2027? Start the year with ${UPGRADE_OFFER.percentOff}% off your first ${UPGRADE_OFFER.months} months.</strong> <span data-offer-text>Pick monthly Starter, Professional or Agency and we'll apply the discount for you at checkout.</span> <span style="color:#94a3b8;white-space:nowrap">Ends in <span data-offer-timer style="font-variant-numeric:tabular-nums;background:rgba(255,255,255,.12);color:#fff;border-radius:6px;padding:1px 7px;font-weight:600">${offerTimeLeft().text}</span></span></span>`;
     cards.parentElement.insertBefore(banner, cards);
 
     const timer = banner.querySelector<HTMLElement>("[data-offer-timer]");
