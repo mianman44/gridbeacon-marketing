@@ -37,7 +37,7 @@ export const metadata: Metadata = pageMetadata({
   path: PATH,
   title: "Local SEO Competitor Analysis for Google Maps | GridBeacon",
   description:
-    "See which competitors outrank you on Google Maps, at which points and for which keywords. Competitor grids, a Gap view and profile comparisons from every scan.",
+    "How to analyze local SEO competition on Google Maps: see which competitors outrank you, at which points and for which keywords, with competitor grids and a Gap view.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -81,7 +81,7 @@ export default function CompetitorAnalysisPage() {
 
       <Hero
         eyebrow="Local SEO competitor analysis"
-        title="See Who Beats You on Google Maps, and Where"
+        title="Local SEO Competitor Analysis: See Who Beats You on Google Maps"
         lede={
           <>
             The businesses above you in the map pack aren&apos;t the same
@@ -183,16 +183,26 @@ export default function CompetitorAnalysisPage() {
       <Section
         id="process"
         eyebrow="Step by step"
-        title="How to Run a Local SEO Competitor Analysis"
+        title="How to Analyze Your Local SEO Competition, Step by Step"
+        intro={
+          <p>
+            To analyze local SEO competition, start from where people search,
+            not from a list of names. These four steps turn one scan into a
+            short list of competitors and the reasons they rank.
+          </p>
+        }
       >
         <Steps
           items={[
-            { title: "Scan your main keywords", body: "Use the grid size and radius that match your service area, one scan per keyword that brings calls." },
-            { title: "Find who controls the map", body: "Check the leaderboard and Share of Local Visibility to name the two or three competitors that matter." },
-            { title: "Map where they win", body: "Open each one's grid and the Gap view to see the exact areas they take from you." },
-            { title: "Compare the profiles", body: "Line up ratings, review pace, categories and photos to spot what they have that you don't." },
+            { title: "Scan your main keywords", body: "Use the grid size and radius that match your service area, one scan per keyword that brings calls. Competitors change by keyword, so analyze each one separately." },
+            { title: "Find who controls the map", body: "Check the leaderboard and Share of Local Visibility to name the two or three competitors that matter. A business that ranks in a few points near its own address is not the same threat as one that holds half the grid." },
+            { title: "Map where they win", body: "Open each one's grid and the Gap view to see the exact areas they take from you. Note whether they win near their own location (distance) or across the whole map (relevance and prominence)." },
+            { title: "Compare the profiles", body: "Line up primary and secondary categories, rating, review count and review pace, photos and how well the business name and services match the keyword. The gaps you find are your to-do list." },
           ]}
         />
+        <InlineCta>
+          Want a quick look first? The <TextLink href="/google-maps-rank-checker">free Google Maps rank checker</TextLink> shows who ranks above you at 9 points, without an account.
+        </InlineCta>
         <Note>
           Repeat the scans on a schedule. A single scan shows a moment;
           Biggest Competitor Changes and Visibility Over Time only mean

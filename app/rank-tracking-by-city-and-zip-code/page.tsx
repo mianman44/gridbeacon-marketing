@@ -41,7 +41,7 @@ const CITY = "/marketing/city-zip";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Track Google Maps Rankings by City and ZIP Code | GridBeacon",
+  title: "City & ZIP Code Rank Tracker for Google Maps | GridBeacon",
   description:
     "Track Google Maps rankings across a city or ZIP code with a geo-grid: see your map pack position block by block, not from one spot. 500 free credits.",
   absoluteTitle: true,

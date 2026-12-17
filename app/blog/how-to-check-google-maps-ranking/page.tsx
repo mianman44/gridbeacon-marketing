@@ -10,7 +10,7 @@ export const metadata = { ...baseMetadata, openGraph: { ...baseMetadata.openGrap
 
 export default function CheckGoogleMapsRankingPage() {
   return <BlogArticle post={post}>
-    <p>To check your Google Maps ranking across a city, run the same keyword search from multiple locations around your business. A geo-grid scan does this for you and displays the results on a map. One search from your office only shows one location; it does not tell you how visible you are across your service area.</p>
+    <p>To check your Google Maps ranking across a city, run the same keyword search from multiple locations around your business. A geo-grid scan does this for you and displays the results on a map. One search from your office only shows one location; it does not tell you how visible you are across your service area. To follow one city or ZIP code over time, see <Link href="/rank-tracking-by-city-and-zip-code">how to track rankings by city and ZIP code</Link>.</p>
     <p>This walkthrough creates a baseline you can repeat. You will need your business’s Google Maps link, one service keyword and an idea of where your customers come from. Want a quick look first? The <Link href="/google-maps-rank-checker">free Google Maps rank checker</Link> runs a 3 × 3 scan without an account.</p>
     <nav className={styles.toc} aria-label="On this page"><strong>In this walkthrough</strong><ol><li><a href="#listing">Choose the right listing</a></li><li><a href="#keyword">Pick one keyword</a></li><li><a href="#settings">Set the scan area</a></li><li><a href="#read">Read the results</a></li><li><a href="#investigate">Investigate weak areas</a></li><li><a href="#repeat">Repeat consistently</a></li></ol></nav>
     <h2 id="listing">1. Choose the exact business listing</h2>

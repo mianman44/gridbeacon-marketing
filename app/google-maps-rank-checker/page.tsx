@@ -26,9 +26,9 @@ const mono = localFont({
 
 export const metadata = pageMetadata({
   path: "/google-maps-rank-checker",
-  title: "Free Google Maps Rank Checker (Geo-Grid Scan)",
+  title: "Free Google Maps Rank Checker: Free Geogrid Scan",
   description:
-    "Free Google Maps rank checker: run a free geo-grid scan and see your Google Business Profile's rank at 9 points on a live map, plus who beats you. No card, no account.",
+    "Free Google Maps rank checker: run a free geogrid scan and see your Google Business Profile's rank at 9 points on a live map, plus who beats you. No card, no account.",
 });
 
 export default function Page() {

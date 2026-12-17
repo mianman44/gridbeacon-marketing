@@ -2,7 +2,7 @@ export const BLOG_POSTS = [{
   slug: "how-to-check-google-maps-ranking",
   title: "How to Check Your Google Maps Ranking Across a City",
   /* The <title>, used as-is: kept to ~60 characters so results do not cut it off. */
-  seoTitle: "How to Check Your Google Maps Ranking Across a City",
+  seoTitle: "How to Check Your Google Maps Ranking, Step by Step",
   /* Finishes "Read the guide to ..." on the blog index. */
   anchor: "checking your Google Maps ranking",
   description: "Run your first geo-grid scan, choose useful settings and turn a map of local rankings into a repeatable baseline.",

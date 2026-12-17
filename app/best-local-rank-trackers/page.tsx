@@ -125,7 +125,13 @@ export default function BestLocalRankTrackersPage() {
       >
         <Cards
           columns={4}
-          items={ROUNDUP_PICKS.map((tool) => ({ tag: tool.tag, title: tool.name, body: tool.body }))}
+          items={ROUNDUP_PICKS.map((tool) => ({
+            tag: tool.tag,
+            title: tool.name,
+            body: <>{tool.body} <strong>From {tool.from}.</strong></>,
+            href: tool.page ?? `#${tool.id}`,
+            linkLabel: tool.id === "gridbeacon" ? "Google Maps rank tracker" : tool.page ? `${tool.name} alternatives` : `${tool.name} review`,
+          }))}
         />
         <Toc
           items={[
@@ -253,7 +259,13 @@ export default function BestLocalRankTrackersPage() {
               "White-label reports on the Agency plan only, and no client portal or API.",
               "No citation, listings or GBP posting tools.",
             ]}
-            source={<TextLink href="/pricing">GridBeacon pricing</TextLink>}
+            source={
+              <>
+                <TextLink href="/pricing">GridBeacon pricing</TextLink>
+                {" · "}
+                <TextLink href="/white-label-rank-tracker">White-label rank tracker</TextLink>
+              </>
+            }
           />
 
           <ToolReview
@@ -285,7 +297,7 @@ export default function BestLocalRankTrackersPage() {
             source={
               <>
                 Source: <TextLink href={SOURCES.localFalconPricing} rel="nofollow noopener">Local Falcon pricing</TextLink>.{" "}
-                <TextLink href="/local-falcon-alternative">GridBeacon vs Local Falcon</TextLink>
+                <TextLink href="/local-falcon-alternative">Local Falcon alternatives compared</TextLink>
               </>
             }
           />
@@ -319,7 +331,7 @@ export default function BestLocalRankTrackersPage() {
               <>
                 Sources: <TextLink href={SOURCES.brightLocalPricing} rel="nofollow noopener">BrightLocal pricing</TextLink>,{" "}
                 <TextLink href={SOURCES.brightLocalGrid} rel="nofollow noopener">Local Search Grid</TextLink>.{" "}
-                <TextLink href="/brightlocal-alternative">GridBeacon vs BrightLocal</TextLink>
+                <TextLink href="/brightlocal-alternative">BrightLocal alternatives compared</TextLink>
               </>
             }
           />
@@ -353,7 +365,7 @@ export default function BestLocalRankTrackersPage() {
             source={
               <>
                 Source: <TextLink href={SOURCES.whitesparkGrids} rel="nofollow noopener">Whitespark Local Ranking Grids</TextLink>.{" "}
-                <TextLink href="/whitespark-alternative">GridBeacon vs Whitespark</TextLink>
+                <TextLink href="/whitespark-alternative">Whitespark alternatives compared</TextLink>
               </>
             }
           />
@@ -389,7 +401,7 @@ export default function BestLocalRankTrackersPage() {
                 Sources: <TextLink href={SOURCES.localOpticsPricing} rel="nofollow noopener">Local Optics pricing</TextLink>,{" "}
                 <TextLink href={SOURCES.localOpticsSchedules} rel="nofollow noopener">Local Optics knowledge base</TextLink>;
                 grid size and credit rollover from Local Viking&apos;s help centre as read in September 2026, since taken down.{" "}
-                <TextLink href="/local-viking-alternative">GridBeacon vs Local Viking</TextLink>
+                <TextLink href="/local-viking-alternative">Local Viking alternatives compared</TextLink>
               </>
             }
           />

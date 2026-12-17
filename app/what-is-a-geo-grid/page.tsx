@@ -344,6 +344,8 @@ export default function WhatIsAGeoGridPage() {
           <TextLink href="/best-local-rank-trackers">Best local rank trackers compared</TextLink>
           {" · "}
           <TextLink href="/service-area-business-rank-tracking">Tracking a service-area business</TextLink>
+          {" · "}
+          <TextLink href="/rank-tracking-by-city-and-zip-code">City and ZIP code rank tracking</TextLink>
         </InlineCta>
       </Section>
 

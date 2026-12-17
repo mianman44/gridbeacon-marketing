@@ -284,6 +284,8 @@ export default function ServiceAreaBusinessPage() {
           {" · "}
           <TextLink href="/google-maps-rank-tracker">Google Maps rank tracker</TextLink>
           {" · "}
+          <TextLink href="/rank-tracking-by-city-and-zip-code">City and ZIP code rank tracking</TextLink>
+          {" · "}
           <TextLink href="/pricing">Pricing</TextLink>
         </InlineCta>
         <IndustryLinks lead="Service-area trades we cover:" />

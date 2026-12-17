@@ -39,12 +39,15 @@ const PATH = "/local-falcon-alternative";
 const IMAGES = "/marketing/google-maps-rank-tracker";
 const LOCAL_FALCON_PRICING = "https://www.localfalcon.com/pricing";
 const LOCAL_FALCON_CHECKED = "September 2026";
+/* The pricing table near the top was re-read on localfalcon.com/pricing
+   on this date. Other Local Falcon facts keep LOCAL_FALCON_CHECKED. */
+const LOCAL_FALCON_PRICES_CHECKED = "December 2026";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
   title: "Local Falcon Alternatives & Pricing Compared | GridBeacon",
   description:
-    "Local Falcon alternatives compared: Local Falcon pricing vs GridBeacon credit by credit, plus BrightLocal, Whitespark and Local Viking for Google Maps grids.",
+    "Local Falcon starts at $24.99/mo. Compare Local Falcon alternatives and pricing: GridBeacon from $9/mo with 500 free credits, plus BrightLocal and Whitespark.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -55,6 +58,14 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FAQS: [string, string][] = [
+  [
+    "How much does Local Falcon cost?",
+    `Local Falcon's plans are $24.99 a month for 7,500 credits, $49.99 for 15,150, $99.99 for 31,250 and $199.99 for 63,150, with unlimited keywords and locations. New accounts get 100 free credits, and pay-as-you-go credits cost $0.05 each. Prices checked on Local Falcon's pricing page in ${LOCAL_FALCON_PRICES_CHECKED}.`,
+  ],
+  [
+    "Is there a free Local Falcon alternative?",
+    "GridBeacon has a free plan: 500 scan credits on sign-up with no card and no time limit, enough for 20 full 5 × 5 scans, plus a free 3 × 3 Google Maps rank checker that needs no account. Local Falcon gives 100 free credits. GridBeacon's paid plans start at $9 a month for one business.",
+  ],
   [
     "Is GridBeacon a good Local Falcon alternative?",
     "For Google Maps rank tracking, GridBeacon offers lower credit costs and competitor grids from each scan. Paid plans support grids up to 21×21 and a 100-mile radius; the free plan supports up to 5×5 and 5 miles. If you also need Apple Maps or AI search tracking or an API, Local Falcon covers more.",
@@ -119,6 +130,27 @@ export default function LocalFalconAlternativePage() {
           </div>
         }
       />
+
+      <Section
+        id="local-falcon-pricing"
+        tone="tint"
+        eyebrow="Local Falcon pricing"
+        title={`Local Falcon Pricing (Checked ${LOCAL_FALCON_PRICES_CHECKED})`}
+        intro={<p>Local Falcon charges by credits, one per grid point, with unlimited keywords and locations on every plan. Here is what each plan costs, next to GridBeacon&apos;s closest options.</p>}
+      >
+        <ComparisonTable
+          label="Local Falcon plans and prices"
+          columns={["", "Local Falcon", "GridBeacon"]}
+          rows={[
+            ["Free start", "100 free credits on sign-up", "Free plan: 500 credits, no card, no time limit"],
+            ["Smallest paid plan", "Starter: $24.99/mo for 7,500 credits", "Solo: $9/mo for 3,000 credits (one business)"],
+            ["Next plan up", "Basic: $49.99/mo for 15,150 credits", "Starter: $19.99/mo for 8,000 credits, unlimited businesses"],
+            ["Larger plans", "Pro: $99.99/mo for 31,250; Premium: $199.99/mo for 63,150", "Professional: $34.99/mo for 15,000; Agency: $69.99/mo for 32,000"],
+            ["Extra credits", "Pay-as-you-go at $0.05 per credit", "Top-up packs from $9.99 for 2,000 credits"],
+          ]}
+          caption={<>Monthly prices in USD. Local Falcon figures from <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">its pricing page</TextLink>, checked in {LOCAL_FALCON_PRICES_CHECKED}; annual billing is also offered. GridBeacon details from <TextLink href="/pricing">our pricing page</TextLink>.</>}
+        />
+      </Section>
 
       <Section id="scan-costs" eyebrow="What your budget buys" title="$5 less per month. More scans included."
         intro={<p>Compare the standard monthly entry plans using a full 9×9 grid: one keyword, one business, 81 credits per scan.</p>}>

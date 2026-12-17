@@ -18,6 +18,7 @@ import {
 } from "@/components/marketing/seo-landing";
 import { ProductPageStructuredData } from "@/components/marketing/structured-data";
 import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
+import { servicesEnabled } from "@/lib/services";
 
 /*
  * Citation Audit.
@@ -40,7 +41,7 @@ const PATH = "/citation-audit";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Citation Audit Tool: Find Wrong Business Listings | GridBeacon",
+  title: "Citation Audit Tool & Service: Find Wrong Listings | GridBeacon",
   description:
     "Audit your business listings on 60+ US directories. Find wrong phone numbers, old addresses and duplicate listings, with a Citation Health score. 300 credits per audit.",
   absoluteTitle: true,
@@ -272,6 +273,14 @@ export default function CitationAuditPage() {
           ]}
           caption="Many teams use both: an audit shows what a listing service missed."
         />
+        {servicesEnabled ? (
+          <Note>
+            <strong>Prefer we do it?</strong> Looking for a citation audit
+            service rather than a tool? Our{" "}
+            <TextLink href="/services/citation-cleanup">citation cleanup service</TextLink>{" "}
+            finds and fixes the listings for you, for a fixed price.
+          </Note>
+        ) : null}
         <InlineCta>
           <TextLink href="/pricing">Pricing and credits</TextLink>
           {" · "}

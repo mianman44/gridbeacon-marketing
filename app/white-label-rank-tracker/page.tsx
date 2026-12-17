@@ -46,9 +46,9 @@ const AGENCY = GRIDBEACON.plans[2];
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "White Label Rank Tracker for Local SEO Agencies | GridBeacon",
+  title: "White Label Rank Tracker & Checker With Your Logo | GridBeacon",
   description:
-    "White-label Google Maps rank tracking: geo-grid reports, PDFs and live client links with your logo, colours and contact details. Unlimited clients on the Agency plan.",
+    "White-label rank tracker and rank checker for local SEO agencies: Google Maps geo-grid reports, PDFs and client links with your logo, colours and contact details.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -59,6 +59,14 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FAQS: [string, string][] = [
+  [
+    "Can I put my logo on rank tracking reports?",
+    "Yes, on the Agency plan. Upload your logo once in workspace settings and it replaces GridBeacon's on every scan, keyword and location report, online, as a PDF and through share links, together with your agency name, header colour and contact details.",
+  ],
+  [
+    "Is there a white-label rank checker for one-off audits?",
+    "Yes. Any single geo-grid scan produces a scan report, and on the Agency plan that report carries your branding. Scan a prospect's business once, send the branded PDF or a share link, and only start scheduled tracking if they sign.",
+  ],
   [
     "Does GridBeacon offer white-label rank tracking?",
     "Yes, on the Agency plan. Scan reports, keyword reports and location reports, whether viewed online, downloaded as PDFs or opened through a share link, show your agency's logo, header colour, phone number, website and footer note instead of GridBeacon's.",
@@ -157,6 +165,7 @@ export default function WhiteLabelRankTrackerPage() {
           items={[
             ["What gets branded", "branded"],
             ["How clients see reports", "sharing"],
+            ["One-off rank checks", "rank-checker"],
             ["Agency plan", "pricing"],
             ["Set it up", "setup"],
             ["What is not included", "limits"],
@@ -234,8 +243,30 @@ export default function WhiteLabelRankTrackerPage() {
       </Section>
 
       <Section
-        id="pricing"
+        id="rank-checker"
         tone="tint"
+        eyebrow="One-off audits"
+        title="A White-Label Rank Checker for One-Off Audits"
+        intro={
+          <p>
+            Not every client needs ongoing tracking. Sometimes you need one
+            branded snapshot: for a sales pitch, a new client&apos;s
+            starting point, or a quick check after a change.
+          </p>
+        }
+      >
+        <Checklist
+          items={[
+            <><strong>Check any business.</strong> Add a prospect&apos;s business from Google Maps and run one scan. Nothing needs to be connected, and there is no per-client fee.</>,
+            <><strong>Send it under your logo.</strong> On the Agency plan the scan report, as a PDF or a share link, shows your logo, colours and contact details, not GridBeacon&apos;s.</>,
+            <><strong>Pay only for the scan.</strong> A 7 × 7 grid uses 49 credits and a 9 × 9 uses 81, from the plan&apos;s {AGENCY[3]} monthly credits.</>,
+            <><strong>Turn it into tracking later.</strong> If the prospect signs, schedule the same keyword and grid, and the first audit becomes the baseline in their rank history.</>,
+          ]}
+        />
+      </Section>
+
+      <Section
+        id="pricing"
         eyebrow="Pricing"
         title="White Label Is Included in the Agency Plan"
         intro={
@@ -273,6 +304,7 @@ export default function WhiteLabelRankTrackerPage() {
 
       <Section
         id="setup"
+        tone="tint"
         eyebrow="Setup"
         title="Brand Your Reports in a Few Minutes"
       >
@@ -305,7 +337,6 @@ export default function WhiteLabelRankTrackerPage() {
 
       <Section
         id="limits"
-        tone="tint"
         eyebrow="Straight answer"
         title="What Is Not White-Label Yet"
         intro={<p>So there are no surprises after you upgrade:</p>}
@@ -334,7 +365,7 @@ export default function WhiteLabelRankTrackerPage() {
         <RelatedComparisons current={PATH} />
       </Section>
 
-      <Section id="faq" eyebrow="FAQ" title="White-Label Rank Tracking Questions">
+      <Section id="faq" tone="tint" eyebrow="FAQ" title="White-Label Rank Tracking Questions">
         <Faq items={FAQS.map(([question, answer]) => [question, <p key="a">{answer}</p>])} />
       </Section>
 

@@ -20,7 +20,7 @@ import {
   Toc,
 } from "@/components/marketing/seo-landing";
 import { ProductPageStructuredData } from "@/components/marketing/structured-data";
-import { COMPETITORS_CHECKED, SOURCES } from "@/lib/competitors";
+import { COMPETITORS_CHECKED, ROUNDUP_CHECKED, ROUNDUP_PICKS, SOURCES } from "@/lib/competitors";
 import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 
 /*
@@ -37,11 +37,16 @@ import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 const PATH = "/brightlocal-alternative";
 const IMAGES = "/marketing/google-maps-rank-tracker";
 
+/* Search Console (Dec 2026): every query this page gets is plural or
+   comparative (alternatives, competitors, substitute, replacement), so
+   the list of tools comes first and the title carries its real count. */
+const ALTERNATIVES = ROUNDUP_PICKS.filter((tool) => tool.id !== "brightlocal");
+
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Best BrightLocal Alternatives & Competitors (2026) | GridBeacon",
+  title: `${ALTERNATIVES.length} Best BrightLocal Alternatives (2026 Prices) | GridBeacon`,
   description:
-    "BrightLocal alternatives and competitors for Google Maps grids: GridBeacon, Local Falcon, Whitespark, Local Viking and more, compared on keywords, grids and price.",
+    "BrightLocal costs from $31/mo per location. Compare cheaper BrightLocal alternatives for Google Maps grids: GridBeacon from $9/mo, Local Falcon, Whitespark and more.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -52,6 +57,14 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const FAQS: [string, string][] = [
+  [
+    "What are the best BrightLocal alternatives?",
+    `For Google Maps geo-grid tracking, the main BrightLocal competitors are ${ALTERNATIVES.map((tool) => tool.name).join(", ")}. Which is best depends on what you use BrightLocal for: dedicated grid trackers such as GridBeacon, Local Falcon and Whitespark go deeper on grids, while Semrush Local and Localo bundle a grid into a wider platform.`,
+  ],
+  [
+    "Is there a cheaper BrightLocal replacement for geo-grids?",
+    "Yes. BrightLocal starts at $31 a month per location billed annually, and its grid covers up to five keywords. GridBeacon starts at $9 a month for one business, or $19.99 a month for unlimited businesses and keywords, and Whitespark's Local Ranking Grids start at $10 a month. Neither replaces BrightLocal's citation building or review tools.",
+  ],
   [
     "Is GridBeacon a good BrightLocal alternative?",
     "For geo-grid rank tracking on Google Maps, yes. GridBeacon runs larger grids over a wider area and lets you scan as many keywords as your credits cover, where BrightLocal's Local Search Grid covers up to five keywords per location on its standard plans. GridBeacon includes a Citation Audit that checks your listings for errors, but it does not replace BrightLocal's citation building, listings sync, review management or organic rank tracking.",
@@ -88,11 +101,13 @@ export default function BrightLocalAlternativePage() {
       <ProductPageStructuredData name="BrightLocal Alternative" path={PATH} />
 
       <Hero
-        eyebrow="BrightLocal alternative"
-        title="The BrightLocal Alternative Built for Google Maps Grids"
+        eyebrow="BrightLocal alternatives"
+        title="BrightLocal Alternatives & Competitors, Compared"
         lede={
           <>
-            BrightLocal is an all-in-one local SEO suite, and its Local Search
+            Looking for a BrightLocal substitute? Below are{" "}
+            {ALTERNATIVES.length} alternatives with their starting prices,
+            then a closer look at GridBeacon. BrightLocal is an all-in-one local SEO suite, and its Local Search
             Grid is one tool among many. GridBeacon does only geo-grid rank
             tracking, so it goes further: grids up to 21 × 21, a 100-mile
             radius, unlimited keywords and competitor grids from every scan.
@@ -102,7 +117,7 @@ export default function BrightLocalAlternativePage() {
         }
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         primaryNote="No credit card required. New accounts get 500 free scan credits."
-        secondary={{ label: "See the Comparison", href: "#comparison" }}
+        secondary={{ label: "See the Alternatives", href: "#alternatives" }}
         facts={["Unlimited keywords from Starter", "Grids up to 21 × 21", "Plans from $9/month"]}
         updated={COMPETITORS_CHECKED}
         media={
@@ -153,6 +168,7 @@ export default function BrightLocalAlternativePage() {
         </Split>
         <Toc
           items={[
+            [`${ALTERNATIVES.length} BrightLocal alternatives`, "alternatives"],
             ["Side-by-side comparison", "comparison"],
             ["Keyword and grid limits", "limits"],
             ["What it costs", "cost"],
@@ -165,8 +181,34 @@ export default function BrightLocalAlternativePage() {
       </Section>
 
       <Section
-        id="comparison"
+        id="alternatives"
         tone="tint"
+        eyebrow="The list"
+        title={`${ALTERNATIVES.length} BrightLocal Alternatives, With Prices`}
+        intro={<p>Each of these tracks Google Maps rankings on a geo-grid. GridBeacon is ours, so it is listed first; the rest are in the order of our <TextLink href="/best-local-rank-trackers">local rank tracker roundup</TextLink>. Prices are entry prices from each vendor&apos;s own site.</p>}
+      >
+        <ComparisonTable
+          label="BrightLocal alternatives with starting prices"
+          columns={["Tool", "Best for", "Starting price", "Compare"]}
+          rows={ALTERNATIVES.map((tool) => [
+            tool.name,
+            tool.tag,
+            tool.from,
+            tool.page ? (
+              <TextLink key={tool.id} href={tool.page}>
+                {tool.id === "gridbeacon" ? "Google Maps rank tracker" : `GridBeacon vs ${tool.name}`}
+              </TextLink>
+            ) : (
+              <TextLink key={tool.id} href={`/best-local-rank-trackers#${tool.id}`}>{`${tool.name} in the roundup`}</TextLink>
+            ),
+          ])}
+          caption={<>Monthly prices in USD, checked in {ROUNDUP_CHECKED}; they may have changed since. BrightLocal itself starts at $31 a month per location, billed annually.</>}
+        />
+        <OtherAlternatives exclude="brightlocal" />
+      </Section>
+
+      <Section
+        id="comparison"
         eyebrow="Side by side"
         title="GridBeacon vs BrightLocal at a Glance"
         intro={
@@ -218,6 +260,7 @@ export default function BrightLocalAlternativePage() {
 
       <Section
         id="limits"
+        tone="tint"
         eyebrow="Where the tools differ most"
         title="Keyword and Grid Limits: Local Search Grid vs GridBeacon"
         intro={
@@ -256,7 +299,6 @@ export default function BrightLocalAlternativePage() {
 
       <Section
         id="cost"
-        tone="tint"
         eyebrow="Pricing"
         title="What Geo-Grid Tracking Costs in Each Tool"
         intro={
@@ -293,6 +335,7 @@ export default function BrightLocalAlternativePage() {
 
       <Section
         id="why-gridbeacon"
+        tone="tint"
         eyebrow="Where GridBeacon stands out"
         title="Why Teams Choose GridBeacon Over BrightLocal for Grids"
       >
@@ -328,7 +371,6 @@ export default function BrightLocalAlternativePage() {
 
       <Section
         id="when-brightlocal"
-        tone="tint"
         eyebrow="Straight answer"
         title="When BrightLocal Is the Better Fit"
         intro={
@@ -364,6 +406,7 @@ export default function BrightLocalAlternativePage() {
 
       <Section
         id="switching"
+        tone="tint"
         eyebrow="Switching"
         title="Moving Your Grids From BrightLocal to GridBeacon"
         intro={
@@ -394,16 +437,6 @@ export default function BrightLocalAlternativePage() {
           ]}
         />
         <RelatedComparisons current={PATH} />
-      </Section>
-
-      <Section
-        id="other-alternatives"
-        tone="tint"
-        eyebrow="Other options"
-        title="Other BrightLocal Alternatives Worth Comparing"
-        intro={<p>GridBeacon is not the only geo-grid tracker. These tools also track Google Maps rankings on a grid, each with a different strength. Facts are from each vendor&apos;s own site; follow a link for the sources and the date they were checked.</p>}
-      >
-        <OtherAlternatives exclude="brightlocal" />
       </Section>
 
       <Section

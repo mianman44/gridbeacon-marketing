@@ -46,7 +46,7 @@ const PMR = "/marketing/promapranker";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "ProMapRanker Alternatives: GridBeacon Compared | GridBeacon",
+  title: "ProMapRanker Alternatives & Pricing Compared | GridBeacon",
   description:
     "Looking for a ProMapRanker alternative? Compare GridBeacon and ProMapRanker on credits, business limits, free credits, white label and grid sizes, plan by plan.",
   absoluteTitle: true,

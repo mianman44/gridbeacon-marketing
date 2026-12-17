@@ -289,6 +289,12 @@ export default function GoogleMapsRankTrackerPage() {
           />
           <InlineCta>
             <TextLink href="/what-is-a-geo-grid">What is a geo-grid?</TextLink>
+            {" · "}
+            <TextLink href="/rank-tracking-by-city-and-zip-code">Track rankings by city and ZIP code</TextLink>
+            {" · "}
+            <TextLink href="/multi-location-rank-tracking">Multi-location rank tracker</TextLink>
+            {" · "}
+            <TextLink href="/gmb-rank-tracker">GMB rank tracker</TextLink>
           </InlineCta>
         </Split>
       </Section>

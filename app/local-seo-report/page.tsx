@@ -233,7 +233,7 @@ export default function LocalSeoReportPage() {
             ["Format", "Browser view and PDF", "PDF"],
             ["Branding", "Your agency's on the Agency plan", "GridBeacon"],
           ]}
-          caption="White-label applies to the scan report on the Agency plan, not yet to the AI report."
+          caption={<>White-label applies to the scan report on the Agency plan, not yet to the AI report. See <TextLink href="/white-label-rank-tracker">the white-label rank tracker</TextLink>.</>}
         />
       </Section>
 
@@ -255,6 +255,8 @@ export default function LocalSeoReportPage() {
           <TextLink href="/blog/share-of-local-voice">What share of local voice measures</TextLink>
           {" · "}
           <TextLink href="/local-rank-tracker-for-agencies">Local rank tracker for agencies</TextLink>
+          {" · "}
+          <TextLink href="/white-label-rank-tracker">White-label rank tracker</TextLink>
           {" · "}
           <TextLink href="/multi-location-rank-tracking">Multi-location rank tracking</TextLink>
           {" · "}

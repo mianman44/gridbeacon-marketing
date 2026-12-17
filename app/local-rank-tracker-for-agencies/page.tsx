@@ -149,7 +149,7 @@ export default function AgencyPage() {
             },
             {
               title: "Reports a client understands",
-              body: "A heatmap plus a plain explanation of what changed and what you are doing about it.",
+              body: <>A heatmap plus a plain explanation of what changed and what you are doing about it, sent under your own logo with a <TextLink href="/white-label-rank-tracker">white-label rank tracker</TextLink>.</>,
             },
             {
               title: "Room for the team",
@@ -221,7 +221,11 @@ export default function AgencyPage() {
           ]}
         />
         <InlineCta>
-          <TextLink href="/multi-location-rank-tracking">Multi-location rank tracking</TextLink>
+          <TextLink href="/multi-location-rank-tracking">Multi-location rank tracker</TextLink>
+          {" · "}
+          <TextLink href="/gmb-rank-tracker">GMB rank tracker</TextLink>
+          {" · "}
+          <TextLink href="/white-label-rank-tracker">White-label reports</TextLink>
           {" · "}
           <TextLink href="/local-seo-report">Client reports</TextLink>
           {" · "}

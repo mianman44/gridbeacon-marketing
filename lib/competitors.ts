@@ -68,14 +68,15 @@ export const GRIDBEACON = {
 /* One line per geo-grid tracker, shared by the roundup's quick picks
    and the "other alternatives" block on each comparison page. Same
    sources and check date as above. `anchor` is the tool's section id
-   on /best-local-rank-trackers; `page` is its own comparison page. */
+   on /best-local-rank-trackers; `page` is its own comparison page;
+   `from` is the entry price, read with the roundup on ROUNDUP_CHECKED. */
 export const ROUNDUP_PICKS = [
-  { id: "gridbeacon", name: "GridBeacon", tag: "Maps grids, lowest cost", body: "Most credits per dollar, grids to 21 × 21, unlimited businesses.", page: "/google-maps-rank-tracker" },
-  { id: "local-falcon", name: "Local Falcon", tag: "Maps, Apple and AI search", body: "Tracks Apple Maps and AI answer engines too, with white label and an API.", page: "/local-falcon-alternative" },
-  { id: "brightlocal", name: "BrightLocal", tag: "All-in-one local SEO", body: "Citations, listings, reviews and audits, with a geo-grid built in.", page: "/brightlocal-alternative" },
-  { id: "whitespark", name: "Whitespark", tag: "Smallest budget", body: "Local Ranking Grids start at $10 a month for 2,000 credits.", page: "/whitespark-alternative" },
-  { id: "local-viking", name: "Local Viking", tag: "GBP management", body: "Geo-grids plus scheduled Google Business Profile posts.", page: "/local-viking-alternative" },
-  { id: "semrush-local", name: "Semrush Local", tag: "Semrush users", body: "Map Rank Tracker inside the Semrush platform, priced per location.", page: null },
-  { id: "localo", name: "Localo", tag: "Guided optimization", body: "Position map with AI tasks and content publishing for owners.", page: null },
-  { id: "promapranker", name: "ProMapRanker", tag: "Credits that roll over", body: "Paid credits never expire, and white label comes with paid plans.", page: "/promapranker-alternative" },
+  { id: "gridbeacon", name: "GridBeacon", tag: "Maps grids, lowest cost", body: "Most credits per dollar, grids to 21 × 21, unlimited businesses.", page: "/google-maps-rank-tracker", from: "$9/mo; free plan" },
+  { id: "local-falcon", name: "Local Falcon", tag: "Maps, Apple and AI search", body: "Tracks Apple Maps and AI answer engines too, with white label and an API.", page: "/local-falcon-alternative", from: "$24.99/mo; 100 free credits" },
+  { id: "brightlocal", name: "BrightLocal", tag: "All-in-one local SEO", body: "Citations, listings, reviews and audits, with a geo-grid built in.", page: "/brightlocal-alternative", from: "$31/mo per location (annual)" },
+  { id: "whitespark", name: "Whitespark", tag: "Smallest budget", body: "Local Ranking Grids start at $10 a month for 2,000 credits.", page: "/whitespark-alternative", from: "$10/mo; 200 free credits" },
+  { id: "local-viking", name: "Local Viking", tag: "GBP management", body: "Geo-grids plus scheduled Google Business Profile posts.", page: "/local-viking-alternative", from: "$39/mo" },
+  { id: "semrush-local", name: "Semrush Local", tag: "Semrush users", body: "Map Rank Tracker inside the Semrush platform, priced per location.", page: null, from: "$30/mo per location" },
+  { id: "localo", name: "Localo", tag: "Guided optimization", body: "Position map with AI tasks and content publishing for owners.", page: null, from: "$39/mo for one profile" },
+  { id: "promapranker", name: "ProMapRanker", tag: "Credits that roll over", body: "Paid credits never expire, and white label comes with paid plans.", page: "/promapranker-alternative", from: "$19/mo; free plan" },
 ] as const;
