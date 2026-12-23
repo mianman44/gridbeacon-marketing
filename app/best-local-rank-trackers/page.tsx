@@ -130,7 +130,7 @@ export default function BestLocalRankTrackersPage() {
             title: tool.name,
             body: <>{tool.body} <strong>From {tool.from}.</strong></>,
             href: tool.page ?? `#${tool.id}`,
-            linkLabel: tool.id === "gridbeacon" ? "Google Maps rank tracker" : tool.page ? `${tool.name} alternatives` : `${tool.name} review`,
+            linkLabel: tool.id === "gridbeacon" ? "Map rank tracker" : tool.page ? `${tool.name} alternatives` : `${tool.name} review`,
           }))}
         />
         <Toc
@@ -261,6 +261,8 @@ export default function BestLocalRankTrackersPage() {
             ]}
             source={
               <>
+                <TextLink href="/google-maps-rank-tracker">Map rank tracker</TextLink>
+                {" · "}
                 <TextLink href="/pricing">GridBeacon pricing</TextLink>
                 {" · "}
                 <TextLink href="/white-label-rank-tracker">White-label rank tracker</TextLink>

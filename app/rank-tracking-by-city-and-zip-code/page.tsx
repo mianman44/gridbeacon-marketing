@@ -67,6 +67,10 @@ const FAQS: [string, string][] = [
     "A geo-grid can reach well beyond your address: grids run up to 21 × 21 points and a 100-mile radius. Service-area businesses can also centre the scan on another city or ZIP code they serve. Expect lower ranks far from your listing; that is how Google weighs distance, and the map shows exactly where it happens.",
   ],
   [
+    "Does it work with postcodes in the UK, Canada or Australia?",
+    "Yes. Rank tracking by postcode works the same way as by ZIP code: search the postcode or town when you set the scan's centre, or drag the pin, and choose a radius that covers it. Scans run against Google Maps at the exact coordinates you choose, so any country Google Maps covers works.",
+  ],
+  [
     "Do I get a separate report for each ZIP code?",
     "No. Each scan produces one heatmap of the whole area, with your rank at every point and who ranked at each point. Use a grid and radius that cover the ZIP codes you serve, and read the map neighbourhood by neighbourhood.",
   ],
@@ -87,8 +91,8 @@ export default function CityZipRankTrackingPage() {
         lede={
           <>
             Your Google Maps rank is different in every part of town. A
-            geo-grid runs the same search from points across a city or a ZIP
-            code and maps your position at each one, so you can see which
+            geo-grid runs the same search from points across a city, a ZIP
+            code or a postcode and maps your position at each one, so you can see which
             neighbourhoods you win and which go to competitors.
           </>
         }

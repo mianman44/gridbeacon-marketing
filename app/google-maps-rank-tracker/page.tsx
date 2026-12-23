@@ -42,9 +42,9 @@ const MRI_IMAGES = "/marketing/rank-mri";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Google Maps Rank Tracker with Free Heatmaps | GridBeacon",
+  title: "Google Maps Rank Tracker: Free Map Pack Heatmaps | GridBeacon",
   description:
-    "Track Google Maps rankings across your whole service area. See heatmaps, competitors and rank history. Start free with 500 credits, no credit card.",
+    "A map rank tracker for Google Maps: see your map pack rank across your whole service area, with heatmaps, competitors and history. 500 free credits.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -76,6 +76,27 @@ const FAQS: [string, React.ReactNode][] = [
       for the searches its customers use. GridBeacon checks from many
       points across a service area rather than one, so you can see the
       areas where you rank well and the areas where you don&apos;t.
+    </p>,
+  ],
+  [
+    "What is a map rank tracker?",
+    <p key="a">
+      Another name for a Google Maps rank tracker: a tool that measures where
+      a business ranks in the map pack and on Google Maps for a keyword. A
+      geo-grid map rank tracker like GridBeacon draws those ranks on a map,
+      one point at a time, so you see how your position changes across the
+      area you serve instead of a single number.
+    </p>,
+  ],
+  [
+    "Is a Google Places rank tracker the same thing?",
+    <p key="a">
+      Yes. Google Places was the old name for business listings on Google
+      Maps; they became Google My Business and are now Google Business
+      Profiles. A Google Places rank tracker, a{" "}
+      <TextLink href="/gmb-rank-tracker">GMB rank tracker</TextLink> and a
+      Google Maps rank tracker all measure the same thing: where a listing
+      appears in Google Maps and local pack results.
     </p>,
   ],
   [
@@ -185,8 +206,8 @@ export default function GoogleMapsRankTrackerPage() {
         title="Google Maps Rank Tracker Built for Local SEO"
         lede={
           <>
-            See how your Google Business Profile ranks across different
-            locations, not just from one search point. GridBeacon turns
+            See how your Google Business Profile (once called Google Places)
+            ranks across different locations, not just from one search point. GridBeacon turns
             Google Maps rankings into a visual geo-grid so you can find weak
             areas, competitors and growth opportunities.
           </>
