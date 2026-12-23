@@ -420,6 +420,47 @@ export function AboutStructuredData() {
   );
 }
 
+/* /services: its breadcrumb and the catalog as an OfferCatalog. The
+   caller passes names, prices and paths straight from the live
+   service catalog, so nothing here is hard-coded. */
+export function ServiceCatalogStructuredData({
+  path,
+  services,
+}: {
+  path: string;
+  services: { name: string; description: string; path: string; price: string; currency: string }[];
+}) {
+  return (
+    <JsonLd
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          breadcrumb("Local SEO Services", path),
+          {
+            "@type": "OfferCatalog",
+            "@id": `${SITE_URL}${path}#catalog`,
+            name: "GridBeacon Local SEO Services",
+            url: `${SITE_URL}${path}`,
+            itemListElement: services.map((service) => ({
+              "@type": "Offer",
+              url: `${SITE_URL}${service.path}`,
+              price: service.price,
+              priceCurrency: service.currency,
+              itemOffered: {
+                "@type": "Service",
+                name: service.name,
+                description: service.description,
+                serviceType: "Local SEO",
+                provider: { "@type": "Organization", "@id": ORGANIZATION_ID, name: "GridBeacon", url: SITE_URL },
+              },
+            })),
+          },
+        ],
+      }}
+    />
+  );
+}
+
 export function BreadcrumbStructuredData({
   name,
   path,
