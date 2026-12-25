@@ -166,7 +166,8 @@ export default function ContactPage() {
                 <div>
                   <dt>Billing and refunds</dt>
                   <dd>
-                    Write to the same address.
+                    Write to the same address. Charges appear on your
+                    card statement as Hustle 24/7.
                     <span className={styles.infoNote}>
                       Payments taken through Paddle can also be managed
                       through Paddle&rsquo;s own buyer support.

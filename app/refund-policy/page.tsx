@@ -64,15 +64,26 @@ export default function RefundPolicyPage() {
         {
           title: "3. Subscription payments",
           content: (
-            <p>
-              Cancelling a subscription does not by itself
-              create a refund for an already completed
-              billing period. If you request a refund for
-              a recent subscription charge, we will review
-              the request together with relevant usage and
-              applicable legal or payment-processor
-              requirements.
-            </p>
+            <>
+              <p>
+                Cancelling a subscription does not by itself
+                create a refund for an already completed
+                billing period. If you request a refund for
+                a recent subscription charge, we will review
+                the request together with relevant usage and
+                applicable legal or payment-processor
+                requirements.
+              </p>
+
+              <p>
+                Charges for GridBeacon appear on card
+                statements under Hustle 24/7, the parent
+                company that operates GridBeacon. If you
+                don&rsquo;t recognise a charge, contact
+                founder@gridbeaconhq.com before disputing it
+                and we will identify it for you.
+              </p>
+            </>
           ),
         },
         {

@@ -76,13 +76,22 @@ export default function CancellationPolicyPage() {
         {
           title: "5. Refunds and cancellation are different",
           content: (
-            <p>
-              Cancelling future renewal does not
-              automatically refund an already completed
-              payment. Refund requests are handled
-              separately under the GridBeacon Refund
-              Policy and applicable law.
-            </p>
+            <>
+              <p>
+                Cancelling future renewal does not
+                automatically refund an already completed
+                payment. Refund requests are handled
+                separately under the GridBeacon Refund
+                Policy and applicable law.
+              </p>
+
+              <p>
+                Subscription charges, including renewals,
+                appear on card statements under Hustle
+                24/7, the parent company that operates
+                GridBeacon.
+              </p>
+            </>
           ),
         },
         {

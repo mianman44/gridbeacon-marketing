@@ -154,6 +154,9 @@ export default function TermsPage() {
                 for transactions processed through its
                 checkout. Applicable taxes may be
                 calculated and collected during checkout.
+                Charges appear on your card statement
+                under Hustle 24/7, the operator of
+                GridBeacon.
               </p>
 
               <p>
