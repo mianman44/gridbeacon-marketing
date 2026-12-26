@@ -98,7 +98,7 @@ export default function ServiceAreaBusinessPage() {
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         primaryNote="No credit card required. New accounts get 500 free scan credits."
         secondary={{ label: "Why SABs Are Different", href: "#why" }}
-        facts={["No profile access needed", "Grids up to 21 × 21", "Radius up to 100 miles"]}
+        facts={["No profile access needed", "Grids to 21 × 21 on paid plans", "Radius up to 100 miles"]}
         media={
           <Screenshot
             src={`${IMAGES}/geo-grid-scan-dallas-20260919.webp`}

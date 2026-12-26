@@ -100,7 +100,7 @@ export default function LocalVikingAlternativePage() {
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         primaryNote="No credit card required. New accounts get 500 free scan credits."
         secondary={{ label: "See the Comparison", href: "#comparison" }}
-        facts={["Unlimited businesses", "32,000 credits for $69.99", "Grids up to 21 × 21"]}
+        facts={["Unlimited businesses", "32,000 credits for $69.99", "Grids to 21 × 21 on paid plans"]}
         updated={COMPETITORS_CHECKED}
         media={
           <Screenshot
@@ -130,7 +130,8 @@ export default function LocalVikingAlternativePage() {
           }
         >
           <p>
-            <strong>Choose GridBeacon</strong> if geo-grids are what you use
+            <strong>Choose GridBeacon</strong>{" "}
+            if geo-grids are what you use
             Local Viking for and its listing cap is what pushes you up a
             plan. At 32,000 credits a month, GridBeacon costs $69.99 with no
             limit on businesses; Local Viking&apos;s plan with the same

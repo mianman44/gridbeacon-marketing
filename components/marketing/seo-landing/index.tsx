@@ -19,10 +19,14 @@ import { MarketingHeader } from "@/components/marketing/marketing-header";
 import { FaqStructuredData } from "@/components/marketing/structured-data";
 
 import styles from "./seo-landing.module.css";
+import { TrackedFileLink } from "./tracked-link";
 
 export interface LinkTarget {
   label: string;
   href: string;
+  /* For a link to a file such as a PDF: the analytics event its click
+     sends. The file opens in a new tab. */
+  fileEvent?: string;
 }
 
 const leavesPage = (href: string) =>
@@ -61,8 +65,10 @@ export function ButtonLink({
   href,
   children,
   variant = "primary",
+  fileEvent,
 }: {
   href: string;
+  fileEvent?: string;
   children: ReactNode;
   variant?: "primary" | "secondary" | "onDark";
 }) {
@@ -73,6 +79,10 @@ export function ButtonLink({
         ? styles.buttonSecondary
         : styles.buttonOnDark
   }`;
+
+  if (fileEvent) {
+    return <TrackedFileLink className={className} href={href} event={fileEvent}>{children}</TrackedFileLink>;
+  }
 
   // The app and in-page anchors are plain links; site pages go
   // through next/link.
@@ -265,6 +275,7 @@ export function Hero({
   secondary,
   facts,
   updated,
+  checked,
   media,
 }: {
   /* The page's name in a visible Home / page trail, matching its
@@ -279,11 +290,15 @@ export function Hero({
   facts?: string[];
   /* e.g. "September 2026": when the competitor facts were checked. */
   updated?: string;
-  media: ReactNode;
+  /* A full date line in place of "Updated ...". */
+  checked?: string;
+  /* Without media the hero is one compact column, for pages whose
+     answer is the table directly below. */
+  media?: ReactNode;
 }) {
   return (
-    <section className={styles.hero}>
-      <div className={`${styles.container} ${styles.heroGrid}`}>
+    <section className={`${styles.hero} ${media ? "" : styles.heroCompact}`}>
+      <div className={`${styles.container} ${media ? styles.heroGrid : ""}`}>
         <div>
           {crumb && (
             <nav className={styles.breadcrumb} aria-label="Breadcrumb">
@@ -297,7 +312,7 @@ export function Hero({
           <h1 className={styles.heroTitle}>{title}</h1>
           <p className={styles.heroLede}>{lede}</p>
           <div className={styles.actions}>
-            <ButtonLink href={primary.href}>{primary.label}</ButtonLink>
+            <ButtonLink href={primary.href} fileEvent={primary.fileEvent}>{primary.label}</ButtonLink>
             {secondary && (
               <ButtonLink href={secondary.href} variant="secondary">
                 {secondary.label}
@@ -311,8 +326,9 @@ export function Hero({
             </ul>
           )}
           {updated && <p className={styles.updated}>Updated {updated}</p>}
+          {checked && <p className={styles.updated}>{checked}</p>}
         </div>
-        <div>{media}</div>
+        {media && <div>{media}</div>}
       </div>
     </section>
   );

@@ -55,7 +55,7 @@ export const metadata: Metadata = pageMetadata({
 const FAQS: [string, string][] = [
   [
     "Is GridBeacon a good Whitespark alternative?",
-    "For Google Maps geo-grid tracking, yes. GridBeacon and Whitespark Local Ranking Grids both charge one credit per grid point, but GridBeacon includes more credits for the money on comparable plans, allows larger grids (up to 441 points against 225) and gives 500 free credits against 200. Whitespark is the better fit if you need organic and Bing rank tracking, or white-label links on a small plan.",
+    "For Google Maps geo-grid tracking, yes. GridBeacon and Whitespark Local Ranking Grids both charge one credit per grid point, but GridBeacon includes more credits for the money on comparable plans, allows larger grids on paid plans (up to 441 points against 225) and gives 500 free credits against 200. Whitespark is the better fit if you need organic and Bing rank tracking, or white-label links on a small plan.",
   ],
   [
     "Is GridBeacon cheaper than Whitespark?",
@@ -99,7 +99,7 @@ export default function WhitesparkAlternativePage() {
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         primaryNote="No credit card required. New accounts get 500 free scan credits."
         secondary={{ label: "Compare Credit Prices", href: "#credits" }}
-        facts={["15,000 credits for $34.99", "Grids up to 441 points", "500 free credits"]}
+        facts={["15,000 credits for $34.99", "Up to 441 points on paid plans", "500 free credits"]}
         updated={COMPETITORS_CHECKED}
         media={
           <Screenshot
@@ -259,7 +259,7 @@ export default function WhitesparkAlternativePage() {
             },
             {
               title: "A bigger free start",
-              body: "500 free credits covers one full 21 × 21 scan, or twenty 5 × 5 scans, before you pay anything.",
+              body: "500 free credits covers twenty 5 × 5 scans before you pay anything.",
             },
             {
               title: "Unlimited businesses and keywords",

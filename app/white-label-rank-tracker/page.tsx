@@ -9,6 +9,7 @@ import {
   InlineCta,
   RelatedComparisons,
   Screenshot,
+  ScreenshotPair,
   Section,
   SeoLandingPage,
   Split,
@@ -37,18 +38,18 @@ import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 
 const PATH = "/white-label-rank-tracker";
 const IMAGES = "/marketing/google-maps-rank-tracker";
-/* Real captures of scan 706 with the business and competitor names
-   covered; see SCREENSHOT-SOURCES.md. They show GridBeacon's own
-   header, so captions say what white label changes, never that these
-   are branded. */
+/* The sample report is a real scan with every business name replaced,
+   rendered by the app for a fictional agency; see SCREENSHOT-SOURCES.md.
+   The page-two and settings captures are older and unbranded. */
 const WL = "/marketing/white-label";
+const SAMPLE_PDF = `${WL}/sample-white-label-rank-report-20261225.pdf`;
 const AGENCY = GRIDBEACON.plans[2];
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "White Label Rank Tracker & Checker With Your Logo | GridBeacon",
+  title: "White Label Rank Tracker for Agencies: Your Logo",
   description:
-    "White-label rank tracker and rank checker for local SEO agencies: Google Maps geo-grid reports, PDFs and client links with your logo, colours and contact details.",
+    "Send Google Maps rank reports with your agency's logo, colours and contact details. Unlimited clients, no per-client fee. See a sample branded report.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -62,6 +63,10 @@ const FAQS: [string, string][] = [
   [
     "Can I put my logo on rank tracking reports?",
     "Yes, on the Agency plan. Upload your logo once in workspace settings and it replaces GridBeacon's on every scan, keyword and location report, online, as a PDF and through share links, together with your agency name, header colour and contact details.",
+  ],
+  [
+    "Can I see a white-label report before I pay?",
+    "Yes. Open the sample report on this page to see a finished one. You can also create a free account with 500 credits to test the scans. Adding your own logo needs the Agency plan.",
   ],
   [
     "Is there a white-label rank checker for one-off audits?",
@@ -107,26 +112,26 @@ export default function WhiteLabelRankTrackerPage() {
         title="A White-Label Rank Tracker for Local SEO Agencies"
         lede={
           <>
-            Send clients Google Maps ranking reports that look like your
-            agency made them. On the Agency plan, every geo-grid scan,
-            keyword and location report, online, as a PDF or through a live
-            link, carries your logo, colours and contact details. Unlimited
-            clients, one flat price.
+            Send clients Google Maps ranking reports with your logo, colours
+            and contact details. Share them as a PDF or a live link that never
+            mentions GridBeacon. The Agency plan covers unlimited clients for{" "}
+            {AGENCY[1]} a month, or {AGENCY[2]} a month billed annually, with{" "}
+            {AGENCY[3]} scan credits included.
           </>
         }
-        primary={{ label: "Start Free", href: SIGNUP_URL }}
-        primaryNote="No credit card required. New accounts get 500 free scan credits."
-        secondary={{ label: "What Gets Branded", href: "#branded" }}
+        primary={{ label: "See a Sample Report", href: SAMPLE_PDF, fileEvent: "sample_report_download" }}
+        primaryNote="500 free credits to test scanning. White-label branding needs the Agency plan."
+        secondary={{ label: "Start Free", href: SIGNUP_URL }}
         facts={[`Agency plan from ${AGENCY[2]}/month`, "Unlimited clients", "Live client links"]}
         media={
           <Screenshot
-            src={`${WL}/scan-report-page1-20261108.webp`}
-            width={817}
-            height={770}
+            src={`${WL}/sample-report-branded-20261225.webp`}
+            width={1240}
+            height={1755}
             eager
             sizes="(min-width: 1240px) 600px, (min-width: 1024px) 50vw, 100vw"
-            alt="Page one of a GridBeacon scan report for a Dallas coffee shop: header bar, visibility, average rank, 3-pack share and a 127-point ranking map"
-            caption="A real scan report, business name hidden. On the Agency plan, your logo, name and colour replace the GridBeacon header bar."
+            alt="Sample white-label Google Maps rank report showing an agency's own logo and header colour"
+            caption="Sample report with a fictional agency's branding."
           />
         }
       />
@@ -163,6 +168,7 @@ export default function WhiteLabelRankTrackerPage() {
         </Split>
         <Toc
           items={[
+            ["Before and after", "before-after"],
             ["What gets branded", "branded"],
             ["How clients see reports", "sharing"],
             ["One-off rank checks", "rank-checker"],
@@ -172,6 +178,38 @@ export default function WhiteLabelRankTrackerPage() {
             ["FAQ", "faq"],
           ]}
         />
+      </Section>
+
+      <Section
+        id="before-after"
+        eyebrow="Before and after"
+        title="Before and After: The Same Report With Your Brand"
+        intro={
+          <p>
+            Both reports show the same scan. On Starter and Professional,
+            clients see GridBeacon&apos;s header. On Agency, they see your
+            logo, your colour and your contact details.
+          </p>
+        }
+      >
+        <ScreenshotPair>
+          <Screenshot
+            src={`${WL}/sample-report-gridbeacon-20261225.webp`}
+            width={1240}
+            height={1755}
+            sizes="(min-width: 768px) 50vw, 100vw"
+            alt="Page one of a Google Maps rank report with GridBeacon's logo in a dark header"
+            caption="Before: the report on Starter and Professional."
+          />
+          <Screenshot
+            src={`${WL}/sample-report-branded-20261225.webp`}
+            width={1240}
+            height={1755}
+            sizes="(min-width: 768px) 50vw, 100vw"
+            alt="The same rank report with a sample agency's logo, plum header and contact details"
+            caption="After: the same scan on Agency, with a fictional agency's branding."
+          />
+        </ScreenshotPair>
       </Section>
 
       <Section
@@ -210,12 +248,12 @@ export default function WhiteLabelRankTrackerPage() {
         <Split
           media={
             <Screenshot
-              src={`${WL}/shared-report-link-20261108.webp`}
-              width={850}
-              height={1195}
+              src={`${WL}/shared-report-link-branded-20261225.webp`}
+              width={1240}
+              height={1747}
               sizes="(min-width: 1024px) 40vw, 100vw"
-              alt="A GridBeacon scan report opened from a share link, with a Print or save as PDF button above it"
-              caption="A report opened from a share link, without white label. With it on, the bar reads Shared by and your agency name."
+              alt="A white-label rank report opened from a share link: the bar reads Shared by Northside Local SEO (sample), above the agency's own header"
+              caption="A report opened from a share link, with a fictional agency's branding."
             />
           }
         >

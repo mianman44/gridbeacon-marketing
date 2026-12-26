@@ -20,7 +20,7 @@ import {
   Toc,
 } from "@/components/marketing/seo-landing";
 import { ProductPageStructuredData } from "@/components/marketing/structured-data";
-import { PROMAPRANKER_CHECKED, SOURCES } from "@/lib/competitors";
+import { PROMAPRANKER_CHECKED, PROMAPRANKER_CREDIT_NOTE, SOURCES } from "@/lib/competitors";
 import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 
 /*
@@ -61,23 +61,23 @@ export const metadata: Metadata = pageMetadata({
 const FAQS: [string, string][] = [
   [
     "Is GridBeacon a good ProMapRanker alternative?",
-    "Yes, if you track more than a handful of businesses. Both tools sell 8,000 credits a month for about $19 and run grids up to 21 × 21, but ProMapRanker limits its Starter plan to 5 businesses and Growth to 30, while every paid GridBeacon plan has unlimited businesses. GridBeacon is also cheaper at 32,000 credits ($69.99 against $79) and offers annual billing. ProMapRanker is the better fit if you want credits that never expire or white label on a small plan.",
+    `Yes, if you track more than a handful of businesses. Both tools sell 8,000 credits a month for about $19 and run grids up to 21 × 21, but ProMapRanker limits its Starter plan to 5 businesses and Growth to 30, while every paid GridBeacon plan has unlimited businesses. GridBeacon is also cheaper at 32,000 credits ($69.99 against $79) and offers annual billing. ProMapRanker is the better fit if you want credits that never expire or white label on a small plan. ${PROMAPRANKER_CREDIT_NOTE}`,
   ],
   [
     "How does ProMapRanker pricing compare with GridBeacon?",
-    `ProMapRanker lists Starter at $19 a month (8,000 credits, 5 businesses), Growth at $39 (16,000 credits, 30 businesses) and Agency at $79 (32,000 credits, unlimited businesses), with no annual price listed. GridBeacon is $19.99 (8,000 credits), $34.99 (15,000) and $69.99 (32,000) a month, or $15.99, $27.99 and $55.99 billed annually, with unlimited businesses on all three. ProMapRanker prices checked in ${PROMAPRANKER_CHECKED}.`,
+    `ProMapRanker lists Starter at $19 a month (8,000 credits, 5 businesses), Growth at $39 (16,000 credits, 30 businesses) and Agency at $79 (32,000 credits, unlimited businesses), with no annual price listed. GridBeacon is $19.99 (8,000 credits), $34.99 (15,000) and $69.99 (32,000) a month, or $15.99, $27.99 and $55.99 billed annually, with unlimited businesses on all three. ProMapRanker prices checked in ${PROMAPRANKER_CHECKED}. ${PROMAPRANKER_CREDIT_NOTE}`,
   ],
   [
     "Do ProMapRanker credits roll over?",
-    "ProMapRanker says its paid credits roll over and never expire. GridBeacon's monthly plan credits reset each billing cycle; credits from top-up packs carry over.",
+    "ProMapRanker says its paid credits roll over and never expire while your subscription is active. GridBeacon's monthly plan credits reset each billing cycle; credits from top-up packs carry over.",
   ],
   [
     "How many credits does a grid scan use in each tool?",
-    "GridBeacon charges one credit per grid point per keyword, so a 7 × 7 scan uses 49 credits, and switched-off points are not charged. ProMapRanker's credit table also counts one credit per point per keyword, but its FAQ says each grid point costs 2 credits, so check with ProMapRanker before comparing scan volumes.",
+    `GridBeacon charges one credit per grid point per keyword, so a 7 × 7 scan uses 49 credits, and switched-off points are not charged. ${PROMAPRANKER_CREDIT_NOTE}`,
   ],
   [
     "Does GridBeacon have a free plan like ProMapRanker?",
-    "Yes. GridBeacon's free plan starts with 500 credits and covers 1 business and 3 keywords; ProMapRanker's free plan gives 150 one-time credits and 1 saved business. GridBeacon also has a free 3 × 3 Google Maps rank checker that needs no account.",
+    "Yes. GridBeacon's free plan starts with 500 credits and covers 1 business and 3 keywords; ProMapRanker's free plan gives 18 one-time credits (one 3 × 3 scan) and 1 saved business. GridBeacon also has a free 3 × 3 Google Maps rank checker that needs no account.",
   ],
   [
     "Does GridBeacon offer white label like ProMapRanker?",
@@ -172,8 +172,8 @@ export default function ProMapRankerAlternativePage() {
         title="ProMapRanker vs GridBeacon Plans"
         intro={
           <p>
-            Both count credits per grid point per keyword, so credits are the
-            fairest measure. Business limits are where the plans differ most.
+            Both charge credits for each grid point and keyword. Business
+            limits are where the plans differ most. {PROMAPRANKER_CREDIT_NOTE}
           </p>
         }
       >
@@ -181,13 +181,13 @@ export default function ProMapRankerAlternativePage() {
           label="Monthly plans compared, GridBeacon and ProMapRanker"
           columns={["", "GridBeacon", "ProMapRanker"]}
           rows={[
-            ["Free plan", "500 credits, 1 business, 3 keywords", "150 one-time credits, 1 saved business"],
+            ["Free plan", "500 credits, 1 business, 3 keywords", "18 one-time credits (one 3 × 3 scan), 1 saved business"],
             ["8,000 credits", "$19.99/mo, unlimited businesses", "$19/mo (Starter), 5 businesses"],
             ["15,000–16,000 credits", "15,000 for $34.99/mo, unlimited businesses", "16,000 for $39/mo (Growth), 30 businesses"],
             ["32,000 credits", "$69.99/mo, unlimited businesses", "$79/mo (Agency), unlimited businesses"],
             ["Annual billing", "$15.99, $27.99 and $55.99 a month", "Not listed"],
-            ["Unused credits", "Plan credits reset each cycle; top-up credits carry over", "Paid credits roll over and never expire"],
-            ["Extra credits", "Top-ups: 2,000 for $9.99, 5,000 for $19.99, 10,000 for $34.99", "Not listed"],
+            ["Unused credits", "Plan credits reset each cycle; top-up credits carry over", "Paid credits roll over and never expire while subscribed"],
+            ["Extra credits", "Top-ups: 2,000 for $9.99, 5,000 for $19.99, 10,000 for $34.99", "One-time top-ups; price not listed"],
             ["Refunds", <TextLink key="r" href="/refund-policy">Our refund policy</TextLink>, "7-day money-back guarantee on the first paid month"],
           ]}
           caption={
@@ -254,11 +254,11 @@ export default function ProMapRankerAlternativePage() {
             },
             {
               title: "Less at agency volume",
-              body: "32,000 credits a month cost $69.99 on GridBeacon against $79 on ProMapRanker, and $55.99 a month billed annually.",
+              body: `32,000 credits a month cost $69.99 on GridBeacon against $79 on ProMapRanker, and $55.99 a month billed annually. ${PROMAPRANKER_CREDIT_NOTE}`,
             },
             {
               title: "A bigger free start",
-              body: "500 free credits, enough for a full 21 × 21 scan or twenty 5 × 5 scans, against 150.",
+              body: "500 free credits, enough for twenty 5 × 5 scans, against 18 credits for one 3 × 3 scan.",
             },
             {
               title: "See who wins each point",

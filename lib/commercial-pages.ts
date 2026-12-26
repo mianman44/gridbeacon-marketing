@@ -96,7 +96,7 @@ export const GMB_RANK_TRACKER: CommercialPageContent = {
   title: "A GMB Rank Tracker That Maps Your Google Business Profile Rankings",
   description: "Track where your Google Business Profile (formerly GMB) ranks on Google Maps from every point of a geo-grid. No profile login needed. 500 free credits.",
   lede: "Google My Business is now called Google Business Profile, but the question behind GMB tracking is the same: where does your listing show up in the map pack? GridBeacon finds your profile by name or Google Maps link, searches your keyword from every point of a grid around it, and shows the rank your profile holds at each one.",
-  facts: ["No GBP login or manager access needed", "3 × 3 to 21 × 21 grids", "500 free credits, no card"],
+  facts: ["No GBP login or manager access needed", "Grids to 21 × 21 on paid plans", "500 free credits, no card"],
   access: "Create an account with 500 free scan credits. No card required; scheduled scans need a paid plan.",
   preview: { heading: "Track a profile, not just a keyword", rows: [["Find the profile", "Search by business name and city, or paste its Google Maps link."], ["Scan the area around it", "One Google Maps search per grid point, one credit each."], ["Read the profile's reach", "See where it holds the top 3, where it slips and who takes its place."]], caption: "Workflow overview. GridBeacon reads public Google Maps results; it never signs in to or edits the profile." },
   features: [

@@ -81,7 +81,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is there a free geo-grid rank checker?",
-    "Yes. GridBeacon's free Google Maps rank checker runs a 3 × 3 geo-grid scan for any business without an account, and a free GridBeacon account includes 500 credits for larger grids.",
+    "Yes. GridBeacon's free Google Maps rank checker runs a 3 × 3 geo-grid scan for any business without an account, and a free GridBeacon account includes 500 credits for grids up to 5 × 5.",
   ],
 ];
 
@@ -351,7 +351,7 @@ export default function WhatIsAGeoGridPage() {
 
       <CtaBand
         title="See Your Own Geo-Grid"
-        body="Run a free 3 × 3 scan now, or create an account for 500 free credits and grids up to 21 × 21."
+        body="Run a free 3 × 3 scan now, or create an account for 500 free credits and grids up to 5 × 5. Paid plans go up to 21 × 21."
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         note="No credit card required."
         secondary={{ label: "Free Rank Checker", href: "/google-maps-rank-checker" }}

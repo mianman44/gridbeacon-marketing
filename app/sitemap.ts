@@ -10,22 +10,31 @@ export const dynamic='force-dynamic';
 /* When each page's own content last changed. Move a date only with a real
    content edit: Google stops trusting lastmod that changes on every build. */
 const INDUSTRY_PAGES_UPDATED = "2026-09-27";
+/* Industry pages edited since; the rest keep the date above. */
+const INDUSTRY_UPDATED: Record<string, string> = {
+  "/local-rank-tracking-for-plumbers": "2026-12-25",
+  "/local-rank-tracking-for-dentists": "2026-12-25",
+  "/local-rank-tracking-for-roofers": "2026-12-25",
+  "/local-rank-tracking-for-garage-door-companies": "2026-12-25",
+  "/local-rank-tracking-for-electricians": "2026-12-25",
+  "/local-rank-tracking-for-chiropractors": "2026-12-25",
+};
 
 const PAGES_UPDATED: Record<string, string> = {
-  "/": "2026-12-17",
+  "/": "2026-12-25",
   "/about": "2026-11-03",
   "/automated-google-maps-rank-tracking": "2026-10-30",
-  "/best-local-rank-trackers": "2026-12-23",
+  "/best-local-rank-trackers": "2026-12-25",
   "/blog": "2026-11-02",
-  "/brightlocal-alternative": "2026-12-17",
+  "/brightlocal-alternative": "2026-12-25",
   "/cancellation-policy": "2026-09-24",
   "/citation-audit": "2026-12-17",
   "/contact": "2026-11-03",
   "/features": "2026-11-02",
-  "/gmb-rank-tracker": "2026-12-17",
+  "/gmb-rank-tracker": "2026-12-25",
   "/google-business-profile-monitoring": "2026-10-30",
-  "/google-maps-rank-checker": "2026-12-17",
-  "/google-maps-rank-tracker": "2026-12-23",
+  "/google-maps-rank-checker": "2026-12-25",
+  "/google-maps-rank-tracker": "2026-12-25",
   "/google-review-link-generator": "2026-11-08",
   "/how-gridbeacon-checks-rankings": "2026-11-02",
   "/google-review-analysis": "2026-10-30",
@@ -35,21 +44,21 @@ const PAGES_UPDATED: Record<string, string> = {
   "/local-rank-tracking-by-industry": "2026-09-27",
   "/local-seo-competitor-analysis": "2026-12-17",
   "/local-seo-report": "2026-12-17",
-  "/local-viking-alternative": "2026-11-08",
-  "/promapranker-alternative": "2026-12-17",
+  "/local-viking-alternative": "2026-12-25",
+  "/promapranker-alternative": "2026-12-25",
   "/rank-tracking-by-city-and-zip-code": "2026-12-23",
   "/multi-location-rank-tracking": "2026-12-17",
-  "/pricing": "2026-12-17",
+  "/pricing": "2026-12-25",
   "/privacy": "2026-09-25",
   "/rank-mri": "2026-10-31",
   "/refund-policy": "2026-09-24",
   "/security": "2026-11-02",
-  "/service-area-business-rank-tracking": "2026-12-17",
+  "/service-area-business-rank-tracking": "2026-12-25",
   "/terms": "2026-09-25",
   "/tutorials": "2026-10-31",
-  "/what-is-a-geo-grid": "2026-12-17",
-  "/whitespark-alternative": "2026-11-08",
-  "/white-label-rank-tracker": "2026-12-17",
+  "/what-is-a-geo-grid": "2026-12-25",
+  "/whitespark-alternative": "2026-12-25",
+  "/white-label-rank-tracker": "2026-12-25",
 };
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -59,7 +68,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/local-rank-tracking-by-industry`, changeFrequency: "monthly", priority: 0.7 },
     ...INDUSTRIES.map((industry) => ({
       url: `${baseUrl}${industry.path}`,
-      lastModified: INDUSTRY_PAGES_UPDATED,
+      lastModified: INDUSTRY_UPDATED[industry.path] ?? INDUSTRY_PAGES_UPDATED,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),

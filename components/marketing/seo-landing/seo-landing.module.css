@@ -94,6 +94,25 @@
   color: var(--ink);
 }
 
+/* No image: the table below is what the reader came for. */
+.heroCompact {
+  padding: 44px 0 40px;
+}
+
+.heroCompact .heroTitle {
+  max-width: 900px;
+  font-size: clamp(32px, 4vw, 46px);
+}
+
+.heroCompact .heroLede {
+  max-width: 820px;
+  font-size: 17px;
+}
+
+.heroCompact + .section {
+  padding-top: 48px;
+}
+
 /* ---------- buttons and links ---------- */
 
 .actions {

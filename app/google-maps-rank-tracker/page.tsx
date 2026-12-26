@@ -159,7 +159,7 @@ const FAQS: [string, React.ReactNode][] = [
     <p key="a">
       One credit per grid point, and you see the cost before you run it.
       A 5 × 5 scan uses 25 credits and a 21 × 21 scan uses 441. New
-      accounts start with 500 free credits, and paid plans start at{" "}
+      accounts start with 500 free credits for grids up to 5 × 5, and paid plans start at{" "}
       {GRIDBEACON.solo[1]} a month; see{" "}
       <TextLink href="/pricing">pricing</TextLink> for plan allowances and
       top-ups.
@@ -215,7 +215,7 @@ export default function GoogleMapsRankTrackerPage() {
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         primaryNote="No credit card required. New accounts get 500 free scan credits."
         secondary={{ label: "See How It Works", href: "#how-it-works" }}
-        facts={["Square grids to 21 × 21", "Ring grids", "0.1 to 100 mile radius", "1 credit per grid point"]}
+        facts={["Grids to 21 × 21 on paid plans", "Ring grids", "0.1 to 100 mile radius", "1 credit per grid point"]}
         media={
           <Screenshot
             src={`${IMAGES}/geo-grid-scan-austin-20261031.png`}

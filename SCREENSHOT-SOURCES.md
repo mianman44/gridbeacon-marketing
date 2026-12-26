@@ -65,3 +65,16 @@ Two user-supplied captures of the live app, saved under `public/marketing/promap
 
 - `businesses-list-42-20261108.webp`: the Businesses list of a workspace with 42 businesses. The whole business column (photo, name, address or coordinates, category and place ID) was Gaussian-blurred so no business can be read; the chat bubble and a partial last row were cropped off.
 - `gap-view-dallas-20261108.webp`: the Gap view of scan 706 (`coffee shop`, Dallas, 6 rings, 5 miles) against its top competitor. Competitor names in the side panel and in the Your grid / competitor / Gap switch were covered with grey bars.
+
+## White-label sample report — December 25, 2026
+
+A real scan with the names removed, rendered by the local GridBeacon app. Source: local scan 1404 (`garage door repair`, Dallas area, September 5, 2026; 9 × 9 grid, 5-mile radius, 66 points scanned and 15 excluded). It was copied into a separate local workspace on the Agency plan, where the client became "Client name hidden" and every other listing "Competitor A", "Competitor B" and so on. Ranks, ratings and review counts are unchanged.
+
+"Northside Local SEO (sample)" is fictional: its logo was drawn for this page, its domain uses the reserved `.example` ending and its phone number is in the reserved 555-01xx range. The branding was applied through the app's own white-label settings.
+
+- `public/marketing/white-label/sample-white-label-rank-report-20261225.pdf`: the app's own two-page PDF, unedited. Neither its text nor its metadata names GridBeacon.
+- `public/marketing/white-label/sample-report-branded-20261225.webp`: page one of that PDF.
+- `public/marketing/white-label/sample-report-gridbeacon-20261225.webp`: page one of the same scan with white label off.
+- `public/marketing/white-label/shared-report-link-branded-20261225.webp`: the same report opened from its share link.
+
+These replace the November 8 page-one and share-link captures on the page. They were rendered with the report layout fix from the app branch `report-map-fit-20261225`, which keeps the whole map, its legend and Google's attribution on the page; deploy that fix before or with these images.

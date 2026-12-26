@@ -19,9 +19,20 @@ export const COMPETITORS_CHECKED = "September 2026";
    their own figures are re-read. */
 export const ROUNDUP_CHECKED = "November 2026";
 
+/* Entry prices, free options and trials of every tool in the
+   /brightlocal-alternative table, plus BrightLocal's full price list,
+   read on December 25, 2026. BrightLocal's grid sizes and 30-keyword
+   add-on limit were not: they stay on COMPETITORS_CHECKED. */
+export const PRICES_CHECKED = "December 2026";
+
 /* ProMapRanker was added after the September check and read on its
    own date. Move this forward only after re-reading both its pages. */
-export const PROMAPRANKER_CHECKED = "November 2026";
+export const PROMAPRANKER_CHECKED = "December 2026";
+
+/* Goes beside every mention of ProMapRanker's credits: its own pricing
+   page gives two costs per grid point (read December 2026). */
+export const PROMAPRANKER_CREDIT_NOTE =
+  "ProMapRanker's FAQ says each grid point uses 2 credits, while its credit table shows 1. Check the cost shown before you scan.";
 
 /* When the now-removed Local Viking help centre was read. Its grid
    size, point spacing and credit rollover figures can no longer be

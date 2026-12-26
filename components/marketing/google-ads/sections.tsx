@@ -270,8 +270,6 @@ const OFFER_ITEMS = [
 const CREDIT_EXAMPLES = [
   { grid: "3×3", points: 9, scans: Math.floor(500 / 9) },
   { grid: "5×5", points: 25, scans: Math.floor(500 / 25) },
-  { grid: "7×7", points: 49, scans: Math.floor(500 / 49) },
-  { grid: "9×9", points: 81, scans: Math.floor(500 / 81) },
 ];
 
 function OfferCard({ cta }: { cta: string }) {
@@ -325,7 +323,7 @@ function CreditExplainer() {
           </tbody>
         </table>
       </div>
-      <p className="text-xs text-slate-500">Free scans with 500 credits if every scan uses that grid. Grids go up to 21×21.</p>
+      <p className="text-xs text-slate-500">Free scans with 500 credits if every scan uses that grid. Paid plans go up to 21×21.</p>
     </div>
   );
 }
@@ -687,7 +685,7 @@ const FAQS = [
   ],
   [
     "What does the free account include?",
-    "New accounts receive 500 free scan credits with no credit card. One credit checks one location, so 500 credits cover twenty 5×5 scans or one 21×21 scan with 59 credits left. The free plan includes one business and three keywords. AI reports require a paid plan and 100 credits per report.",
+    "New accounts receive 500 free scan credits with no credit card. One credit checks one location, so 500 credits cover twenty 5×5 scans. The free plan includes one business, three keywords and grids up to 5×5; paid plans go up to 21×21. AI reports require a paid plan and 100 credits per report.",
   ],
   [
     "What happens after I sign up?",

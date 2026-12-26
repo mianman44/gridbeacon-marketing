@@ -15,12 +15,13 @@ import {
   Section,
   SeoLandingPage,
   Split,
+  Stack,
   Steps,
   TextLink,
   Toc,
 } from "@/components/marketing/seo-landing";
 import { ProductPageStructuredData } from "@/components/marketing/structured-data";
-import { COMPETITORS_CHECKED, ROUNDUP_CHECKED, ROUNDUP_PICKS, SOURCES } from "@/lib/competitors";
+import { COMPETITORS_CHECKED, PRICES_CHECKED, SOURCES } from "@/lib/competitors";
 import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 
 /*
@@ -39,14 +40,25 @@ const IMAGES = "/marketing/google-maps-rank-tracker";
 
 /* Search Console (Dec 2026): every query this page gets is plural or
    comparative (alternatives, competitors, substitute, replacement), so
-   the list of tools comes first and the title carries its real count. */
-const ALTERNATIVES = ROUNDUP_PICKS.filter((tool) => tool.id !== "brightlocal");
+   the list of tools comes first and the title carries its real count.
+   Prices and free options were read from each vendor's own site on the
+   PRICES_CHECKED date; Semrush's free allowance is on its Map Rank
+   Tracker help page. */
+const ALTERNATIVES = [
+  { name: "GridBeacon", bestFor: "Google Maps grids at a low price", price: "$9/mo, one business", free: "500 credits, no card", href: "/google-maps-rank-tracker", linkLabel: "Google Maps rank tracker" },
+  { name: "Local Falcon", bestFor: "Google Maps, Apple Maps and AI search", price: "$24.99/mo", free: "100 credits", href: "/local-falcon-alternative", linkLabel: "GridBeacon vs Local Falcon" },
+  { name: "Whitespark Local Ranking Grids", bestFor: "Simple grids on a small budget", price: "$10/mo", free: "200 credits", href: "/whitespark-alternative", linkLabel: "GridBeacon vs Whitespark" },
+  { name: "Local Viking (now Local Optics)", bestFor: "Google Business Profile posting and management", price: "$39/mo, one listing", free: "Not listed", href: "/local-viking-alternative", linkLabel: "GridBeacon vs Local Viking" },
+  { name: "Semrush Local", bestFor: "Teams already using Semrush", price: "$30/mo per location, billed annually", free: "1 campaign, 50 credits (5 × 5 only)", href: "/best-local-rank-trackers#semrush-local", linkLabel: "Semrush Local in the roundup" },
+  { name: "Localo", bestFor: "Guided tasks for business owners", price: "$39/mo, one profile", free: "14-day trial", href: "/best-local-rank-trackers#localo", linkLabel: "Localo in the roundup" },
+  { name: "ProMapRanker", bestFor: "Credits that roll over", price: "$19/mo", free: "18 credits, one 3 × 3 scan", href: "/promapranker-alternative", linkLabel: "GridBeacon vs ProMapRanker" },
+];
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: `${ALTERNATIVES.length} Best BrightLocal Alternatives (2026 Prices) | GridBeacon`,
+  title: `${ALTERNATIVES.length} Best BrightLocal Alternatives & Competitors (2026)`,
   description:
-    "BrightLocal costs from $31/mo per location. Compare cheaper BrightLocal alternatives for Google Maps grids: GridBeacon from $9/mo, Local Falcon, Whitespark and more.",
+    "Compare 7 BrightLocal alternatives by price, free plan and grid tracking. Entry plans from $9 a month, plus when BrightLocal is still the better buy.",
   absoluteTitle: true,
   image: {
     url: `${IMAGES}/og-google-maps-rank-tracker.jpg`,
@@ -71,7 +83,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "How much does BrightLocal cost compared with GridBeacon?",
-    `BrightLocal's plans for one location start at $31 a month billed annually ($369 a year) for Track, $40 for Manage and $49 for Grow, and the price rises with the number of locations. GridBeacon's paid plans are $19.99, $34.99 and $69.99 a month (from $15.99 billed annually), priced by scan credits rather than locations, with unlimited businesses and keywords. BrightLocal prices checked in ${COMPETITORS_CHECKED}.`,
+    `For one location, BrightLocal costs $41 a month for Track, $54 for Manage and $65 for Grow. Billed annually, that is $31, $40 and $49 a month. The price rises with the number of locations. GridBeacon costs $9 a month for one business and 5 keywords, or $19.99, $34.99 or $69.99 a month for unlimited businesses and keywords, based on scan credits. Prices checked ${PRICES_CHECKED}.`,
   ],
   [
     "How many keywords can BrightLocal's Local Search Grid track?",
@@ -91,7 +103,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is GridBeacon affiliated with BrightLocal?",
-    `No. BrightLocal is a separate company and its names and marks belong to its owner. This page compares the two products using BrightLocal's public website, checked in ${COMPETITORS_CHECKED}.`,
+    `No. BrightLocal is a separate company and its names and marks belong to its owner. This page compares the two products using BrightLocal's public website: prices checked in ${PRICES_CHECKED}, grid sizes and add-on limits in ${COMPETITORS_CHECKED}.`,
   ],
 ];
 
@@ -102,39 +114,55 @@ export default function BrightLocalAlternativePage() {
 
       <Hero
         eyebrow="BrightLocal alternatives"
-        title="BrightLocal Alternatives & Competitors, Compared"
+        title={`${ALTERNATIVES.length} BrightLocal Alternatives & Competitors, Compared`}
         lede={
           <>
-            Looking for a BrightLocal substitute? Below are{" "}
-            {ALTERNATIVES.length} alternatives with their starting prices,
-            then a closer look at GridBeacon. BrightLocal is an all-in-one local SEO suite, and its Local Search
-            Grid is one tool among many. GridBeacon does only geo-grid rank
-            tracking, so it goes further: grids up to 21 × 21, a 100-mile
-            radius, unlimited keywords and competitor grids from every scan.
-            Here is an honest comparison, including where BrightLocal is the
-            better buy.
+            The best BrightLocal alternative depends on what you use it for.
+            For Google Maps grids at a low price, look at GridBeacon or
+            Whitespark. For Apple Maps and AI search tracking, look at Local
+            Falcon. For Google Business Profile posting, look at Local Viking
+            (now Local Optics). If you need citation building and review
+            management, BrightLocal may still be the better buy.
+            <br />
+            <br />
+            We make GridBeacon, so it is listed first. Prices come from each
+            company&apos;s own website.
           </>
         }
-        primary={{ label: "Start Free", href: SIGNUP_URL }}
-        primaryNote="No credit card required. New accounts get 500 free scan credits."
-        secondary={{ label: "See the Alternatives", href: "#alternatives" }}
-        facts={["Unlimited keywords from Starter", "Grids up to 21 × 21", "Plans from $9/month"]}
-        updated={COMPETITORS_CHECKED}
-        media={
-          <Screenshot
-            src={`${IMAGES}/geo-grid-scan-dallas-20260919.webp`}
-            width={1600}
-            height={780}
-            eager
-            sizes="(min-width: 1240px) 700px, (min-width: 1024px) 56vw, 100vw"
-            alt="GridBeacon geo-grid heatmap of a business's Google Maps rankings across Dallas, with visibility and average rank above the map"
-            caption="A real GridBeacon scan: one Google Maps search from every point of the grid."
-          />
-        }
+        primary={{ label: `See the ${ALTERNATIVES.length} Alternatives`, href: "#alternatives" }}
+        secondary={{ label: "Start Free", href: SIGNUP_URL }}
+        checked={`Prices checked ${PRICES_CHECKED}`}
       />
 
       <Section
+        id="alternatives"
+        eyebrow="The list"
+        title={`${ALTERNATIVES.length} BrightLocal Alternatives, With Prices`}
+      >
+        <ComparisonTable
+          label="BrightLocal alternatives with best use, starting price and free option"
+          columns={["Tool", "Best for", "Starting price", "Free option", "Compare"]}
+          rows={ALTERNATIVES.map((tool) => [
+            tool.name,
+            tool.bestFor,
+            tool.price,
+            tool.free,
+            <TextLink key={tool.name} href={tool.href}>{tool.linkLabel}</TextLink>,
+          ])}
+          caption={<>Prices in USD from each company&apos;s own website, checked in {PRICES_CHECKED}; they may have changed since. For more on each tool, see our <TextLink href="/best-local-rank-trackers">local rank tracker roundup</TextLink>.</>}
+        />
+        <Note>
+          BrightLocal itself starts at $41 a month for one location, or $31 a
+          month billed annually, with a 14-day free trial.
+        </Note>
+        <Stack>
+          <OtherAlternatives exclude="brightlocal" />
+        </Stack>
+      </Section>
+
+      <Section
         id="short-answer"
+        tone="tint"
         eyebrow="The short answer"
         title="BrightLocal Competitors: Should You Switch?"
       >
@@ -149,7 +177,8 @@ export default function BrightLocalAlternativePage() {
           }
         >
           <p>
-            <strong>Choose GridBeacon</strong> if the Google Maps map pack is
+            <strong>Choose GridBeacon</strong>{" "}
+            if the Google Maps map pack is
             where your leads come from and BrightLocal&apos;s five-keyword
             grid is the part you keep running into. You get more keywords,
             bigger grids and a wider radius for less money, and paying by
@@ -161,7 +190,8 @@ export default function BrightLocalAlternativePage() {
             client portal. GridBeacon does not replace those.
           </p>
           <p>
-            <strong>Use both</strong> if you want BrightLocal&apos;s suite and
+            <strong>Use both</strong>{" "}
+            if you want BrightLocal&apos;s suite and
             detailed grids. Many agencies keep BrightLocal for listings and
             reviews and run their Maps grids in GridBeacon.
           </p>
@@ -178,33 +208,6 @@ export default function BrightLocalAlternativePage() {
             ["FAQ", "faq"],
           ]}
         />
-      </Section>
-
-      <Section
-        id="alternatives"
-        tone="tint"
-        eyebrow="The list"
-        title={`${ALTERNATIVES.length} BrightLocal Alternatives, With Prices`}
-        intro={<p>Each of these tracks Google Maps rankings on a geo-grid. GridBeacon is ours, so it is listed first; the rest are in the order of our <TextLink href="/best-local-rank-trackers">local rank tracker roundup</TextLink>. Prices are entry prices from each vendor&apos;s own site.</p>}
-      >
-        <ComparisonTable
-          label="BrightLocal alternatives with starting prices"
-          columns={["Tool", "Best for", "Starting price", "Compare"]}
-          rows={ALTERNATIVES.map((tool) => [
-            tool.name,
-            tool.tag,
-            tool.from,
-            tool.page ? (
-              <TextLink key={tool.id} href={tool.page}>
-                {tool.id === "gridbeacon" ? "Google Maps rank tracker" : `GridBeacon vs ${tool.name}`}
-              </TextLink>
-            ) : (
-              <TextLink key={tool.id} href={`/best-local-rank-trackers#${tool.id}`}>{`${tool.name} in the roundup`}</TextLink>
-            ),
-          ])}
-          caption={<>Monthly prices in USD, checked in {ROUNDUP_CHECKED}; they may have changed since. BrightLocal itself starts at $31 a month per location, billed annually.</>}
-        />
-        <OtherAlternatives exclude="brightlocal" />
       </Section>
 
       <Section
@@ -225,7 +228,7 @@ export default function BrightLocalAlternativePage() {
           rows={[
             ["What it is", "A dedicated Google Maps geo-grid rank tracker", "An all-in-one local SEO suite with a geo-grid tool (Local Search Grid)"],
             ["How you pay", "Monthly scan credits: 1 credit per grid point", "Per plan, priced by number of locations"],
-            ["Entry price", "$9/mo for one business and 5 keywords (Solo); $19.99/mo, or $15.99/mo billed annually, for unlimited (Starter)", "$31/mo for one location, billed annually ($369/year)"],
+            ["Entry price", "$9/mo for one business and 5 keywords (Solo); $19.99/mo, or $15.99/mo billed annually, for unlimited (Starter)", "$41/mo for one location, or $31/mo billed annually ($369/year)"],
             ["Free option", "Free plan with 500 scan credits, no card", "14-day free trial, no card"],
             ["Geo-grid keywords", "Unlimited from Starter; 5 on Solo", "Up to 5 per location; up to 30 with add-ons"],
             ["Grid sizes", "3 × 3 to 21 × 21 (up to 441 points)", "3 × 3, 5 × 5, 7 × 7, 11 × 11, 15 × 15"],
@@ -250,8 +253,9 @@ export default function BrightLocalAlternativePage() {
               <TextLink href={SOURCES.brightLocalGrid} rel="nofollow noopener">
                 Local Search Grid page
               </TextLink>{" "}
-              and help centre, checked in {COMPETITORS_CHECKED}; they may
-              have changed since. GridBeacon details from{" "}
+              and help centre: prices and plan contents checked in {PRICES_CHECKED},
+              grid sizes, the 30-keyword add-on limit and grid features in{" "}
+              {COMPETITORS_CHECKED}. They may have changed since. GridBeacon details from{" "}
               <TextLink href="/pricing">our pricing page</TextLink>.
             </>
           }
@@ -295,6 +299,16 @@ export default function BrightLocalAlternativePage() {
             ]}
           />
         </Split>
+        <Stack>
+          <Screenshot
+            src={`${IMAGES}/geo-grid-scan-dallas-20260919.webp`}
+            width={1600}
+            height={780}
+            sizes="(min-width: 1240px) 1192px, 100vw"
+            alt="GridBeacon geo-grid heatmap of a business's Google Maps rankings across Dallas, with visibility and average rank above the map"
+            caption="A real GridBeacon scan: one Google Maps search from every point of the grid."
+          />
+        </Stack>
       </Section>
 
       <Section
@@ -319,7 +333,7 @@ export default function BrightLocalAlternativePage() {
             {
               tag: "Example",
               title: "An agency with 20 clients",
-              body: "20 clients × 3 keywords on a 7 × 7 grid, scanned weekly, uses about 12,700 credits a month: GridBeacon's Professional plan (15,000 credits, $34.99). BrightLocal is priced by location count, so 20 clients means a 20-location plan.",
+              body: "20 clients × 3 keywords on a 7 × 7 grid, scanned weekly, uses about 12,700 credits a month. That fits GridBeacon's Professional plan at $34.99 a month. BrightLocal's Track plan for 11–20 locations is $104 a month, or $78 a month billed annually. BrightLocal's price also includes citation tracking and organic rank tracking, which GridBeacon does not replace.",
             },
             {
               tag: "Flexible",
@@ -363,7 +377,7 @@ export default function BrightLocalAlternativePage() {
             },
             {
               title: "Try it without a trial clock",
-              body: "The free plan gives you 500 credits, enough for a full 21 × 21 scan, with no time limit and no card.",
+              body: "The free plan gives you 500 credits, enough for twenty 5 × 5 scans, with no time limit and no card.",
             },
           ]}
         />
@@ -428,7 +442,7 @@ export default function BrightLocalAlternativePage() {
             },
             {
               title: "Match your Local Search Grid",
-              body: "Use the same keyword, grid size and distance as your BrightLocal report so the results line up.",
+              body: "Use the same keyword, grid size and distance as your BrightLocal report so the results line up. The free plan scans grids up to 5 × 5.",
             },
             {
               title: "Compare, then expand",
@@ -449,7 +463,7 @@ export default function BrightLocalAlternativePage() {
 
       <CtaBand
         title="Run a Bigger Grid Than BrightLocal Allows"
-        body="Scan your most important keywords on grids up to 21 × 21 with 500 free credits, and compare the result with your last Local Search Grid report."
+        body="Scan your most important keywords on a 5 × 5 grid with 500 free credits, and compare the result with your last Local Search Grid report. Paid plans go up to 21 × 21."
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         note="No credit card required. BrightLocal is a trademark of its owner; GridBeacon is not affiliated with it."
         secondary={{ label: "View Pricing", href: "/pricing" }}

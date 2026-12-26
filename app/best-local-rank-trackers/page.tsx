@@ -20,7 +20,7 @@ import {
   Tools,
 } from "@/components/marketing/seo-landing";
 import { ItemListStructuredData, ProductPageStructuredData } from "@/components/marketing/structured-data";
-import { PROMAPRANKER_CHECKED, ROUNDUP_CHECKED, ROUNDUP_PICKS, SOURCES } from "@/lib/competitors";
+import { PROMAPRANKER_CHECKED, PROMAPRANKER_CREDIT_NOTE, ROUNDUP_CHECKED, ROUNDUP_PICKS, SOURCES } from "@/lib/competitors";
 import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 
 /*
@@ -75,7 +75,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is there a free local rank tracker?",
-    "Several tools have a free starting point: GridBeacon has a free plan with 500 scan credits and a free 3 × 3 rank checker, Whitespark gives 200 free credits, Local Falcon 100 free credits, ProMapRanker 150, and Semrush gives free users 50 Map Rank Tracker credits on 5 × 5 grids. BrightLocal and Localo offer 14-day trials.",
+    "Several tools have a free starting point: GridBeacon has a free plan with 500 scan credits and a free 3 × 3 rank checker, Whitespark gives 200 free credits, Local Falcon 100 free credits, ProMapRanker 18 one-time credits (one 3 × 3 scan), and Semrush gives free users 50 Map Rank Tracker credits on 5 × 5 grids. BrightLocal and Localo offer 14-day trials.",
   ],
 ];
 
@@ -166,7 +166,7 @@ export default function BestLocalRankTrackersPage() {
           columns={["", "GridBeacon", "Local Falcon", "BrightLocal", "Whitespark Grids", "Local Viking", "Semrush Local", "Localo", "ProMapRanker"]}
           rows={[
             ["Starting price", "$9/mo for one business; $19.99/mo ($15.99 billed annually) for unlimited", "$24.99/mo", "$31/mo per location billed annually ($41 monthly)", "$10/mo", "$39/mo", "$30/mo per location", "$39/mo ($32.42 billed annually)", "$19/mo"],
-            ["Free option", "Free plan, 500 credits", "100 free credits", "14-day trial", "200 free credits", "Not listed", "1 campaign, 50 credits (5 × 5 only)", "14-day trial", "150 one-time credits"],
+            ["Free option", "Free plan, 500 credits", "100 free credits", "14-day trial", "200 free credits", "Not listed", "1 campaign, 50 credits (5 × 5 only)", "14-day trial", "18 one-time credits (one 3 × 3 scan)"],
             ["Charges by", "Grid points", "Grid points", "Locations", "Grid points", "Listings + credits", "Locations + credits", "Profiles", "Credits + businesses"],
             ["Largest grid", "21 × 21", "21 × 21", "15 × 15", "225 points", "13 × 13", "Not listed", "Not listed", "21 × 21"],
             ["Unlimited businesses", "Yes, paid plans", "Yes (unlimited locations)", "No", "Not listed", "No (1–70 listings)", "No", "No (10 on Pro 10; more on Enterprise)", "Agency plan only (5 or 30 below)"],
@@ -176,8 +176,9 @@ export default function BestLocalRankTrackersPage() {
           ]}
           caption={
             <>
-              Monthly prices in USD from each vendor&apos;s website, all re-checked
-              in {ROUNDUP_CHECKED}. &ldquo;Not listed&rdquo; means the
+              Monthly prices in USD from each vendor&apos;s website, re-checked
+              in {ROUNDUP_CHECKED} (ProMapRanker in {PROMAPRANKER_CHECKED}).
+              {" "}{PROMAPRANKER_CREDIT_NOTE} &ldquo;Not listed&rdquo; means the
               vendor does not publish it on the pages we checked. Sources are
               linked under each tool below.
             </>
@@ -217,7 +218,8 @@ export default function BestLocalRankTrackersPage() {
           />
           <p>
             Prices and limits come from each vendor&apos;s pricing page,
-            product pages and help centre, all re-read in {ROUNDUP_CHECKED}. Review
+            product pages and help centre, re-read in {ROUNDUP_CHECKED}{" "}
+            (ProMapRanker in {PROMAPRANKER_CHECKED}). Review
             sites were not used for figures because they often lag behind
             price changes.
           </p>
@@ -481,7 +483,7 @@ export default function BestLocalRankTrackersPage() {
             rank={8}
             name="ProMapRanker"
             bestFor="Small teams that want credits which never expire and white label on a budget plan"
-            price="Free (150 credits); $19, $39 or $79 a month"
+            price="Free (18 one-time credits, one 3 × 3 scan); $19, $39 or $79 a month"
             summary={
               <p>
                 ProMapRanker is a credit-based geo-grid tracker with grids
@@ -493,7 +495,7 @@ export default function BestLocalRankTrackersPage() {
               </p>
             }
             pros={[
-              "Paid credits roll over and never expire.",
+              "Paid credits roll over and never expire while you are subscribed.",
               "White label from the $19 Starter plan.",
               "AI-search visibility checks in ChatGPT and Gemini.",
               "7-day money-back guarantee on the first paid month.",
@@ -501,7 +503,7 @@ export default function BestLocalRankTrackersPage() {
             cons={[
               "5 businesses on Starter and 30 on Growth.",
               "Competitor gap reports only on Growth and Agency.",
-              "Its FAQ says 2 credits per grid point while its credit table uses 1.",
+              PROMAPRANKER_CREDIT_NOTE,
               "No annual pricing listed.",
             ]}
             source={
@@ -533,19 +535,19 @@ export default function BestLocalRankTrackersPage() {
           rows={[
             ["GridBeacon", <>Free plan: 500 one-time credits, 1 business and 3 keywords. Plus a <TextLink key="c" href="/google-maps-rank-checker">free 3 × 3 rank checker</TextLink> with no account</>, "No"],
             ["Whitespark Local Ranking Grids", "200 trial credits", "No"],
-            ["ProMapRanker", "150 one-time credits, 1 saved business", "No"],
+            ["ProMapRanker", "18 one-time credits (one 3 × 3 scan), 1 saved business", "No"],
             ["Local Falcon", "100 free credits on signup", "No"],
             ["Semrush Local (Map Rank Tracker)", "Free user: 1 campaign, 50 credits, 5 × 5 grids, manual or weekly scans", "Not listed"],
             ["BrightLocal", "14-day free trial", "No"],
             ["Localo", "14-day free trial", "No"],
             ["Local Viking (Local Optics)", "Not listed", "Not listed"],
           ]}
-          caption={<>From each vendor&apos;s pricing or help pages, checked in {ROUNDUP_CHECKED}.</>}
+          caption={<>From each vendor&apos;s pricing or help pages, checked in {ROUNDUP_CHECKED} (ProMapRanker in {PROMAPRANKER_CHECKED}).</>}
         />
         <Note>
-          A credit is one grid point in every credit-based tool here, so 500
-          credits is twenty 5 × 5 scans or one 21 × 21 scan. Trials give full
-          access for a fixed time instead.
+          GridBeacon charges one credit per grid point, so GridBeacon&apos;s
+          500 free credits cover twenty 5 × 5 scans. {PROMAPRANKER_CREDIT_NOTE}{" "}
+          Trials give full access for a fixed time instead.
         </Note>
       </Section>
 
@@ -683,7 +685,7 @@ export default function BestLocalRankTrackersPage() {
 
       <CtaBand
         title="Try the Best Value Google Maps Rank Tracker"
-        body="Scan your business on a grid of up to 21 × 21 with 500 free credits, and see who ranks above you at every point."
+        body="Scan your business on a 5 × 5 grid with 500 free credits, and see who ranks above you at every point."
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         note="No credit card required. All product names are trademarks of their owners; GridBeacon is not affiliated with them."
         secondary={{ label: "View Pricing", href: "/pricing" }}
