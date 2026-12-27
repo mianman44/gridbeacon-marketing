@@ -162,7 +162,7 @@ export default function LocalFalconAlternativePage() {
           ]}
           caption={<>USD, standard monthly prices excluding promotions. Scan counts are rounded down and assume all credits go to scans; AI reports and other credit-consuming tools reduce this allowance. Prices checked October 29, 2026: <TextLink href="/pricing">GridBeacon pricing</TextLink> and <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">Local Falcon pricing</TextLink>.</>}
         />
-        <InlineCta><TextLink href="/pricing">Estimate your usage and compare plans</TextLink></InlineCta>
+        <InlineCta><TextLink href="/pricing">Estimate your usage and compare plans</TextLink>{" · "}<TextLink href="/local-rank-tracker-pricing">See what 8 rank trackers cost</TextLink></InlineCta>
       </Section>
 
       <Section

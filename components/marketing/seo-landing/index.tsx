@@ -227,6 +227,7 @@ export function ToolReview({
    competitor can reach the others, and none is an orphan. */
 const COMPARISONS: [string, string][] = [
   ["Best local rank trackers compared", "/best-local-rank-trackers"],
+  ["Local rank tracker pricing compared", "/local-rank-tracker-pricing"],
   ["Local Falcon alternative", "/local-falcon-alternative"],
   ["BrightLocal alternative", "/brightlocal-alternative"],
   ["Whitespark alternatives", "/whitespark-alternative"],

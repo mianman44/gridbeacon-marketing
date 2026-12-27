@@ -31,8 +31,7 @@ import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
  * "best for" that is genuinely its strength, and its limits are facts
  * from its own site, not opinions. Figures come from lib/competitors.ts
  * sources; where a vendor does not publish a number (Localo's grid
- * size, Semrush's per-plan credits, which its own help pages disagree
- * on) the page says "not listed" rather than guessing.
+ * size) the page says "not listed" rather than guessing.
  */
 
 const PATH = "/best-local-rank-trackers";
@@ -434,7 +433,7 @@ export default function BestLocalRankTrackersPage() {
             ]}
             cons={[
               "Priced per location, like BrightLocal.",
-              "Its help pages disagree on credits: 375 Map Rank Tracker credits on Local Base in one, 4,000 for $30 in another.",
+              "Local Base includes only 375 Map Rank Tracker credits; the separate Map Rank Tracker plan has 4,000 for $30, for one campaign.",
               "Most useful if you already pay for Semrush.",
             ]}
             source={
@@ -637,7 +636,9 @@ export default function BestLocalRankTrackersPage() {
         intro={
           <p>
             Start from what you will do with the data, then check the price
-            at your real volume, not the entry price.
+            at your real volume, not the entry price. We worked it out for 1,
+            10 and 50 businesses in{" "}
+            <TextLink href="/local-rank-tracker-pricing">local rank tracker pricing compared</TextLink>.
           </p>
         }
       >

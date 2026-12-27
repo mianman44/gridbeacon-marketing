@@ -24,7 +24,8 @@ const PAGES_UPDATED: Record<string, string> = {
   "/": "2026-12-25",
   "/about": "2026-11-03",
   "/automated-google-maps-rank-tracking": "2026-10-30",
-  "/best-local-rank-trackers": "2026-12-25",
+  "/best-local-rank-trackers": "2026-12-27",
+  "/local-rank-tracker-pricing": "2026-12-27",
   "/blog": "2026-11-02",
   "/brightlocal-alternative": "2026-12-25",
   "/cancellation-policy": "2026-09-24",
@@ -89,6 +90,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       "/rank-tracking-by-city-and-zip-code",
       "/promapranker-alternative",
       "/google-review-link-generator",
+      "/local-rank-tracker-pricing",
     ].map((path) => ({ url: `${baseUrl}${path}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     {
       url: `${baseUrl}/tutorials`,

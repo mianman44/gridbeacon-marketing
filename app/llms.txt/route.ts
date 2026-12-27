@@ -68,6 +68,7 @@ ${[
 
 ${[
     link("/best-local-rank-trackers", "Best Local Rank Trackers", "GridBeacon compared with other local rank trackers, with sourced pricing"),
+    link("/local-rank-tracker-pricing", "Local Rank Tracker Pricing Compared", "what eight tools cost for 1, 10 and 50 businesses, and per 1,000 credits, with sources"),
     link("/local-falcon-alternative", "Local Falcon Alternative", "GridBeacon vs Local Falcon"),
     link("/brightlocal-alternative", "BrightLocal Alternative", "GridBeacon vs BrightLocal"),
     link("/whitespark-alternative", "Whitespark Alternative", "GridBeacon vs Whitespark"),
