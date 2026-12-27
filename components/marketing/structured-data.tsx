@@ -461,6 +461,42 @@ export function ServiceCatalogStructuredData({
   );
 }
 
+/* One done-for-you service with its price, straight from the catalog. */
+export function ServiceStructuredData({
+  path,
+  name,
+  description,
+  price,
+  currency,
+}: {
+  path: string;
+  name: string;
+  description: string;
+  price: string;
+  currency: string;
+}) {
+  return (
+    <JsonLd
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          breadcrumb(name, path),
+          {
+            "@type": "Service",
+            "@id": `${SITE_URL}${path}#service`,
+            name,
+            description,
+            serviceType: "Citation cleanup",
+            url: `${SITE_URL}${path}`,
+            provider: { "@type": "Organization", "@id": ORGANIZATION_ID, name: "GridBeacon", url: SITE_URL },
+            offers: { "@type": "Offer", price, priceCurrency: currency, url: `${SITE_URL}${path}` },
+          },
+        ],
+      }}
+    />
+  );
+}
+
 export function BreadcrumbStructuredData({
   name,
   path,

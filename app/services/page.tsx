@@ -13,7 +13,7 @@ import {
 } from "@/components/marketing/seo-landing";
 import { ServiceCatalogStructuredData } from "@/components/marketing/structured-data";
 import { APP_URL, pageMetadata } from "@/lib/seo";
-import { getServiceCatalog, servicePrice, servicesEnabled, type ServicePackage } from "@/lib/services";
+import { getServiceCatalog, priceValue, servicePrice, servicesEnabled, type ServicePackage } from "@/lib/services";
 
 import s from "./hub.module.css";
 
@@ -54,13 +54,6 @@ const firstSentence = (text: string) => text.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? 
 /* A term that is the same on every package can be quoted once. */
 function shared(items: ServicePackage[], key: "payment_terms" | "cancellation_terms") {
   return new Set(items.map((p) => p[key])).size === 1 ? items[0][key] : null;
-}
-
-/* "79.00" for the OfferCatalog, in the currency's own minor units. */
-function priceValue(p: ServicePackage) {
-  const digits =
-    new Intl.NumberFormat("en", { style: "currency", currency: p.currency }).resolvedOptions().maximumFractionDigits ?? 2;
-  return (p.price_minor / 10 ** digits).toFixed(digits);
 }
 
 const NEEDS: [slug: string, need: string][] = [

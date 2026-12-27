@@ -8,3 +8,5 @@ export const getServiceCatalog=cache(async ():Promise<ServicePackage[]|null>=>{
  try{const response=await fetch(`${base.replace(/\/$/,'')}/seo-services/catalog`,{cache:'no-store',signal:AbortSignal.timeout(5000)});if(!response.ok)return null;const data=await response.json();return Array.isArray(data.items)?data.items:null}catch{return null}
 });
 export function servicePrice(p:ServicePackage){const f=new Intl.NumberFormat('en',{style:'currency',currency:p.currency});return f.format(p.price_minor/10**(f.resolvedOptions().maximumFractionDigits??2));}
+/* "79.00" for structured data, in the currency's own minor units. */
+export function priceValue(p:ServicePackage){const digits=new Intl.NumberFormat('en',{style:'currency',currency:p.currency}).resolvedOptions().maximumFractionDigits??2;return (p.price_minor/10**digits).toFixed(digits);}

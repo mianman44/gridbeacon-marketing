@@ -139,7 +139,9 @@ export default function LocalSeoReportPage() {
           ]}
         />
         <Note>
-          Report the same keywords with the same grid, centre and radius every
+          Want it ready to fill in?{" "}
+          <TextLink href="/local-seo-report-template">Download the free report template</TextLink>{" "}
+          for Word or Google Docs. Report the same keywords with the same grid, centre and radius every
           month. Otherwise the heatmaps change because the settings changed,
           not the rankings.
         </Note>

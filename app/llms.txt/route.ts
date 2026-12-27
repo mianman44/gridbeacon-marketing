@@ -69,6 +69,7 @@ ${[
 ${[
     link("/best-local-rank-trackers", "Best Local Rank Trackers", "GridBeacon compared with other local rank trackers, with sourced pricing"),
     link("/local-rank-tracker-pricing", "Local Rank Tracker Pricing Compared", "what eight tools cost for 1, 10 and 50 businesses, and per 1,000 credits, with sources"),
+    link("/local-falcon-vs-brightlocal-vs-local-viking", "Local Falcon vs BrightLocal vs Local Viking", "prices, limits and features of the three tools, with sources"),
     link("/local-falcon-alternative", "Local Falcon Alternative", "GridBeacon vs Local Falcon"),
     link("/brightlocal-alternative", "BrightLocal Alternative", "GridBeacon vs BrightLocal"),
     link("/whitespark-alternative", "Whitespark Alternative", "GridBeacon vs Whitespark"),
@@ -81,6 +82,7 @@ ${[
 ${[
     link("/what-is-a-geo-grid", "What Is a Geo-Grid?", "how local rank grids work"),
     ...BLOG_POSTS.map((post) => link(`/blog/${post.slug}`, post.title, post.description)),
+    link("/local-seo-report-template", "Free Local SEO Report Template", "an editable Word document, a filled-in example and wording for clients, no sign-up"),
     link("/tutorials", "Tutorials", "short videos on using GridBeacon"),
   ].join("\n")}
 

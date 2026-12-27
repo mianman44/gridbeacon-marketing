@@ -1,5 +1,5 @@
 'use client';
-import {useEffect,useState} from 'react';
+import {useEffect,useState,type ReactNode} from 'react';
 import {trackEvent} from '@/lib/tracking';
 const viewed=new Set<string>();
 function trackService(name:string,params:Record<string,string>){
@@ -10,8 +10,8 @@ export function ServiceView({serviceId='catalog'}:{serviceId?:string}) {
   useEffect(()=>{if(viewed.has(serviceId))return;viewed.add(serviceId);trackService('seo_service_viewed',{placement:'public_services',service_id:serviceId})},[serviceId]);
   return null;
 }
-export function ServiceRequestLink({href,serviceId,className}:{href:string;serviceId:string;className:string}) {
-  return <a className={className} href={href} onClick={()=>trackService('seo_service_request_clicked',{placement:'public_services',service_id:serviceId})}>Request this service →</a>;
+export function ServiceRequestLink({href,serviceId,className,children='Request this service →'}:{href:string;serviceId:string;className:string;children?:ReactNode}) {
+  return <a className={className} href={href} onClick={()=>trackService('seo_service_request_clicked',{placement:'public_services',service_id:serviceId})}>{children}</a>;
 }
 
 // Anonymous report links expose no workspace identity. This is a clearly labelled

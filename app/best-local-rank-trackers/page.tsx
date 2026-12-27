@@ -604,6 +604,8 @@ export default function BestLocalRankTrackersPage() {
             {
               title: "Local Falcon vs Local Viking",
               body: "Local Falcon charges by credits with unlimited locations and grids up to 21 × 21. Local Viking (now Local Optics) charges by listings, 1 to 70, and adds unlimited Google Business Profile post scheduling. Pick Local Falcon for bigger grids, Local Viking for GBP posting.",
+              href: "/local-falcon-vs-brightlocal-vs-local-viking",
+              linkLabel: "Compare both with BrightLocal",
             },
             {
               title: "BrightLocal vs Whitespark",

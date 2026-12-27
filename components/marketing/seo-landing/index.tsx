@@ -16,6 +16,7 @@ import { isValidElement, type ReactNode } from "react";
 
 import { MarketingFooter } from "@/components/marketing/marketing-footer";
 import { MarketingHeader } from "@/components/marketing/marketing-header";
+import { ServiceRequestLink } from "@/components/marketing/service-tracking";
 import { FaqStructuredData } from "@/components/marketing/structured-data";
 
 import styles from "./seo-landing.module.css";
@@ -27,6 +28,9 @@ export interface LinkTarget {
   /* For a link to a file such as a PDF: the analytics event its click
      sends. The file opens in a new tab. */
   fileEvent?: string;
+  /* For a button that requests a paid service: its catalog id, sent
+     with the click. */
+  serviceId?: string;
 }
 
 const leavesPage = (href: string) =>
@@ -66,9 +70,11 @@ export function ButtonLink({
   children,
   variant = "primary",
   fileEvent,
+  serviceId,
 }: {
   href: string;
   fileEvent?: string;
+  serviceId?: string;
   children: ReactNode;
   variant?: "primary" | "secondary" | "onDark";
 }) {
@@ -82,6 +88,10 @@ export function ButtonLink({
 
   if (fileEvent) {
     return <TrackedFileLink className={className} href={href} event={fileEvent}>{children}</TrackedFileLink>;
+  }
+
+  if (serviceId) {
+    return <ServiceRequestLink className={className} href={href} serviceId={serviceId}>{children}</ServiceRequestLink>;
   }
 
   // The app and in-page anchors are plain links; site pages go
@@ -107,7 +117,7 @@ export function TextLink({
 }
 
 /* A side-by-side comparison. The first data column is GridBeacon and
-   is tinted; row labels are row headers so screen readers announce
+   is tinted, unless `highlight` is false (a page comparing other tools); row labels are row headers so screen readers announce
    them with each cell. On narrow screens the table scrolls sideways
    inside its own frame rather than widening the page. Two-product
    pages pass three columns; the roundup passes one per tool. */
@@ -116,11 +126,13 @@ export function ComparisonTable({
   caption,
   columns,
   rows,
+  highlight = true,
 }: {
   label: string;
   caption: ReactNode;
   columns: string[];
   rows: [string, ...ReactNode[]][];
+  highlight?: boolean;
 }) {
   return (
     <div className={styles.tableWrap} role="region" aria-label={label} tabIndex={0}>
@@ -129,7 +141,7 @@ export function ComparisonTable({
         <thead>
           <tr>
             {columns.map((column, index) => (
-              <th key={`${index}-${column}`} scope="col" className={index === 1 ? styles.tableHighlight : undefined}>
+              <th key={`${index}-${column}`} scope="col" className={highlight && index === 1 ? styles.tableHighlight : undefined}>
                 {column}
               </th>
             ))}
@@ -140,7 +152,7 @@ export function ComparisonTable({
             <tr key={heading}>
               <th scope="row">{heading}</th>
               {cells.map((cell, index) => (
-                <td key={index} className={index === 0 ? styles.tableHighlight : undefined}>{cell}</td>
+                <td key={index} className={highlight && index === 0 ? styles.tableHighlight : undefined}>{cell}</td>
               ))}
             </tr>
           ))}
@@ -228,6 +240,7 @@ export function ToolReview({
 const COMPARISONS: [string, string][] = [
   ["Best local rank trackers compared", "/best-local-rank-trackers"],
   ["Local rank tracker pricing compared", "/local-rank-tracker-pricing"],
+  ["Local Falcon vs BrightLocal vs Local Viking", "/local-falcon-vs-brightlocal-vs-local-viking"],
   ["Local Falcon alternative", "/local-falcon-alternative"],
   ["BrightLocal alternative", "/brightlocal-alternative"],
   ["Whitespark alternatives", "/whitespark-alternative"],
@@ -313,7 +326,7 @@ export function Hero({
           <h1 className={styles.heroTitle}>{title}</h1>
           <p className={styles.heroLede}>{lede}</p>
           <div className={styles.actions}>
-            <ButtonLink href={primary.href} fileEvent={primary.fileEvent}>{primary.label}</ButtonLink>
+            <ButtonLink href={primary.href} fileEvent={primary.fileEvent} serviceId={primary.serviceId}>{primary.label}</ButtonLink>
             {secondary && (
               <ButtonLink href={secondary.href} variant="secondary">
                 {secondary.label}
@@ -618,7 +631,7 @@ export function CtaBand({
           <h2 id="closing-cta-title" className={styles.ctaTitle}>{title}</h2>
           <p className={styles.ctaBody}>{body}</p>
           <div className={styles.actions}>
-            <ButtonLink href={primary.href}>{primary.label}</ButtonLink>
+            <ButtonLink href={primary.href} fileEvent={primary.fileEvent} serviceId={primary.serviceId}>{primary.label}</ButtonLink>
             {secondary && (
               <ButtonLink href={secondary.href} variant="onDark">
                 {secondary.label}
