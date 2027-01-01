@@ -296,7 +296,7 @@ export default function CitationAuditPage() {
 
       <CtaBand
         title="See Which Listings Are Costing You Customers"
-        body="Create a free account, pick a paid plan when you are ready, and run your first Citation Audit in minutes."
+        body="Create a free account, pick Starter or a higher plan when you are ready, and run your first Citation Audit in minutes."
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         note="No credit card required to sign up."
         secondary={{ label: "View Pricing", href: "/pricing" }}

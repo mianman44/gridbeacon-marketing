@@ -113,7 +113,7 @@ export const GMB_RANK_TRACKER: CommercialPageContent = {
     { title: "Run the scan", body: "GridBeacon searches the keyword on Google Maps from each point and records the profile's position and the businesses ranked around it." },
     { title: "Repeat on the same settings", body: "Rescan with the same centre, grid and radius, or schedule it on a paid plan, so changes in the profile's reach are real and comparable." },
   ],
-  budget: { intro: "One credit per grid point, whichever profile you track. These examples scan one profile for three keywords, four times a month.", columns: ["Grid", "Calculation", "Credits a month"], rows: [["5 × 5", "3 × 25 × 4", "300"], ["9 × 9", "3 × 81 × 4", "972"], ["13 × 13", "3 × 169 × 4", "2,028"]], caption: "The 500 free signup credits cover the first scans. Paid plans include 8,000 to 32,000 credits a month; GBP monitoring and review analysis use credits of their own." },
+  budget: { intro: "One credit per grid point, whichever profile you track. These examples scan one profile for three keywords, four times a month.", columns: ["Grid", "Calculation", "Credits a month"], rows: [["5 × 5", "3 × 25 × 4", "300"], ["9 × 9", "3 × 81 × 4", "972"], ["13 × 13", "3 × 169 × 4", "2,028"]], caption: "The 500 free signup credits cover the first scans. Paid plans include 3,000 to 32,000 credits a month; GBP monitoring and review analysis use credits of their own." },
   applications: [
     { title: "Business owners", body: "See how far your profile's top-3 visibility reaches before deciding which neighbourhoods or services to work on." },
     { title: "GBP managers and agencies", body: "Track every client profile in one workspace, with unlimited profiles and keywords from the Starter plan up." },

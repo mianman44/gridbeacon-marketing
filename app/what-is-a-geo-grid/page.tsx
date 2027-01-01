@@ -73,7 +73,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "How much does a geo-grid scan cost?",
-    "Most geo-grid tools charge one credit per grid point, so a 7 × 7 scan uses 49 credits. In GridBeacon, new accounts get 500 free credits, and paid plans include 8,000 to 32,000 credits a month.",
+    "Most geo-grid tools charge one credit per grid point, so a 7 × 7 scan uses 49 credits. In GridBeacon, new accounts get 500 free credits, and paid plans include 3,000 to 32,000 credits a month.",
   ],
   [
     "How often should I run a geo-grid scan?",

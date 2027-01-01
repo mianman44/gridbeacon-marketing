@@ -186,7 +186,7 @@ export default function WhiteLabelRankTrackerPage() {
         title="Before and After: The Same Report With Your Brand"
         intro={
           <p>
-            Both reports show the same scan. On Starter and Professional,
+            Both reports show the same scan. On Solo, Starter and Professional,
             clients see GridBeacon&apos;s header. On Agency, they see your
             logo, your colour and your contact details.
           </p>
@@ -199,7 +199,7 @@ export default function WhiteLabelRankTrackerPage() {
             height={1755}
             sizes="(min-width: 768px) 50vw, 100vw"
             alt="Page one of a Google Maps rank report with GridBeacon's logo in a dark header"
-            caption="Before: the report on Starter and Professional."
+            caption="Before: the report on Solo, Starter and Professional."
           />
           <Screenshot
             src={`${WL}/sample-report-branded-20261225.webp`}
@@ -316,14 +316,14 @@ export default function WhiteLabelRankTrackerPage() {
       >
         <ComparisonTable
           label="GridBeacon plans and white label"
-          columns={["", "Starter", "Professional", "Agency"]}
+          columns={["", "Agency", "Professional", "Starter", "Solo"]}
           rows={[
-            ["Monthly price", GRIDBEACON.plans[0][1], GRIDBEACON.plans[1][1], AGENCY[1]],
-            ["Billed annually", `${GRIDBEACON.plans[0][2]}/mo`, `${GRIDBEACON.plans[1][2]}/mo`, `${AGENCY[2]}/mo`],
-            ["Credits a month", GRIDBEACON.plans[0][3], GRIDBEACON.plans[1][3], AGENCY[3]],
-            ["Businesses and keywords", "Unlimited", "Unlimited", "Unlimited"],
-            ["Client share links", "Yes, GridBeacon-branded", "Yes, GridBeacon-branded", "Yes, your branding"],
-            ["White-label PDFs and reports", "No", "No", "Yes"],
+            ["Monthly price", AGENCY[1], GRIDBEACON.plans[1][1], GRIDBEACON.plans[0][1], GRIDBEACON.solo[1]],
+            ["Billed annually", `${AGENCY[2]}/mo`, `${GRIDBEACON.plans[1][2]}/mo`, `${GRIDBEACON.plans[0][2]}/mo`, `${GRIDBEACON.solo[2]}/mo`],
+            ["Credits a month", AGENCY[3], GRIDBEACON.plans[1][3], GRIDBEACON.plans[0][3], GRIDBEACON.solo[3]],
+            ["Businesses and keywords", "Unlimited", "Unlimited", "Unlimited", "1 business, 5 keywords"],
+            ["Client share links", "Yes, your branding", "Yes, GridBeacon-branded", "Yes, GridBeacon-branded", "Yes, GridBeacon-branded"],
+            ["White-label PDFs and reports", "Yes", "No", "No", "No"],
           ]}
           caption={
             <>

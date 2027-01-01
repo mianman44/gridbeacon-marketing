@@ -153,8 +153,8 @@ export default function LocalFalconAlternativePage() {
       </Section>
 
       <Section id="scan-costs" eyebrow="What your budget buys" title="$5 less per month. More scans included."
-        intro={<p>Compare the standard monthly entry plans using a full 9×9 grid: one keyword, one business, 81 credits per scan.</p>}>
-        <ComparisonTable label="Monthly entry-plan scan capacity" columns={["Entry plan", "GridBeacon", "Local Falcon"]}
+        intro={<p>Compare the two Starter plans, the closest in size, using a full 9×9 grid: one keyword, one business, 81 credits per scan.</p>}>
+        <ComparisonTable label="Monthly scan capacity of the two Starter plans" columns={["Starter plans", "GridBeacon", "Local Falcon"]}
           rows={[
             ["Monthly price", "$19.99", "$24.99"],
             ["Included credits", "8,000", "7,500"],
@@ -188,7 +188,8 @@ export default function LocalFalconAlternativePage() {
             ["Free-plan limits", "1 business, 3 keywords; up to 5×5 and 5 miles", "100 signup credits; check current trial terms"],
             ["Paid grid sizes", "3 × 3 to 21 × 21", "3 × 3 to 21 × 21"],
             ["Paid scan radius", "0.1 to 100 miles", "0.1 to 100 miles"],
-            ["Entry plan", "$19.99/mo · 8,000 credits", "$24.99/mo · 7,500 credits"],
+            ["Entry plan", "Solo: $9/mo · 3,000 credits, 1 business, 5 keywords", "Starter: $24.99/mo · 7,500 credits"],
+            ["Starter plans", "$19.99/mo · 8,000 credits", "$24.99/mo · 7,500 credits"],
             ["Mid-size plan", "$34.99/mo · 15,000 credits", "$49.99/mo · 15,150 credits"],
             ["Larger plan", "$69.99/mo · 32,000 credits", "$99.99/mo · 31,250 credits"],
             ["Largest self-serve plan", "$69.99/mo · 32,000 credits", "$199.99/mo · 63,150 credits"],
@@ -241,7 +242,7 @@ export default function LocalFalconAlternativePage() {
           items={[
             {
               title: "Lower price per credit",
-              body: "On the closest plan sizes, GridBeacon's included credits cost roughly 25–32% less. At the entry level that is 8,000 credits for $19.99 against 7,500 for $24.99.",
+              body: "On the closest plan sizes, GridBeacon's included credits cost roughly 25–32% less. On the Starter plans that is 8,000 credits for $19.99 against 7,500 for $24.99.",
             },
             {
               title: "Much cheaper extra credits",

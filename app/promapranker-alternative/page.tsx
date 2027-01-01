@@ -26,8 +26,9 @@ import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
 /*
  * GridBeacon as a ProMapRanker alternative.
  *
- * The two are priced almost identically at the bottom (8,000 credits
- * for $19 vs $19.99), so the page cannot lean on price. The real
+ * The two are priced almost identically at 8,000 credits ($19 vs
+ * $19.99; only GridBeacon has a smaller plan, Solo at $9), so the
+ * page cannot lean on price. The real
  * differences are business caps (ProMapRanker: 5 and 30 on its two
  * smaller plans), rollover (ProMapRanker's paid credits never expire;
  * GridBeacon's plan credits reset), annual billing, and white label
@@ -61,11 +62,11 @@ export const metadata: Metadata = pageMetadata({
 const FAQS: [string, string][] = [
   [
     "Is GridBeacon a good ProMapRanker alternative?",
-    `Yes, if you track more than a handful of businesses. Both tools sell 8,000 credits a month for about $19 and run grids up to 21 × 21, but ProMapRanker limits its Starter plan to 5 businesses and Growth to 30, while every paid GridBeacon plan has unlimited businesses. GridBeacon is also cheaper at 32,000 credits ($69.99 against $79) and offers annual billing. ProMapRanker is the better fit if you want credits that never expire or white label on a small plan. ${PROMAPRANKER_CREDIT_NOTE}`,
+    `Yes, if you track more than a handful of businesses. Both tools sell 8,000 credits a month for about $19 and run grids up to 21 × 21, but ProMapRanker limits its Starter plan to 5 businesses and Growth to 30, while GridBeacon has unlimited businesses from its $19.99 Starter plan up. For a single business, GridBeacon Solo is $9 a month. GridBeacon is also cheaper at 32,000 credits ($69.99 against $79) and offers annual billing. ProMapRanker is the better fit if you want credits that never expire or white label on a small plan. ${PROMAPRANKER_CREDIT_NOTE}`,
   ],
   [
     "How does ProMapRanker pricing compare with GridBeacon?",
-    `ProMapRanker lists Starter at $19 a month (8,000 credits, 5 businesses), Growth at $39 (16,000 credits, 30 businesses) and Agency at $79 (32,000 credits, unlimited businesses), with no annual price listed. GridBeacon is $19.99 (8,000 credits), $34.99 (15,000) and $69.99 (32,000) a month, or $15.99, $27.99 and $55.99 billed annually, with unlimited businesses on all three. ProMapRanker prices checked in ${PROMAPRANKER_CHECKED}. ${PROMAPRANKER_CREDIT_NOTE}`,
+    `ProMapRanker lists Starter at $19 a month (8,000 credits, 5 businesses), Growth at $39 (16,000 credits, 30 businesses) and Agency at $79 (32,000 credits, unlimited businesses), with no annual price listed. GridBeacon Solo is $9 a month for 3,000 credits, one business and five keywords. The larger plans are $19.99 (8,000 credits), $34.99 (15,000) and $69.99 (32,000) a month with unlimited businesses. Billed annually, the four cost $7.17, $15.99, $27.99 and $55.99 a month. ProMapRanker prices checked in ${PROMAPRANKER_CHECKED}. ${PROMAPRANKER_CREDIT_NOTE}`,
   ],
   [
     "Do ProMapRanker credits roll over?",
@@ -99,10 +100,10 @@ export default function ProMapRankerAlternativePage() {
         title="A ProMapRanker Alternative With No Business Limits"
         lede={
           <>
-            ProMapRanker and GridBeacon cost almost the same to start: about
-            $19 a month for 8,000 grid-scan credits. The difference shows up
+            ProMapRanker and GridBeacon charge almost the same for 8,000
+            grid-scan credits: about $19 a month. The difference shows up
             as you add clients. ProMapRanker caps its smaller plans at 5 and
-            30 businesses; every paid GridBeacon plan is unlimited. Here is
+            30 businesses; GridBeacon is unlimited from Starter up. Here is
             the plan-by-plan comparison, including where ProMapRanker wins.
           </>
         }
@@ -119,7 +120,7 @@ export default function ProMapRankerAlternativePage() {
             eager
             sizes="(min-width: 1240px) 700px, (min-width: 1024px) 56vw, 100vw"
             alt="A GridBeacon businesses list with 42 businesses across several US cities, showing 3-pack visibility, rating, reviews and last scan for each"
-            caption="One GridBeacon workspace tracking 42 businesses across the US. Paid plans have no business limit. Names blurred."
+            caption="One GridBeacon workspace tracking 42 businesses across the US. Plans from Starter up have no business limit. Names blurred."
           />
         }
       />
@@ -180,10 +181,11 @@ export default function ProMapRankerAlternativePage() {
           columns={["", "GridBeacon", "ProMapRanker"]}
           rows={[
             ["Free plan", "500 credits, 1 business, 3 keywords", "18 one-time credits (one 3 × 3 scan), 1 saved business"],
+            ["3,000 credits", "$9/mo (Solo), 1 business and 5 keywords", "No plan this size"],
             ["8,000 credits", "$19.99/mo, unlimited businesses", "$19/mo (Starter), 5 businesses"],
             ["15,000–16,000 credits", "15,000 for $34.99/mo, unlimited businesses", "16,000 for $39/mo (Growth), 30 businesses"],
             ["32,000 credits", "$69.99/mo, unlimited businesses", "$79/mo (Agency), unlimited businesses"],
-            ["Annual billing", "$15.99, $27.99 and $55.99 a month", "Not listed"],
+            ["Annual billing", "$7.17, $15.99, $27.99 and $55.99 a month", "Not listed"],
             ["Unused credits", "Plan credits reset each cycle; top-up credits carry over", "Paid credits roll over and never expire while subscribed"],
             ["Extra credits", "Top-ups: 2,000 for $9.99, 5,000 for $19.99, 10,000 for $34.99", "One-time top-ups; price not listed"],
             ["Refunds", <TextLink key="r" href="/refund-policy">Our refund policy</TextLink>, "7-day money-back guarantee on the first paid month"],
@@ -218,8 +220,8 @@ export default function ProMapRankerAlternativePage() {
             ["AI features", "AI Ranking Intelligence PDF and AI Action Plan (paid plans)", "GBP audit with AI fix list"],
             ["AI search visibility", "ChatGPT, Gemini, Google AI Mode and AI Overviews (paid plans, US businesses only)", "ChatGPT and Gemini"],
             ["Reviews", "Review Intelligence: analysis of up to 500 reviews", "Review topic analysis"],
-            ["Citations", "Citation Audit on 60+ directories (paid plans)", "Not listed"],
-            ["Keyword research", "Keyword Explorer with local search volume (paid plans)", "Not listed"],
+            ["Citations", "Citation Audit on 60+ directories (Starter and up)", "Not listed"],
+            ["Keyword research", "Keyword Explorer with local search volume (Starter and up)", "Not listed"],
             ["API", "Not available", "Read-only data API"],
           ]}
           caption={
@@ -249,7 +251,7 @@ export default function ProMapRankerAlternativePage() {
           items={[
             {
               title: "No business limit to outgrow",
-              body: "Add your sixth or thirty-first client without changing plan. Credits are the only meter on every paid GridBeacon plan.",
+              body: "Add your sixth or thirty-first client without changing plan. From Starter up, credits are the only meter on GridBeacon.",
             },
             {
               title: "Less at agency volume",
@@ -265,7 +267,7 @@ export default function ProMapRankerAlternativePage() {
             },
             {
               title: "Audits in the same plan",
-              body: "Rank MRI, the Citation Audit, Keyword Explorer, Review Intelligence and AI reports come with paid plans.",
+              body: "Rank MRI, Review Intelligence and AI reports come with every paid plan. The Citation Audit and Keyword Explorer start on Starter.",
             },
             {
               title: "Pay only for points you need",

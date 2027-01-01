@@ -30,8 +30,8 @@ import { pageMetadata, SIGNUP_URL } from "@/lib/seo";
  * GridBeacon is Local Ranking Grids, which uses the same credit model
  * (one credit per point). That makes this the most direct price
  * comparison of all the pages, so the credit table is the centre of
- * it, and it says plainly where Whitespark is cheaper (the $10 entry
- * plan) and what it has that GridBeacon lacks (white label below Agency,
+ * it, and it says plainly where Whitespark wins (a $10 plan with
+ * no business cap listed, where Solo covers one business) and what it has that GridBeacon lacks (white label below Agency,
  * Bing and organic tracking in its separate Local Rank Tracker).
  */
 
@@ -59,7 +59,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is GridBeacon cheaper than Whitespark?",
-    "On comparable plan sizes, yes. 15,000 credits cost $34.99 a month on GridBeacon and $50 on Whitespark Local Ranking Grids; 32,000 credits cost $69.99 against $100. Whitespark has a cheaper starting point ($10 for 2,000 credits) and larger plans above 32,000 credits.",
+    "On comparable plan sizes, yes. 15,000 credits cost $34.99 a month on GridBeacon and $50 on Whitespark Local Ranking Grids; 32,000 credits cost $69.99 against $100. For one business, GridBeacon Solo is $9 for 3,000 credits and up to five keywords, against $10 for 2,000 on Whitespark. Whitespark lists no business limit on that $10 plan, and it has larger plans above 32,000 credits.",
   ],
   [
     "Do Whitespark and GridBeacon count credits the same way?",
@@ -137,9 +137,9 @@ export default function WhitesparkAlternativePage() {
             no extra cost.
           </p>
           <p>
-            <strong>Choose Whitespark</strong> if you only need a couple of
-            small grids a month (its $10 plan is cheaper than any paid
-            GridBeacon plan), if you want white-label links below an agency plan, or if
+            <strong>Choose Whitespark</strong> if you want to scan
+            several businesses for about $10 a month (GridBeacon&apos;s $9 Solo
+            plan covers one business and five keywords), if you want white-label links below an agency plan, or if
             you also want Bing and organic rank tracking from the same
             company.
           </p>
@@ -173,12 +173,12 @@ export default function WhitesparkAlternativePage() {
           label="Monthly credits and prices, GridBeacon compared with Whitespark Local Ranking Grids"
           columns={["Credits a month", "GridBeacon", "Whitespark Local Ranking Grids"]}
           rows={[
-            ["2,000", "Top-up pack: $9.99 (no monthly plan this small)", "$10/mo"],
+            ["2,000–3,000", "3,000 for $9/mo (Solo: 1 business, 5 keywords)", "2,000 for $10/mo"],
             ["5,000–8,000", "8,000 for $19.99/mo", "5,000 for $20/mo"],
             ["15,000", "$34.99/mo", "$50/mo"],
             ["32,000", "$69.99/mo", "$100/mo"],
             ["48,000 and up", "Agency plan plus top-up packs", "48,000 for $150/mo; 65,000+ from $200/mo"],
-            ["Cost per credit", "$0.0022–$0.0025 monthly; from $0.0017 billed annually", "$0.0030–$0.0050"],
+            ["Cost per credit", "$0.0030 on Solo, $0.0022–$0.0025 from Starter; from $0.0017 billed annually", "$0.0030–$0.0050"],
             ["Free credits", "500 on signup", "200 on signup"],
             ["Unused plan credits", "Reset each billing cycle; top-up credits carry over", "Expire after each billing period"],
           ]}
@@ -189,7 +189,7 @@ export default function WhitesparkAlternativePage() {
                 its Local Ranking Grids page
               </TextLink>
               , checked in {COMPETITORS_CHECKED}. GridBeacon annual billing is
-              $15.99, $27.99 and $55.99 a month; see{" "}
+              $7.17, $15.99, $27.99 and $55.99 a month; see{" "}
               <TextLink href="/pricing">our pricing page</TextLink>.
             </>
           }
@@ -212,8 +212,8 @@ export default function WhitesparkAlternativePage() {
             ["Competitor data", "Every business at every point; any competitor's grid and a Gap view", "Tracks up to 100 competitors with review velocity and GBP changes"],
             ["AI analysis", "AI Ranking Intelligence PDF and AI Action Plan (paid plans)", "Not listed"],
             ["Reviews", "Review Intelligence: analysis of up to 500 reviews", "Separate product (Reputation Builder, $79/location/mo)"],
-            ["Keyword research", "Keyword Explorer with local search volume (paid plans)", "Not included"],
-            ["Citations", "Citation Audit: listing accuracy on 60+ directories (paid plans)", "Separate product (Local Citation Finder)"],
+            ["Keyword research", "Keyword Explorer with local search volume (Starter and up)", "Not included"],
+            ["Citations", "Citation Audit: listing accuracy on 60+ directories (Starter and up)", "Separate product (Local Citation Finder)"],
             ["Organic and Bing tracking", "Not available", "Separate product (Local Rank Tracker, from $14/mo)"],
             ["Client sharing", "Live share links (paid plans), PDF reports and CSV exports; white-label on Agency", "Live white-label share links, CSV and PDF export"],
           ]}
@@ -251,7 +251,7 @@ export default function WhitesparkAlternativePage() {
             },
             {
               title: "More included in one plan",
-              body: "Rank MRI, Review Intelligence, GBP Activity monitoring, Keyword Explorer, the Citation Audit and AI reports come with paid plans instead of being separate subscriptions.",
+              body: "Rank MRI, Review Intelligence, GBP Activity monitoring and AI reports come with every paid plan, and Keyword Explorer and the Citation Audit from Starter up, instead of being separate subscriptions.",
             },
             {
               title: "See who wins each point",
@@ -263,7 +263,7 @@ export default function WhitesparkAlternativePage() {
             },
             {
               title: "Unlimited businesses and keywords",
-              body: "Paid plans have no cap on profiles, keywords or team members. Credits are the only meter.",
+              body: "Plans from Starter up have no cap on profiles, keywords or team members. Credits are the only meter.",
             },
           ]}
         />
@@ -290,7 +290,7 @@ export default function WhitesparkAlternativePage() {
             items={[
               "White-label client links on a plan smaller than an agency plan.",
               "Rank tracking in organic results and on Bing, not just Google Maps.",
-              "A very small monthly budget: Whitespark's $10 plan (2,000 credits) is below GridBeacon's cheapest paid plan.",
+              "Several businesses for about $10 a month: GridBeacon's $9 Solo plan covers one business, and unlimited businesses start at $19.99.",
               "More than 32,000 credits a month on a single plan.",
               "Citation building, or review generation, from the same vendor.",
               "Competitor tracking that follows review velocity and Google Business Profile edits.",

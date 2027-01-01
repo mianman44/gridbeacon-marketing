@@ -100,7 +100,7 @@ export default function LocalVikingAlternativePage() {
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         primaryNote="No credit card required. New accounts get 500 free scan credits."
         secondary={{ label: "See the Comparison", href: "#comparison" }}
-        facts={["Unlimited businesses", "32,000 credits for $69.99", "Grids to 21 × 21 on paid plans"]}
+        facts={["Unlimited businesses from Starter", "32,000 credits for $69.99", "Grids to 21 × 21 on paid plans"]}
         updated={COMPETITORS_CHECKED}
         media={
           <Screenshot
@@ -243,7 +243,7 @@ export default function LocalVikingAlternativePage() {
           items={[
             {
               title: "No listing cap",
-              body: "Add your 71st client without changing plan. Every paid GridBeacon plan includes unlimited businesses, keywords and team members.",
+              body: "Add your 71st client without changing plan. Every GridBeacon plan from Starter up includes unlimited businesses, keywords and team members.",
             },
             {
               title: "Far less for the same credits",

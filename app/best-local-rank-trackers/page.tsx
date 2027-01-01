@@ -54,7 +54,7 @@ export const metadata: Metadata = pageMetadata({
 const FAQS: [string, string][] = [
   [
     "What is the best local rank tracker?",
-    "It depends on what you need beyond rankings. For Google Maps geo-grids at the lowest cost per scan, GridBeacon. For Apple Maps as well as Google Maps, Local Falcon. For an all-in-one local SEO suite with citations and reviews, BrightLocal. For the cheapest entry plan, Whitespark Local Ranking Grids. For GBP post scheduling alongside grids, Local Viking.",
+    "It depends on what you need beyond rankings. For Google Maps geo-grids at the lowest cost per scan, GridBeacon. For Apple Maps as well as Google Maps, Local Falcon. For an all-in-one local SEO suite with citations and reviews, BrightLocal. For one business on a small budget, GridBeacon Solo at $9 a month or Whitespark Local Ranking Grids at $10. For GBP post scheduling alongside grids, Local Viking.",
   ],
   [
     "What is geo-location rank tracking?",
@@ -66,7 +66,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "How much does a local rank tracker cost?",
-    "Most charge by grid points scanned, by locations or by listings. Entry prices run from about $10 a month (Whitespark Local Ranking Grids) to $39 a month (Local Viking and Localo), and several tools have free credits or a free plan. Check what you pay per grid point and whether the price rises with each business you add.",
+    "Most charge by grid points scanned, by locations or by listings. Entry prices run from $9 a month (GridBeacon Solo, for one business) and $10 (Whitespark Local Ranking Grids) to $39 a month (Local Viking and Localo), and several tools have free credits or a free plan. Check what you pay per grid point and whether the price rises with each business you add.",
   ],
   [
     "What grid size should I use?",
@@ -168,7 +168,7 @@ export default function BestLocalRankTrackersPage() {
             ["Free option", "Free plan, 500 credits", "100 free credits", "14-day trial", "200 free credits", "Not listed", "1 campaign, 50 credits (5 × 5 only)", "14-day trial", "18 one-time credits (one 3 × 3 scan)"],
             ["Charges by", "Grid points", "Grid points", "Locations", "Grid points", "Listings + credits", "Locations + credits", "Profiles", "Credits + businesses"],
             ["Largest grid", "21 × 21", "21 × 21", "15 × 15", "225 points", "13 × 13", "Not listed", "Not listed", "21 × 21"],
-            ["Unlimited businesses", "Yes, paid plans", "Yes (unlimited locations)", "No", "Not listed", "No (1–70 listings)", "No", "No (10 on Pro 10; more on Enterprise)", "Agency plan only (5 or 30 below)"],
+            ["Unlimited businesses", "Yes, from Starter; 1 on Solo", "Yes (unlimited locations)", "No", "Not listed", "No (1–70 listings)", "No", "No (10 on Pro 10; more on Enterprise)", "Agency plan only (5 or 30 below)"],
             ["Competitor grids", "Yes, from every scan", "Competitor Report", "Side-by-side grid", "Up to 100 competitors", "Yes", "Yes", "Yes", "Gap reports, Growth and up"],
             ["Beyond Google Maps", "AI visibility (US only)", "Apple Maps, AI engines", "Organic, AI visibility", "Separate products", "Organic keywords", "Full Semrush suite", "No", "AI-search visibility, API"],
             ["White label", "Agency plan (reports, PDFs and share links)", "Yes", "Yes", "Share links", "Pro and up", "Not listed", "Pro 10 plan", "Starter and up"],
@@ -244,15 +244,15 @@ export default function BestLocalRankTrackersPage() {
                 GridBeacon is a dedicated Google Maps geo-grid tracker. Each
                 scan records every business Google Maps returns at every
                 point, so competitor grids and a Gap view come with every
-                scan. Paid plans have no cap on businesses, keywords or team
-                members; you pay only for credits, one per grid point.
+                scan. Plans from Starter up have no cap on businesses, keywords or
+                team members; you pay only for credits, one per grid point.
               </p>
             }
             pros={[
               "Lowest price per credit of the credit-based tools here: 32,000 credits for $69.99.",
               "Grids from 3 × 3 to 21 × 21 and a radius up to 100 miles, with excluded points.",
               "Unlimited businesses, keywords and team members from the Starter plan up.",
-              "AI Ranking Intelligence reports, Rank MRI, Review Intelligence, Keyword Explorer and a Citation Audit on Starter and up.",
+              "AI Ranking Intelligence reports, Rank MRI and Review Intelligence on every paid plan; Keyword Explorer and a Citation Audit from Starter up.",
               "AI Visibility on every paid plan: how often ChatGPT, Gemini and Google's AI answers name a US business.",
               "Free plan with 500 credits and no time limit.",
             ]}
@@ -344,7 +344,7 @@ export default function BestLocalRankTrackersPage() {
             id="whitespark"
             rank={4}
             name="Whitespark Local Ranking Grids"
-            bestFor="The smallest budgets, and teams already using Whitespark's other tools"
+            bestFor="Simple grids on a small budget, and teams already using Whitespark's other tools"
             price="$10 to $200+ a month; 200 free credits"
             summary={
               <p>
@@ -356,7 +356,7 @@ export default function BestLocalRankTrackersPage() {
               </p>
             }
             pros={[
-              "The cheapest entry plan here: 2,000 credits for $10.",
+              "A low entry price, 2,000 credits for $10, with no business limit listed.",
               "Live white-label share links for clients.",
               "Competitor tracking with review velocity and GBP changes.",
               "Plans above 32,000 credits (48,000 and 65,000+).",

@@ -208,11 +208,11 @@ export default function AgencyPage() {
             },
             {
               title: "Keyword Explorer",
-              body: "Find the local keywords worth tracking for a new client, with search volume for their city (paid plans).",
+              body: "Find the local keywords worth tracking for a new client, with search volume for their city (Starter and up).",
             },
             {
               title: "Citation Audit",
-              body: "Check a client's listings on 60+ directories for wrong details and duplicates, with a health score to report on (paid plans, 300 credits).",
+              body: "Check a client's listings on 60+ directories for wrong details and duplicates, with a health score to report on (Starter and up, 300 credits).",
             },
             {
               title: "No profile access needed",

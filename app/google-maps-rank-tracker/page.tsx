@@ -177,7 +177,7 @@ const FAQS: [string, React.ReactNode][] = [
   [
     "Can agencies use GridBeacon for clients?",
     <p key="a">
-      Yes. On paid plans, agencies track each client as its own business,
+      Yes. From the Starter plan up, agencies track each client as its own business,
       send live report links that open without a login, share AI report
       PDFs, schedule repeat scans and invite team members into the same
       workspace. The Agency plan adds your logo and colors to scan,
@@ -698,8 +698,9 @@ export default function GoogleMapsRankTrackerPage() {
         intro={
           <p>
             Scanning, competitor grids, the Gap view, history and standard
-            reports work on every plan. Features marked “Paid plans” need a
-            Starter, Professional or Agency subscription.
+            reports work on every plan. Features marked “Paid plans” come with
+            every paid plan, from Solo up. Those marked “Starter and up” need
+            a Starter, Professional or Agency subscription.
           </p>
         }
       >
@@ -708,9 +709,9 @@ export default function GoogleMapsRankTrackerPage() {
             { title: "Custom scan areas", body: "Exclude grid points outside the area you want to measure and check the credit cost before scanning." },
             { title: "PDF reports and CSV exports", body: "Download standard scan reports as PDFs and export grid points and rank history to CSV." },
             { title: "Keyword and Location Reports", body: "Compare a keyword across locations, or a location across keywords." },
-            { title: "Multiple businesses and keywords", tag: "Paid plans", body: "Add unlimited business profiles and tracked keywords, and queue several keywords at once, with scans drawing from one workspace credit pool." },
-            { title: "Keyword Explorer", tag: "Paid plans", body: "Find the local search terms people use, with search volume. 100 credits per search." },
-            { title: "Citation Audit", tag: "Paid plans", body: "Check US business listings across 60+ directories for inconsistent details, possible duplicates and listing opportunities. 300 credits per audit." },
+            { title: "Multiple businesses and keywords", tag: "Starter and up", body: "Add unlimited business profiles and tracked keywords, and queue several keywords at once, with scans drawing from one workspace credit pool." },
+            { title: "Keyword Explorer", tag: "Starter and up", body: "Find the local search terms people use, with search volume. 100 credits per search." },
+            { title: "Citation Audit", tag: "Starter and up", body: "Check US business listings across 60+ directories for inconsistent details, possible duplicates and listing opportunities. 300 credits per audit." },
             { title: "AI Action Plan", tag: "Paid plans", body: "Turn your business's local SEO findings into prioritized actions you can review and work through. 100 credits per plan." },
             { title: "GBP Activity monitoring", tag: "Paid plans", body: "Keep a timeline of detected changes to your public Google profile, including reviews and photos. 300 credits per 30 days." },
             { title: "Review Intelligence", tag: "Paid plans", body: "Analyze up to 500 public Google reviews for a business. 10–50 credits per analysis." },
