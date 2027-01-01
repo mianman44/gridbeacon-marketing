@@ -52,6 +52,7 @@ ${[
     link("/how-it-works", "How It Works", "from setting up a grid to reading the results"),
     link("/how-gridbeacon-checks-rankings", "How GridBeacon Checks Rankings", "methodology: how each point is searched and how ARP, ATRP and SoLV are calculated"),
     link("/rank-mri", "Rank MRI", "point-by-point investigation of weak rankings"),
+    link("/ai-visibility-tracker", "AI Visibility Tracker", "how often ChatGPT, Gemini and Google's AI answers name a US local business"),
     link("/local-seo-competitor-analysis", "Local SEO Competitor Analysis", "who outranks a business and where"),
     link("/local-seo-report", "Local SEO Reports", "scan, keyword and location reports, online and as PDFs"),
     link("/citation-audit", "Citation Audit", "business listing consistency across 60+ US directories"),

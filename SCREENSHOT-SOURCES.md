@@ -78,3 +78,7 @@ A real scan with the names removed, rendered by the local GridBeacon app. Source
 - `public/marketing/white-label/shared-report-link-branded-20261225.webp`: the same report opened from its share link.
 
 These replace the November 8 page-one and share-link captures on the page. They were rendered with the report layout fix from the app branch `report-map-fit-20261225`, which keeps the whole map, its legend and Google's attribution on the page; deploy that fix before or with these images.
+
+## AI Visibility page — January 1, 2027
+
+`public/marketing/ai-visibility/*-20270101.webp` are browser captures of the local GridBeacon app on a throwaway database. The business ("Northgate Garage Doors (example)"), competitors, answers and scores are made up, and every use must stay captioned as example data.

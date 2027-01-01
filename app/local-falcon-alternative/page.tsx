@@ -204,7 +204,7 @@ export default function LocalFalconAlternativePage() {
             ["AI search visibility", "ChatGPT, Gemini, Google AI Overviews and AI Mode, asked from one location (paid plans, US businesses only)", "ChatGPT, Gemini, Google AI Overviews and AI Mode, asked from every point of a grid"],
             ["Competitor data", "Competitor grids and a Gap view from every scan, no extra credits", "Competitor Report"],
           ]}
-          caption={<>Platform and feature comparison based on public product information checked in {LOCAL_FALCON_CHECKED}, and <TextLink href="https://www.localfalcon.com/features/ai-search-visibility" rel="nofollow noopener">AI search</TextLink> in December 2026. See <TextLink href="/features">GridBeacon features</TextLink> and <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">Local Falcon plan details</TextLink>.</>}
+          caption={<>Platform and feature comparison based on public product information checked in {LOCAL_FALCON_CHECKED}, and <TextLink href="https://www.localfalcon.com/features/ai-search-visibility" rel="nofollow noopener">AI search</TextLink> in December 2026. See <TextLink href="/ai-visibility-tracker">AI Visibility</TextLink>, <TextLink href="/features">GridBeacon features</TextLink> and <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">Local Falcon plan details</TextLink>.</>}
         />
         <h3>Reports, automation and integrations</h3>
         <ComparisonTable label="Reporting and automation capabilities" columns={["Capability", "GridBeacon", "Local Falcon"]}

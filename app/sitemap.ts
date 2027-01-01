@@ -22,6 +22,7 @@ const INDUSTRY_UPDATED: Record<string, string> = {
 
 const PAGES_UPDATED: Record<string, string> = {
   "/": "2026-12-25",
+  "/ai-visibility-tracker": "2027-01-01",
   "/about": "2026-11-03",
   "/automated-google-maps-rank-tracking": "2026-10-30",
   "/best-local-rank-trackers": "2027-01-01",
@@ -85,6 +86,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...BLOG_POSTS.map(post => ({ url: `${baseUrl}/blog/${post.slug}`, lastModified: post.date, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...industryEntries,
     ...[
+      "/ai-visibility-tracker",
       "/google-review-analysis",
       "/google-business-profile-monitoring",
       "/multi-location-rank-tracking",
