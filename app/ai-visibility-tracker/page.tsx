@@ -192,7 +192,8 @@ export default function AiVisibilityTrackerPage() {
           This was a small test on one day, with Maps checked from one central
           point in each city, so your trade and city may differ. To see your
           Maps side, use the{" "}
-          <TextLink href="/google-maps-rank-tracker">Google Maps rank tracker</TextLink>.
+          <TextLink href="/google-maps-rank-tracker">Google Maps rank tracker</TextLink>.{" "}
+          <TextLink href="/blog/ai-local-business-recommendations">Read the full results</TextLink>.
         </Note>
       </Section>
 

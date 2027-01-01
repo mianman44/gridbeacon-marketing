@@ -70,6 +70,20 @@ export const BLOG_POSTS = [{
   imageWidth: 1600,
   imageHeight: 858,
   caption: "The Gap view, with example data from a fictional business and competitors. Comparing two grids point by point shows where each one holds the top positions.",
+}, {
+  slug: "ai-local-business-recommendations",
+  title: "We Asked AI for a Local Business 72 Times. The Tools Rarely Agreed",
+  seoTitle: "Does AI Recommend Local Businesses? What 72 Answers Show",
+  anchor: "which local businesses AI tools name",
+  description: "We asked ChatGPT, Gemini and Google's AI tools for plumbers, dentists and garage door companies in three US cities. See who they named and how often they agreed.",
+  date: "2027-01-01",
+  category: "AI search",
+  author: "GridBeacon",
+  image: "/marketing/blog/ai-tools-agreement-20270101.webp",
+  imageAlt: "Bar chart of 105 businesses by how many AI tools named them: 62 by one tool only, 23 by two, 15 by three and 5 by all four",
+  imageWidth: 1600,
+  imageHeight: 900,
+  caption: "Results from our own test on December 27, 2026: 105 businesses named across 72 AI answers in Dallas, Denver and Phoenix.",
 }] as const;
 
 export type BlogPost = (typeof BLOG_POSTS)[number];
