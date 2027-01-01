@@ -30,7 +30,7 @@ export const homeFaqs: HomeFaq[] = [
   {
     question: "What do I get for free?",
     answer:
-      "500 scan credits when you create an account, with no credit card required. That covers twenty full 5 × 5 scans. The free plan tracks one business and three keywords.",
+      "500 scan credits when you create an account, with no credit card required. That covers twenty full 5 × 5 scans. The free plan tracks one business and three keywords. If you use them all, you can buy 1,000 more credits once for $4.99, with no subscription, or choose a plan from $9 a month. <a href=\"/pricing\">See pricing</a>.",
   },
   {
     question: "Can I see what competitors rank for?",
