@@ -71,7 +71,7 @@ export const GRIDBEACON = {
      or Citation Audit (the app's PLAN_LIMITS). Kept out of `plans`,
      which comparison tables index as Starter, Professional, Agency. */
   solo: ["Solo", "$9", "$7.17", "3,000"],
-  topUps: "2,000 for $9.99, 5,000 for $19.99, 10,000 for $34.99",
+  topUps: "1,000 for $4.99 on Free; 2,000 for $9.99, 5,000 for $19.99 or 10,000 for $34.99 on paid plans",
   grids: "3 × 3 to 21 × 21 (9 to 441 points)",
   radius: "0.1 to 100 miles",
 } as const;

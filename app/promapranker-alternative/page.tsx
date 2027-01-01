@@ -187,7 +187,7 @@ export default function ProMapRankerAlternativePage() {
             ["32,000 credits", "$69.99/mo, unlimited businesses", "$79/mo (Agency), unlimited businesses"],
             ["Annual billing", "$7.17, $15.99, $27.99 and $55.99 a month", "Not listed"],
             ["Unused credits", "Plan credits reset each cycle; top-up credits carry over", "Paid credits roll over and never expire while subscribed"],
-            ["Extra credits", "Top-ups: 2,000 for $9.99, 5,000 for $19.99, 10,000 for $34.99", "One-time top-ups; price not listed"],
+            ["Extra credits", "Top-ups: 1,000 for $4.99 on Free; 2,000 for $9.99, 5,000 for $19.99, 10,000 for $34.99 on paid plans", "One-time top-ups; price not listed"],
             ["Refunds", <TextLink key="r" href="/refund-policy">Our refund policy</TextLink>, "7-day money-back guarantee on the first paid month"],
           ]}
           caption={

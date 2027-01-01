@@ -339,7 +339,7 @@ export default function BrightLocalAlternativePage() {
             {
               tag: "Flexible",
               title: "Top-ups when you need more",
-              body: "Busy month? GridBeacon top-up packs start at 2,000 credits for $9.99, are spent after your monthly credits, and do not reset at the end of the cycle.",
+              body: "Busy month? On a paid plan, top-up packs start at 2,000 credits for $9.99, are spent after your monthly credits, and do not reset at the end of the cycle.",
             },
           ]}
         />

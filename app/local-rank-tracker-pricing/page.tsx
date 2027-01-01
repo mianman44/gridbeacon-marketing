@@ -235,7 +235,7 @@ export default function LocalRankTrackerPricingPage() {
           columns={3}
           items={[
             { title: "Credits that expire", body: "Local Falcon's monthly credits and Whitespark's credits expire at the end of each billing period. GridBeacon's plan credits also reset each month, but top-up credits stay. ProMapRanker's roll over while you subscribe." },
-            { title: "The price of running out", body: "1,000 extra credits cost $50 on Local Falcon and $5 on Semrush Map Rank Tracker. GridBeacon sells packs only: 2,000 for $9.99, 5,000 for $19.99 or 10,000 for $34.99." },
+            { title: "The price of running out", body: "1,000 extra credits cost $50 on Local Falcon and $5 on Semrush Map Rank Tracker. GridBeacon sells packs: 1,000 for $4.99 on Free, and 2,000 for $9.99, 5,000 for $19.99 or 10,000 for $34.99 on paid plans." },
             { title: "Limits on keywords", body: "BrightLocal's grid covers 5 keywords per report, or up to 30 with add-ons. GridBeacon Solo stops at 5 keywords; its larger plans have no keyword limit." },
             { title: "Limits on businesses", body: "ProMapRanker allows 5 saved businesses on Starter and 30 on Growth. Local Viking's largest listed plan stops at 70 listings, and Localo's at 10 profiles." },
             { title: "How often you can scan", body: "BrightLocal runs scheduled grid reports weekly or monthly, not daily. On credit-based tools, moving from weekly to daily scans multiplies your usage by seven." },

@@ -146,7 +146,7 @@ export default function LocalFalconAlternativePage() {
             ["Smallest paid plan", "Starter: $24.99/mo for 7,500 credits", "Solo: $9/mo for 3,000 credits (one business)"],
             ["Next plan up", "Basic: $49.99/mo for 15,150 credits", "Starter: $19.99/mo for 8,000 credits, unlimited businesses"],
             ["Larger plans", "Pro: $99.99/mo for 31,250; Premium: $199.99/mo for 63,150", "Professional: $34.99/mo for 15,000; Agency: $69.99/mo for 32,000"],
-            ["Extra credits", "Pay-as-you-go at $0.05 per credit", "Top-up packs from $9.99 for 2,000 credits"],
+            ["Extra credits", "Pay-as-you-go at $0.05 per credit", "Top-up packs: 1,000 credits for $4.99 on Free, from $9.99 for 2,000 on paid plans"],
           ]}
           caption={<>Monthly prices in USD. Local Falcon figures from <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">its pricing page</TextLink>, checked in {LOCAL_FALCON_PRICES_CHECKED}; annual billing is also offered. GridBeacon details from <TextLink href="/pricing">our pricing page</TextLink>.</>}
         />
@@ -193,7 +193,7 @@ export default function LocalFalconAlternativePage() {
             ["Mid-size plan", "$34.99/mo · 15,000 credits", "$49.99/mo · 15,150 credits"],
             ["Larger plan", "$69.99/mo · 32,000 credits", "$99.99/mo · 31,250 credits"],
             ["Largest self-serve plan", "$69.99/mo · 32,000 credits", "$199.99/mo · 63,150 credits"],
-            ["Extra credits", "Top-up packs from $9.99 for 2,000 (about $0.0035–$0.005 each)", "Pay-as-you-go at $0.05 per credit"],
+            ["Extra credits", "Top-up packs: $4.99 for 1,000 on Free, from $9.99 for 2,000 on paid plans (about $0.0035–$0.005 each)", "Pay-as-you-go at $0.05 per credit"],
             ["Unused plan credits", "Refresh each billing cycle", "Expire at the end of each month or year"],
           ]}
           caption={<>Standard monthly prices in USD, excluding promotions. Pricing checked October 29, 2026 against <TextLink href="/pricing">GridBeacon pricing</TextLink> and <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">Local Falcon pricing</TextLink>.</>}
