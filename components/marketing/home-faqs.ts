@@ -30,7 +30,7 @@ export const homeFaqs: HomeFaq[] = [
   {
     question: "What do I get for free?",
     answer:
-      "500 scan credits when you create an account, with no credit card required. That covers twenty full 5 × 5 scans. Grid size and radius are subject to your plan limits. The free plan tracks one business and three keywords.",
+      "500 scan credits when you create an account, with no credit card required. That covers twenty full 5 × 5 scans. The free plan tracks one business and three keywords.",
   },
   {
     question: "Can I see what competitors rank for?",
@@ -50,7 +50,7 @@ export const homeFaqs: HomeFaq[] = [
   {
     question: "Is GridBeacon a good Local Falcon alternative?",
     answer:
-      'Yes. GridBeacon uses simple credit pricing (1 credit per grid point), gives you 500 free credits at signup, includes competitor grids from every scan at no extra cost, and supports grids up to 21×21 on paid plans. See the full comparison on our <a href="/local-falcon-alternative">Local Falcon alternative page</a>.',
+      'Yes. GridBeacon uses simple credit pricing (1 credit per grid point), gives you 500 free credits at signup, includes competitor grids from every scan at no extra cost, and supports grids up to 21×21. See the full comparison on our <a href="/local-falcon-alternative">Local Falcon alternative page</a>.',
   },
   {
     question: "Can I track GMB / GBP rankings for my clients?",

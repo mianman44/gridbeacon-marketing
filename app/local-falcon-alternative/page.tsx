@@ -68,7 +68,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is GridBeacon a good Local Falcon alternative?",
-    "For Google Maps rank tracking, GridBeacon offers lower credit costs and competitor grids from each scan. Paid plans support grids up to 21×21 and a 100-mile radius; the free plan supports up to 5×5 and 5 miles. Paid plans also check whether AI tools name a US business. If you need Apple Maps, AI answers checked from every point of a grid, or an API, Local Falcon covers more.",
+    "For Google Maps rank tracking, GridBeacon offers lower credit costs and competitor grids from each scan. Every plan, including Free, supports grids up to 21×21 and a 100-mile radius. Paid plans also check whether AI tools name a US business. If you need Apple Maps, AI answers checked from every point of a grid, or an API, Local Falcon covers more.",
   ],
   [
     "Is GridBeacon cheaper than Local Falcon?",
@@ -112,7 +112,7 @@ export default function LocalFalconAlternativePage() {
           </>
         }
         primary={{ label: "Start Free — 500 Credits", href: SIGNUP_URL }}
-        primaryNote="No credit card required. Free plan: grids up to 5×5, within a 5-mile radius."
+        primaryNote="No credit card required. Free plan: 1 business, 3 keywords and 500 credits."
         secondary={{ label: "See the Comparison", href: "#comparison" }}
         facts={["20 free 5×5 scans", "Competitor grids included", "1 credit per grid point"]}
         media={
@@ -185,7 +185,7 @@ export default function LocalFalconAlternativePage() {
           rows={[
             ["Free credits on signup", "500", "100"],
             ["What a credit buys", "One grid point", "One grid point (“map pin”)"],
-            ["Free-plan limits", "1 business, 3 keywords; up to 5×5 and 5 miles", "100 signup credits; check current trial terms"],
+            ["Free-plan limits", "1 business, 3 keywords, 500 one-time credits", "100 signup credits; check current trial terms"],
             ["Paid grid sizes", "3 × 3 to 21 × 21", "3 × 3 to 21 × 21"],
             ["Paid scan radius", "0.1 to 100 miles", "0.1 to 100 miles"],
             ["Entry plan", "Solo: $9/mo · 3,000 credits, 1 business, 5 keywords", "Starter: $24.99/mo · 7,500 credits"],
@@ -250,7 +250,7 @@ export default function LocalFalconAlternativePage() {
             },
             {
               title: "Five times the free credits",
-              body: "500 one-time signup credits cover 20 full 5×5 scans at 25 credits each. The free plan supports one business, three keywords and a radius up to 5 miles.",
+              body: "500 one-time signup credits cover 20 full 5×5 scans at 25 credits each. The free plan supports one business and three keywords.",
             },
             {
               title: "Competitor grids from every scan",
@@ -361,7 +361,7 @@ export default function LocalFalconAlternativePage() {
           items={[
             {
               title: "Create a free account",
-              body: "Get 500 one-time credits without a credit card. Start with up to 20 full 5×5 scans within the free plan's 5-mile radius.",
+              body: "Get 500 one-time credits without a credit card. That covers up to 20 full 5×5 scans.",
             },
             {
               title: "Add the same business and keywords",
@@ -405,7 +405,7 @@ export default function LocalFalconAlternativePage() {
 
       <CtaBand
         title="Try GridBeacon Next to Local Falcon"
-        body="Get 500 one-time free credits and explore your rankings with up to 20 full 5×5 scans. Free accounts support one business, three keywords and a 5-mile radius."
+        body="Get 500 one-time free credits and explore your rankings with up to 20 full 5×5 scans. Free accounts support one business and three keywords."
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         note="No credit card required. Local Falcon is a trademark of its owner; GridBeacon is not affiliated with it."
         secondary={{ label: "View Pricing", href: "/pricing" }}

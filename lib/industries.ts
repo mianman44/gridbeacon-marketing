@@ -207,7 +207,7 @@ export const INDUSTRIES: Industry[] = [
       ["Rankings swing between scans", "Normal local volatility, or recent profile edits", "Judge trends over several scans, not two"],
     ],
     faqs: [
-      ["How do I check my plumbing company's Google Maps ranking?", "Search from one spot and you only see one result. A geo-grid scan checks your rank from dozens of points across your service area at once. GridBeacon's free rank checker runs a 3 × 3 grid, and a free account includes 500 credits for grids up to 5 × 5."],
+      ["How do I check my plumbing company's Google Maps ranking?", "Search from one spot and you only see one result. A geo-grid scan checks your rank from dozens of points across your service area at once. GridBeacon's free rank checker runs a 3 × 3 grid, and a free account includes 500 credits for larger grids."],
       ["Why don't I show up on Google Maps outside my town?", "Google weighs how far each business is from the searcher. Plumbers who hide their address still rank from the point where Google places their listing, so visibility usually fades with distance from that point. More reviews, a well-matched profile and local links can push that edge further out."],
       ["Which keywords should a plumber track?", "The general term (plumber), your urgent term (emergency plumber), and the two or three jobs that bring the most profit, such as water heater replacement or drain cleaning. Each can have a different map pack."],
       ["How often should a plumber scan their rankings?", "Weekly while you're actively improving your profile or after big changes, then monthly. Keep the same grid, radius and centre so scans compare."],
@@ -383,7 +383,7 @@ export const INDUSTRIES: Industry[] = [
       ["Sudden drop across the grid", "Profile edits, a category change or a suspended listing", "Recent changes to the profile and its status on Maps"],
     ],
     faqs: [
-      ["How do I check my dental practice's ranking on Google Maps?", "A geo-grid scan checks your ranking from many points around the practice at once. GridBeacon's free checker runs a 3 × 3 grid; a free account includes 500 credits for grids up to 5 × 5."],
+      ["How do I check my dental practice's ranking on Google Maps?", "A geo-grid scan checks your ranking from many points around the practice at once. GridBeacon's free checker runs a 3 × 3 grid; a free account includes 500 credits for larger grids."],
       ["What grid size should a dentist use?", "A 7 × 7 grid with a 1–3 mile radius in a city, or 3–5 miles in a suburb. Patients rarely travel far for routine care, so a tight grid shows the real picture."],
       ["Should a dentist track treatments separately?", "Yes. Implants, cosmetic dentistry and emergency care each produce their own map pack, often led by different practices. Track the treatments you want more patients for."],
       ["Why does another practice outrank us when we have more reviews?", "Reviews are one part of prominence. Relevance (how well the profile matches the search) and distance from the searcher matter too. The grid shows where it happens; the profile comparison helps show why."],
@@ -564,7 +564,7 @@ export const INDUSTRIES: Industry[] = [
       ["Is a big grid expensive?", "A 13 × 13 grid is 169 credits per keyword. Five keywords monthly is 845 credits, and excluding points over water or empty land lowers it further."],
       ["Do storm chasers affect our map rankings?", "Contractors who move in after storms add competition for a while. A scan after the storm shows who gained ground and where."],
     ],
-    cta: { title: "See How Far Your Roofing Visibility Reaches", body: "Scan your main roofing keyword on a 5 × 5 grid with 500 free credits. Paid plans go up to 21 × 21." },
+    cta: { title: "See How Far Your Roofing Visibility Reaches", body: "Scan your main roofing keyword on a 5 × 5 grid with 500 free credits. Grids go up to 21 × 21." },
     related: ["hvac", "garage-door", "plumbers"],
   },
 
@@ -720,7 +720,7 @@ export const INDUSTRIES: Industry[] = [
       ["Nothing on the grid", "Grid centred away from the listing", "Centre on the listing's location"],
     ],
     faqs: [
-      ["How do electricians check their Google Maps rankings?", "A geo-grid scan checks your ranking from many points across your service area at once. GridBeacon's free checker runs a 3 × 3 grid; a free account includes 500 credits for grids up to 5 × 5."],
+      ["How do electricians check their Google Maps rankings?", "A geo-grid scan checks your ranking from many points across your service area at once. GridBeacon's free checker runs a 3 × 3 grid; a free account includes 500 credits for larger grids."],
       ["Which keywords should an electrician track?", "The general term, emergency electrician, and the specialist jobs you want more of, such as panel upgrades, EV charger installation or generators."],
       ["Why don't we rank for EV charger installation?", "Google matches searches to what your profile and site show. If EV work isn't listed as a service or shown in photos and content, specialists who do show it may rank first."],
       ["What grid size suits an electrician?", "9 × 9 to 13 × 13 with a 5–12 mile radius, centred where Google places your listing."],
@@ -955,7 +955,7 @@ export const INDUSTRIES: Industry[] = [
       ["Sudden drop", "Profile edits or category change", "Recent changes to the profile"],
     ],
     faqs: [
-      ["How do chiropractors check their Google Maps rankings?", "A geo-grid scan checks your ranking from many points around the clinic at once. GridBeacon's free checker runs a 3 × 3 grid; a free account includes 500 credits for grids up to 5 × 5."],
+      ["How do chiropractors check their Google Maps rankings?", "A geo-grid scan checks your ranking from many points around the clinic at once. GridBeacon's free checker runs a 3 × 3 grid; a free account includes 500 credits for larger grids."],
       ["What grid size should a chiropractor use?", "A 7 × 7 grid with a 1–3 mile radius in a city, or up to 5 miles in suburbs."],
       ["Should chiropractors track symptom searches?", "Yes. Many patients search for the problem, such as back pain, and those map packs often include physical therapists. Tracking them shows where you compete."],
       ["Why does a clinic with fewer reviews outrank us?", "Distance and relevance matter as well as reviews. A clinic nearer the searcher, or with a profile that matches the search more closely, can rank higher."],

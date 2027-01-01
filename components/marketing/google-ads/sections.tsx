@@ -323,7 +323,7 @@ function CreditExplainer() {
           </tbody>
         </table>
       </div>
-      <p className="text-xs text-slate-500">Free scans with 500 credits if every scan uses that grid. Paid plans go up to 21×21.</p>
+      <p className="text-xs text-slate-500">Free scans with 500 credits if every scan uses that grid. Grids go up to 21×21.</p>
     </div>
   );
 }
@@ -685,7 +685,7 @@ const FAQS = [
   ],
   [
     "What does the free account include?",
-    "New accounts receive 500 free scan credits with no credit card. One credit checks one location, so 500 credits cover twenty 5×5 scans. The free plan includes one business, three keywords and grids up to 5×5; paid plans go up to 21×21. AI reports require a paid plan and 100 credits per report.",
+    "New accounts receive 500 free scan credits with no credit card. One credit checks one location, so 500 credits cover twenty 5×5 scans. The free plan includes one business and three keywords, with grids up to 21×21. AI reports require a paid plan and 100 credits per report.",
   ],
   [
     "What happens after I sign up?",

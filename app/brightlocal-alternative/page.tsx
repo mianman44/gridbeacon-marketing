@@ -442,7 +442,7 @@ export default function BrightLocalAlternativePage() {
             },
             {
               title: "Match your Local Search Grid",
-              body: "Use the same keyword, grid size and distance as your BrightLocal report so the results line up. The free plan scans grids up to 5 × 5.",
+              body: "Use the same keyword, grid size and distance as your BrightLocal report so the results line up. The free plan scans the same grid sizes as paid plans.",
             },
             {
               title: "Compare, then expand",
@@ -463,7 +463,7 @@ export default function BrightLocalAlternativePage() {
 
       <CtaBand
         title="Run a Bigger Grid Than BrightLocal Allows"
-        body="Scan your most important keywords on a 5 × 5 grid with 500 free credits, and compare the result with your last Local Search Grid report. Paid plans go up to 21 × 21."
+        body="Scan your most important keywords on a 5 × 5 grid with 500 free credits, and compare the result with your last Local Search Grid report. Grids go up to 21 × 21."
         primary={{ label: "Start Free", href: SIGNUP_URL }}
         note="No credit card required. BrightLocal is a trademark of its owner; GridBeacon is not affiliated with it."
         secondary={{ label: "View Pricing", href: "/pricing" }}
