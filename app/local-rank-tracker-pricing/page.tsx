@@ -277,6 +277,8 @@ export default function LocalRankTrackerPricingPage() {
           <TextLink href="/blog/geo-grid-size-and-radius">How to choose a grid size and radius</TextLink>
           {" · "}
           <TextLink href="/pricing">GridBeacon plans and credits</TextLink>
+          {" · "}
+          <TextLink href="/google-maps-rank-checker">Free Google Maps rank checker</TextLink>
         </InlineCta>
       </Section>
 

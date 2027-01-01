@@ -378,6 +378,8 @@ export default function LocalFalconAlternativePage() {
           ]}
         />
         <InlineCta>
+          <TextLink href="/google-maps-rank-checker">Check your rank free, no account</TextLink>
+          {" · "}
           <TextLink href="/how-it-works">How GridBeacon works</TextLink>
           {" · "}
           <TextLink href="/pricing">Compare plans</TextLink>

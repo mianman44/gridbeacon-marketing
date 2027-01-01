@@ -333,6 +333,8 @@ export default function LocalVikingAlternativePage() {
           ]}
         />
         <InlineCta>
+          <TextLink href="/google-maps-rank-checker">Check your rank free, no account</TextLink>
+          {" · "}
           <TextLink href="/local-rank-tracker-for-agencies">GridBeacon for agencies</TextLink>
           {" · "}
           <TextLink href="/pricing">Compare plans</TextLink>

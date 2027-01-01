@@ -301,6 +301,10 @@ export default function WhiteLabelRankTrackerPage() {
             <><strong>Turn it into tracking later.</strong> If the prospect signs, schedule the same keyword and grid, and the first audit becomes the baseline in their rank history.</>,
           ]}
         />
+        <InlineCta>
+          Only need a quick look before the pitch? The <TextLink href="/google-maps-rank-checker">free Google Maps rank checker</TextLink>{" "}
+          shows 9 points without an account. Its result carries GridBeacon&apos;s branding, not yours.
+        </InlineCta>
       </Section>
 
       <Section

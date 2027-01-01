@@ -261,6 +261,8 @@ export default function ThreeWayComparisonPage() {
           <TextLink href="/brightlocal-alternative">GridBeacon vs BrightLocal</TextLink>
           {" · "}
           <TextLink href="/local-viking-alternative">GridBeacon vs Local Viking</TextLink>
+          {" · "}
+          <TextLink href="/google-maps-rank-checker">Free Google Maps rank checker</TextLink>
         </InlineCta>
       </Section>
 

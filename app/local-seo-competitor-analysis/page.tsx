@@ -230,7 +230,7 @@ export default function CompetitorAnalysisPage() {
             ["A competitor wins most points near you", "Their profile is a better match for the keyword", "Primary and secondary categories, services, business description"],
             ["They win one side of town only", "They are based closer to those customers", "Distance can't be changed; focus on the areas you can win and on prominence"],
             ["They gained ground since last scan", "Recent activity on their profile", "Their review count and 30-day review growth, new photos"],
-            ["Far more reviews than you", "Prominence gap", "A steady review-request routine with your customers"],
+            ["Far more reviews than you", "Prominence gap", <span key="reviews">A steady review-request routine with your customers. Our <TextLink href="/google-review-link-generator">free Google review link generator</TextLink> makes the link and QR code.</span>],
             ["Similar profiles, but they rank higher", "Signals outside the profile", "Their website, local links and citations"],
           ]}
           caption="General local SEO guidance, not a GridBeacon feature list. Google names relevance, distance and prominence as its local ranking factors."

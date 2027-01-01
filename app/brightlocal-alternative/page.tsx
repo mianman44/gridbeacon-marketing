@@ -345,6 +345,8 @@ export default function BrightLocalAlternativePage() {
         />
         <InlineCta>
           <TextLink href="/pricing">See GridBeacon plans and the credit calculator</TextLink>
+          {" · "}
+          <TextLink href="/google-maps-rank-checker">Try a free 9-point rank check first</TextLink>
         </InlineCta>
       </Section>
 

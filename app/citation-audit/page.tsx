@@ -287,6 +287,8 @@ export default function CitationAuditPage() {
           <TextLink href="/local-seo-report">Local SEO reports</TextLink>
           {" · "}
           <TextLink href="/local-rank-tracker-for-agencies">GridBeacon for agencies</TextLink>
+          {" · "}
+          <TextLink href="/google-maps-rank-checker">Check your Google Maps rank free</TextLink>
         </InlineCta>
       </Section>
 

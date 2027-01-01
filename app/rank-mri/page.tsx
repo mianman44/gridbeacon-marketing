@@ -274,6 +274,8 @@ export default function RankMriPage() {
           <TextLink href="/google-maps-rank-tracker">Google Maps rank tracker</TextLink>
           {" · "}
           <TextLink href="/blog/why-google-maps-rankings-dropped">Why rankings drop</TextLink>
+          {" · "}
+          <TextLink href="/google-maps-rank-checker">Free Google Maps rank checker</TextLink>
         </InlineCta>
       </Section>
 
