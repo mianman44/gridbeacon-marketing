@@ -155,7 +155,7 @@ export const INDUSTRIES: Industry[] = [
     h1: "Google Maps Rank Tracking for Plumbers",
     lede:
       "A plumber can rank first for “plumber” at the shop and be invisible for “water heater repair” five miles away. GridBeacon checks your Google Maps position from every point of your service area, for each job you want calls for, and shows which plumbers take those calls where you don't.",
-    facts: ["Track each job type separately", "Grids to 21 × 21 on paid plans"],
+    facts: ["Track each job type separately", "Grids up to 21 × 21"],
     summary: "Emergency, drain and water heater searches across a whole service area.",
     searches: {
       title: "The Searches That Bring Plumbers Calls",
@@ -582,7 +582,7 @@ export const INDUSTRIES: Industry[] = [
     h1: "Google Maps Rank Tracking for Garage Door Companies",
     lede:
       "Garage door repair is one of the most crowded map packs on Google, and not every listing in it is a real local business. GridBeacon shows where your company ranks across your service area for each type of job, and names every business ranked at every point, so you can see exactly who you're up against.",
-    facts: ["Every listing at every point", "Grids to 21 × 21 on paid plans"],
+    facts: ["Every listing at every point", "Grids up to 21 × 21"],
     summary: "A crowded, spam-prone category where seeing every listing matters.",
     searches: {
       title: "The Searches That Bring Garage Door Jobs",

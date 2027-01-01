@@ -81,7 +81,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is there a free geo-grid rank checker?",
-    "Yes. GridBeacon's free Google Maps rank checker runs a 3 × 3 geo-grid scan for any business without an account, and a free GridBeacon account includes 500 credits for grids up to 5 × 5.",
+    "Yes. GridBeacon's free Google Maps rank checker runs a 3 × 3 geo-grid scan for any business without an account, and a free GridBeacon account includes 500 credits you can use on any grid size up to 21 × 21.",
   ],
 ];
 

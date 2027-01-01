@@ -124,7 +124,7 @@ export default function LocalFalconAlternativePage() {
             eager
             sizes="(min-width: 1240px) 700px, (min-width: 1024px) 56vw, 100vw"
             alt="GridBeacon geo-grid heatmap with one point selected, listing the competitors Google Maps ranked at that location"
-            caption="Product example: select a map point to inspect the businesses ranked there. Larger grids require a paid plan."
+            caption="Product example: select a map point to inspect the businesses ranked there. Grids go up to 21 × 21 on every plan."
           />
           <TextLink href={`${IMAGES}/grid-point-competitors-20260919.webp`}>View the full-size product screenshot</TextLink>
           </div>
@@ -228,7 +228,7 @@ export default function LocalFalconAlternativePage() {
           }
         />
         <InlineCta><ButtonLink href={SIGNUP_URL}>Try your first Google Maps scan</ButtonLink></InlineCta>
-        <Note>500 one-time free credits. Free grids are up to 5×5; paid plans unlock larger grids and scheduled scans.</Note>
+        <Note>500 one-time free credits. Free accounts can use any grid up to 21×21; paid plans add scheduled scans.</Note>
         </div>
       </Section>
 
