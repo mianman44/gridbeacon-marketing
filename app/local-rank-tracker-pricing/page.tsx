@@ -256,7 +256,7 @@ export default function LocalRankTrackerPricingPage() {
           items={[
             { tag: "One business", title: "GridBeacon Solo or Whitespark", body: "Both cost about $10 a month for weekly Google Maps scans. Whitespark is worth a look if you want grids and little else. GridBeacon Solo gives you 1,000 more credits.", href: "/whitespark-alternative", linkLabel: "Compare with Whitespark" },
             { tag: "Agency, Google Maps only", title: "GridBeacon", body: "It had the lowest confirmed cost in all three examples, with unlimited businesses from the $19.99 Starter plan. There is no API or client portal.", href: "/local-rank-tracker-for-agencies", linkLabel: "GridBeacon for agencies" },
-            { tag: "Maps plus AI search", title: "Local Falcon", body: "It costs more per credit, but it also tracks Apple Maps, ChatGPT and Google's AI answers, and has an API. GridBeacon does none of those.", href: "/local-falcon-alternative", linkLabel: "Compare with Local Falcon" },
+            { tag: "Apple Maps or an API", title: "Local Falcon", body: "It costs more per credit, but it also tracks Apple Maps and has an API, which GridBeacon doesn't. Both track ChatGPT, Gemini and Google's AI answers; Local Falcon does it across a grid, GridBeacon from one location and for US businesses only.", href: "/local-falcon-alternative", linkLabel: "Compare with Local Falcon" },
             { tag: "Citations and reviews too", title: "BrightLocal", body: "If you would otherwise buy citation tracking, audits and review tools separately, a per-location suite can cost less overall.", href: "/brightlocal-alternative", linkLabel: "Compare with BrightLocal" },
           ]}
         />

@@ -382,7 +382,8 @@ export default function AgencyPage() {
               "An API or integrations such as Looker Studio or Zapier.",
               "Google Business Profile post scheduling or profile editing.",
               "Citation building, listings sync or review request campaigns.",
-              "Organic, Bing, Apple Maps or AI-search rank tracking.",
+              "Organic, Bing or Apple Maps rank tracking.",
+              "AI search tracking outside the US (AI Visibility covers US businesses), or client reports of those results.",
             ]}
           />
         </Split>

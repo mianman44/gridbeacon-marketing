@@ -68,7 +68,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Is GridBeacon a good Local Falcon alternative?",
-    "For Google Maps rank tracking, GridBeacon offers lower credit costs and competitor grids from each scan. Paid plans support grids up to 21×21 and a 100-mile radius; the free plan supports up to 5×5 and 5 miles. If you also need Apple Maps or AI search tracking or an API, Local Falcon covers more.",
+    "For Google Maps rank tracking, GridBeacon offers lower credit costs and competitor grids from each scan. Paid plans support grids up to 21×21 and a 100-mile radius; the free plan supports up to 5×5 and 5 miles. Paid plans also check whether AI tools name a US business. If you need Apple Maps, AI answers checked from every point of a grid, or an API, Local Falcon covers more.",
   ],
   [
     "Is GridBeacon cheaper than Local Falcon?",
@@ -80,7 +80,7 @@ const FAQS: [string, string][] = [
   ],
   [
     "Can GridBeacon track Apple Maps, ChatGPT or Google AI Overviews?",
-    "No. GridBeacon tracks Google Maps rankings. Local Falcon also tracks Apple Maps and AI answer engines, so it is the better fit if you report on those.",
+    "ChatGPT and Google AI Overviews, yes; Apple Maps, no. On paid plans, AI Visibility asks ChatGPT, Gemini, Google AI Mode and Google AI Overviews the questions your customers ask, then shows how often they name your business and who they name instead. It covers US businesses only and uses 2 credits per answer collected. It asks from one location, while Local Falcon can ask from every point of a grid. Local Falcon also tracks Apple Maps.",
   ],
   [
     "Does GridBeacon offer white-label reports?",
@@ -200,10 +200,11 @@ export default function LocalFalconAlternativePage() {
         <h3>Rank tracking and competitor analysis</h3>
         <ComparisonTable label="Rank tracking capabilities" columns={["Capability", "GridBeacon", "Local Falcon"]}
           rows={[
-            ["Maps and search platforms", "Google Maps", "Google Maps, Apple Maps and AI answer engines (ChatGPT, Gemini, Google AI Overviews and AI Mode, Grok)"],
+            ["Map platforms", "Google Maps", "Google Maps and Apple Maps"],
+            ["AI search visibility", "ChatGPT, Gemini, Google AI Overviews and AI Mode, asked from one location (paid plans, US businesses only)", "ChatGPT, Gemini, Google AI Overviews and AI Mode, asked from every point of a grid"],
             ["Competitor data", "Competitor grids and a Gap view from every scan, no extra credits", "Competitor Report"],
           ]}
-          caption={<>Platform and feature comparison based on public product information checked in {LOCAL_FALCON_CHECKED}. See <TextLink href="/features">GridBeacon features</TextLink> and <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">Local Falcon plan details</TextLink>.</>}
+          caption={<>Platform and feature comparison based on public product information checked in {LOCAL_FALCON_CHECKED}, and <TextLink href="https://www.localfalcon.com/features/ai-search-visibility" rel="nofollow noopener">AI search</TextLink> in December 2026. See <TextLink href="/features">GridBeacon features</TextLink> and <TextLink href={LOCAL_FALCON_PRICING} rel="nofollow noopener">Local Falcon plan details</TextLink>.</>}
         />
         <h3>Reports, automation and integrations</h3>
         <ComparisonTable label="Reporting and automation capabilities" columns={["Capability", "GridBeacon", "Local Falcon"]}
@@ -256,11 +257,11 @@ export default function LocalFalconAlternativePage() {
             },
             {
               title: "More built into paid plans",
-              body: "Rank MRI point investigation, Review Intelligence, GBP Activity monitoring, AI Action Plans, Keyword Explorer, a Citation Audit and scheduled scans with email alerts.",
+              body: "Rank MRI point investigation, Review Intelligence, GBP Activity monitoring, AI Action Plans, AI Visibility checks and scheduled scans with email alerts. Keyword Explorer and Citation Audit start on Starter.",
             },
             {
               title: "Focused on Google Maps",
-              body: "One job, done clearly: a heatmap, the businesses ahead of you and your history, without a wider AI-search suite to pay for.",
+              body: "One main job, done clearly: a heatmap, the businesses ahead of you and your history. AI Visibility adds a check on AI answers for US businesses, using the same credits.",
             },
           ]}
         />
@@ -288,7 +289,8 @@ export default function LocalFalconAlternativePage() {
         >
           <Checklist
             items={[
-              "Rank tracking on Apple Maps, or visibility in AI answer engines such as ChatGPT, Gemini and Google AI Overviews.",
+              "Rank tracking on Apple Maps.",
+              "AI answers checked from every point of a grid. GridBeacon asks from one location, for US businesses only.",
               "An API, MCP access or integrations with Looker Studio, Zapier, Slack or n8n.",
               "An AI agent that can act on a Google Business Profile, such as replying to reviews or publishing posts.",
               "More than 32,000 credits a month on a single self-serve plan.",

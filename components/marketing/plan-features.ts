@@ -44,6 +44,7 @@ export const PLAN_FEATURE_GROUPS: FeatureGroup[] = [
       "Keyword Explorer",
       "Citation Audit across 60+ directories",
       "Rank MRI point-by-point investigation",
+      "AI Visibility in ChatGPT, Gemini and Google AI (US)",
     ],
   },
   {

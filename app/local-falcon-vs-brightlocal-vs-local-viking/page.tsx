@@ -162,7 +162,7 @@ export default function ThreeWayComparisonPage() {
             ["Locations", "Unlimited", "Priced by location", "1 to 70 listings, by plan", "Unlimited from Starter; 1 on Solo"],
             ["Scheduled scans", "Yes", "Weekly or monthly", "Weekly, monthly or custom", "Daily to monthly, paid plans"],
             ["Apple Maps", "Yes", "Not listed", "Not listed", "No"],
-            ["AI search visibility", "Yes: ChatGPT, Gemini, Google's AI answers and more", "Yes: ChatGPT and Google's AI answers", "Not listed", "No"],
+            ["AI search visibility", "Yes: ChatGPT, Gemini and Google's AI answers, across a grid", "Yes: ChatGPT and Google's AI answers", "Not listed", "Yes: ChatGPT, Gemini and Google's AI answers, from one location (paid plans, US only)"],
             ["Organic keyword rankings", "Not listed", "Up to 100 keywords", "Yes, with keyword credits", "No"],
             ["Google Business Profile posts", "Yes, through Falcon Agent (limited messages on monthly Starter)", "Manage plan and up", "Unlimited, every plan", "No"],
             ["Citations", "Finds the sources AI answers cite", "Tracking on every plan; building is pay-as-you-go", "Not listed", "Citation Audit from Starter; cleanup is a separate service"],
@@ -243,7 +243,7 @@ export default function ThreeWayComparisonPage() {
         title="A Cheaper Fourth Option: GridBeacon"
         intro={
           <p>
-            If you only need Google Maps rankings on a grid, GridBeacon costs
+            If you mainly need Google Maps rankings on a grid, GridBeacon costs
             less than all three in the examples above. It does less, too.
           </p>
         }
@@ -251,8 +251,8 @@ export default function ThreeWayComparisonPage() {
         <Cards
           columns={2}
           items={[
-            { tag: "What you get", title: "Google Maps grids for less", body: "Grids up to 21 × 21, competitor grids from every scan at no extra cost, scheduled scans and PDF reports. Unlimited businesses start at $19.99 a month." },
-            { tag: "What you don't", title: "No Apple Maps, AI tracking or posting", body: "There is no profile posting, organic rank tracking, client portal or API either. If you need any of those, choose one of the three above." },
+            { tag: "What you get", title: "Google Maps grids for less", body: "Grids up to 21 × 21, competitor grids from every scan at no extra cost, scheduled scans and PDF reports. Paid plans also check whether AI tools name a US business. Unlimited businesses start at $19.99 a month." },
+            { tag: "What you don't", title: "No Apple Maps or profile posting", body: "AI tracking covers US businesses only. There is no organic rank tracking, client portal or API either. If you need any of those, choose one of the three above." },
           ]}
         />
         <InlineCta>

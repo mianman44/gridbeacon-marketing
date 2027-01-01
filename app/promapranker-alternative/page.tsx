@@ -147,9 +147,7 @@ export default function ProMapRankerAlternativePage() {
           </p>
           <p>
             <strong>Choose ProMapRanker</strong> if you want paid credits that
-            never expire, white label on its $19 plan, or AI-search
-            visibility checks (ChatGPT and Gemini) and a data API from the
-            same tool.
+            never expire, white label on its $19 plan, or a data API.
           </p>
         </Split>
         <Toc
@@ -217,7 +215,8 @@ export default function ProMapRankerAlternativePage() {
             ["Credits per point", "1, and switched-off points are free", "1 in its credit table; its FAQ says 2"],
             ["Competitor data", "Every business at every point; any competitor's grid and a Gap view", "Who outranks you at each point; competitor gap reports on Growth and Agency"],
             ["White label", "Agency plan (reports, PDFs and share links)", "From Starter; live white-label links on Growth and Agency"],
-            ["AI features", "AI Ranking Intelligence PDF and AI Action Plan (paid plans)", "GBP audit with AI fix list; AI-search visibility checks (ChatGPT, Gemini)"],
+            ["AI features", "AI Ranking Intelligence PDF and AI Action Plan (paid plans)", "GBP audit with AI fix list"],
+            ["AI search visibility", "ChatGPT, Gemini, Google AI Mode and AI Overviews (paid plans, US businesses only)", "ChatGPT and Gemini"],
             ["Reviews", "Review Intelligence: analysis of up to 500 reviews", "Review topic analysis"],
             ["Citations", "Citation Audit on 60+ directories (paid plans)", "Not listed"],
             ["Keyword research", "Keyword Explorer with local search volume (paid plans)", "Not listed"],
@@ -305,7 +304,6 @@ export default function ProMapRankerAlternativePage() {
             items={[
               "Credits that never expire, so a quiet month is not wasted.",
               "White-label reports on a plan below an agency tier.",
-              "AI-search visibility checks in ChatGPT and Gemini.",
               "A data API to pull results into your own tools.",
               "A few dollars less at the 8,000-credit level if you track 5 businesses or fewer.",
             ]}

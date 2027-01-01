@@ -102,6 +102,7 @@ function softwareApplication() {
       "Scheduled scans on paid plans",
       "AI Ranking Intelligence reports on paid plans",
       "Rank MRI point-by-point ranking investigation on paid plans",
+      "AI Visibility checks in ChatGPT, Gemini, Google AI Mode and Google AI Overviews for US businesses on paid plans",
     ],
     offers: [
       ["Free", "0"],

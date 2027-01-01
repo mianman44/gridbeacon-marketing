@@ -54,7 +54,7 @@ export const metadata: Metadata = pageMetadata({
 const FAQS: [string, string][] = [
   [
     "What is the best local rank tracker?",
-    "It depends on what you need beyond rankings. For Google Maps geo-grids at the lowest cost per scan, GridBeacon. For tracking Apple Maps and AI search as well, Local Falcon. For an all-in-one local SEO suite with citations and reviews, BrightLocal. For the cheapest entry plan, Whitespark Local Ranking Grids. For GBP post scheduling alongside grids, Local Viking.",
+    "It depends on what you need beyond rankings. For Google Maps geo-grids at the lowest cost per scan, GridBeacon. For Apple Maps as well as Google Maps, Local Falcon. For an all-in-one local SEO suite with citations and reviews, BrightLocal. For the cheapest entry plan, Whitespark Local Ranking Grids. For GBP post scheduling alongside grids, Local Viking.",
   ],
   [
     "What is geo-location rank tracking?",
@@ -170,7 +170,7 @@ export default function BestLocalRankTrackersPage() {
             ["Largest grid", "21 × 21", "21 × 21", "15 × 15", "225 points", "13 × 13", "Not listed", "Not listed", "21 × 21"],
             ["Unlimited businesses", "Yes, paid plans", "Yes (unlimited locations)", "No", "Not listed", "No (1–70 listings)", "No", "No (10 on Pro 10; more on Enterprise)", "Agency plan only (5 or 30 below)"],
             ["Competitor grids", "Yes, from every scan", "Competitor Report", "Side-by-side grid", "Up to 100 competitors", "Yes", "Yes", "Yes", "Gap reports, Growth and up"],
-            ["Beyond Google Maps", "No", "Apple Maps, AI engines", "Organic, AI visibility", "Separate products", "Organic keywords", "Full Semrush suite", "No", "AI-search visibility, API"],
+            ["Beyond Google Maps", "AI visibility (US only)", "Apple Maps, AI engines", "Organic, AI visibility", "Separate products", "Organic keywords", "Full Semrush suite", "No", "AI-search visibility, API"],
             ["White label", "Agency plan (reports, PDFs and share links)", "Yes", "Yes", "Share links", "Pro and up", "Not listed", "Pro 10 plan", "Starter and up"],
           ]}
           caption={
@@ -252,11 +252,12 @@ export default function BestLocalRankTrackersPage() {
               "Lowest price per credit of the credit-based tools here: 32,000 credits for $69.99.",
               "Grids from 3 × 3 to 21 × 21 and a radius up to 100 miles, with excluded points.",
               "Unlimited businesses, keywords and team members from the Starter plan up.",
-              "AI Ranking Intelligence reports, Rank MRI, Review Intelligence, Keyword Explorer and a Citation Audit included.",
+              "AI Ranking Intelligence reports, Rank MRI, Review Intelligence, Keyword Explorer and a Citation Audit on Starter and up.",
+              "AI Visibility on every paid plan: how often ChatGPT, Gemini and Google's AI answers name a US business.",
               "Free plan with 500 credits and no time limit.",
             ]}
             cons={[
-              "Google Maps only: no organic, Apple Maps or AI-search tracking.",
+              "No organic or Apple Maps tracking, and AI Visibility covers US businesses only.",
               "White-label reports on the Agency plan only, and no client portal or API.",
               "No citation, listings or GBP posting tools.",
             ]}
@@ -649,7 +650,7 @@ export default function BestLocalRankTrackersPage() {
           items={[
             {
               title: "1. Decide what you need to track",
-              body: "If the Google Maps map pack drives your calls, a dedicated geo-grid tool is enough. If you also report on organic rankings, Apple Maps or AI answers, you need a broader tool, or two.",
+              body: "If the Google Maps map pack drives your calls, a dedicated geo-grid tool is enough. If you also report on organic rankings or Apple Maps, you need a broader tool, or two. For AI answers, check which AI tools and countries each tracker covers.",
             },
             {
               title: "2. Work out your monthly grid points",

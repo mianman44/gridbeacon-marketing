@@ -46,7 +46,7 @@ const IMAGES = "/marketing/google-maps-rank-tracker";
    Tracker help page. */
 const ALTERNATIVES = [
   { name: "GridBeacon", bestFor: "Google Maps grids at a low price", price: "$9/mo, one business", free: "500 credits, no card", href: "/google-maps-rank-tracker", linkLabel: "Google Maps rank tracker" },
-  { name: "Local Falcon", bestFor: "Google Maps, Apple Maps and AI search", price: "$24.99/mo", free: "100 credits", href: "/local-falcon-alternative", linkLabel: "GridBeacon vs Local Falcon" },
+  { name: "Local Falcon", bestFor: "Google Maps and Apple Maps, plus AI search", price: "$24.99/mo", free: "100 credits", href: "/local-falcon-alternative", linkLabel: "GridBeacon vs Local Falcon" },
   { name: "Whitespark Local Ranking Grids", bestFor: "Simple grids on a small budget", price: "$10/mo", free: "200 credits", href: "/whitespark-alternative", linkLabel: "GridBeacon vs Whitespark" },
   { name: "Local Viking (now Local Optics)", bestFor: "Google Business Profile posting and management", price: "$39/mo, one listing", free: "Not listed", href: "/local-viking-alternative", linkLabel: "GridBeacon vs Local Viking" },
   { name: "Semrush Local", bestFor: "Teams already using Semrush", price: "$30/mo per location, billed annually", free: "1 campaign, 50 credits (5 × 5 only)", href: "/best-local-rank-trackers#semrush-local", linkLabel: "Semrush Local in the roundup" },
@@ -119,7 +119,7 @@ export default function BrightLocalAlternativePage() {
           <>
             The best BrightLocal alternative depends on what you use it for.
             For Google Maps grids at a low price, look at GridBeacon or
-            Whitespark. For Apple Maps and AI search tracking, look at Local
+            Whitespark. For Apple Maps tracking, look at Local
             Falcon. For Google Business Profile posting, look at Local Viking
             (now Local Optics). If you need citation building and review
             management, BrightLocal may still be the better buy.
@@ -237,7 +237,8 @@ export default function BrightLocalAlternativePage() {
             ["Competitor grids", "Any competitor's grid and a Gap view from every scan, no extra credits", "Side-by-side grid comparison with a competitor"],
             ["Scheduled scans", "Daily, weekly, biweekly or monthly, with email alerts", "Recurring reports"],
             ["AI analysis", "AI Ranking Intelligence PDF and AI Action Plan (paid plans)", "AI Insights (Manage and Grow)"],
-            ["Organic rank tracking", "Not available: Google Maps only", "Local Rank Tracker, up to 100 keywords"],
+            ["AI search visibility", "ChatGPT, Gemini, Google AI Mode and AI Overviews (paid plans, US businesses only)", "ChatGPT and Google's AI answers"],
+            ["Organic rank tracking", "Not available", "Local Rank Tracker, up to 100 keywords"],
             ["Citations and listings", "Citation Audit from Starter (60+ directories, 300 credits); no citation building or listings sync", "Citation Tracker, listings sync, Citation Builder (pay per citation)"],
             ["Review management", "Review Intelligence: analysis of up to 500 reviews", "Monitoring, replies, review campaigns and widgets (Grow)"],
             ["White-label reports", "Agency plan: scan, keyword and location reports", "Available"],
@@ -412,7 +413,6 @@ export default function BrightLocalAlternativePage() {
               "Google Business Profile post scheduling and GBP audits against competitors.",
               "White-label reports on every plan, or a client portal under your agency's brand.",
               "An API to pull local search data into your own tools.",
-              "AI visibility tracking across ChatGPT and Google's AI answers.",
             ]}
           />
         </Split>
